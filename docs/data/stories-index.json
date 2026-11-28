@@ -1,7 +1,128 @@
 {
-  "generatedAt": "2026-11-28T07:43:52.931Z",
-  "count": 3163,
+  "generatedAt": "2026-11-28T19:58:38.922Z",
+  "count": 3175,
   "stories": [
+    {
+      "slug": "micron-stock-at-risk-as-gf-flags-2027-dram-price-cut-5d244d06",
+      "url": "/stories/micron-stock-at-risk-as-gf-flags-2027-dram-price-cut-5d244d06.html",
+      "title": "Micron Stock at Risk as GF Flags 2027 DRAM Price Cuts and a Death Cross Nears - Benzinga",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "Benzinga",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "dram-prices-may-level-off-in-late-2027-before-droppi-08b3137e",
+      "url": "/stories/dram-prices-may-level-off-in-late-2027-before-droppi-08b3137e.html",
+      "title": "DRAM Prices May Level Off in Late 2027 Before Dropping in 2028",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "this-2tb-msi-spatium-ssd-is-only-7-cents-per-gb-in-t-bb502fb5",
+      "url": "/stories/this-2tb-msi-spatium-ssd-is-only-7-cents-per-gb-in-t-bb502fb5.html",
+      "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "memory-shortage-could-ease-years-earlier-than-ram-ma-f33538dc",
+      "url": "/stories/memory-shortage-could-ease-years-earlier-than-ram-ma-f33538dc.html",
+      "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ddr4-a-slight-drop-in-prices-signs-of-a-minor-lull-o-5589550f",
+      "url": "/stories/ddr4-a-slight-drop-in-prices-signs-of-a-minor-lull-o-5589550f.html",
+      "title": "DDR4: A Slight Drop in Prices—Signs of a (Minor) Lull? - overclocking.com",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "overclocking.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "huawei-to-unveil-hbm-design-rivaling-samsung-sk-hyni-04ce9552",
+      "url": "/stories/huawei-to-unveil-hbm-design-rivaling-samsung-sk-hyni-04ce9552.html",
+      "title": "Huawei to Unveil HBM Design Rivaling Samsung, SK Hynix - Wisevoter",
+      "tag": "demand",
+      "date": "2026-11-28",
+      "score": 7,
+      "pick": false,
+      "source": "Wisevoter",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "banned-nvidia-blackwell-ai-racks-surface-in-china-da-d735f074",
+      "url": "/stories/banned-nvidia-blackwell-ai-racks-surface-in-china-da-d735f074.html",
+      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+      "tag": "demand",
+      "date": "2026-11-28",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "fcc-approves-elon-musk-s-1-million-satellite-starmin-25410308",
+      "url": "/stories/fcc-approves-elon-musk-s-1-million-satellite-starmin-25410308.html",
+      "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+      "tag": "demand",
+      "date": "2026-11-28",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "score-a-huge-49-saving-on-a-2tb-samsung-9100-pro-ssd-ba915603",
+      "url": "/stories/score-a-huge-49-saving-on-a-2tb-samsung-9100-pro-ssd-ba915603.html",
+      "title": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "boost-your-storage-while-this-6tb-wd-my-passport-ext-ecee365f",
+      "url": "/stories/boost-your-storage-while-this-6tb-wd-my-passport-ext-ecee365f.html",
+      "title": "Boost your storage while this 6TB WD My Passport external hard drive is $90 off and its lowest price in months",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-razor-lake-s-reportedly-includes-a-12-p-core-c-c4f81f6f",
+      "url": "/stories/intel-razor-lake-s-reportedly-includes-a-12-p-core-c-c4f81f6f.html",
+      "title": "Intel Razor Lake-S Reportedly Includes A 12 P-Core Chip With No E-Cores And 120 MB bLLC Cache, Alongside A 28-Core Variant With 144 MB",
+      "tag": "supply",
+      "date": "2026-11-28",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "the-flash-inside-ssds-could-get-cheaper-in-2027-but-d890451d",
       "url": "/stories/the-flash-inside-ssds-could-get-cheaper-in-2027-but-d890451d.html",
@@ -55,6 +176,17 @@
       "score": 8,
       "pick": false,
       "source": "Coinbase",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "should-ve-bought-dram-not-samsung-electronics-or-sk-4f536916",
+      "url": "/stories/should-ve-bought-dram-not-samsung-electronics-or-sk-4f536916.html",
+      "title": "Should've bought DRAM, not Samsung Electronics or SK hynix - 머니투데이",
+      "tag": "supply",
+      "date": "2026-11-27",
+      "score": 8,
+      "pick": false,
+      "source": "머니투데이",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
