@@ -1,7 +1,139 @@
 {
-  "generatedAt": "2026-11-29T07:21:28.737Z",
-  "count": 3185,
+  "generatedAt": "2026-11-29T20:28:33.890Z",
+  "count": 3197,
   "stories": [
+    {
+      "slug": "gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-9ccf37f2",
+      "url": "/stories/gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-9ccf37f2.html",
+      "title": "Gigabyte Launches AMD Radeon RX 9060 Gaming OC 8 GB GPU",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "memory-chipmakers-post-80-margins-on-ai-demand-wisev-65176f4f",
+      "url": "/stories/memory-chipmakers-post-80-margins-on-ai-demand-wisev-65176f4f.html",
+      "title": "Memory Chipmakers Post 80% Margins on AI Demand - Wisevoter",
+      "tag": "demand",
+      "date": "2026-11-29",
+      "score": 7,
+      "pick": false,
+      "source": "Wisevoter",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "goldman-sees-memory-taking-nearly-40-of-hyperscaler-d2628b16",
+      "url": "/stories/goldman-sees-memory-taking-nearly-40-of-hyperscaler-d2628b16.html",
+      "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron - TIKR.com",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nvidia-s-shoddy-gpu-drivers-caused-nvcontainer-proce-5477b932",
+      "url": "/stories/nvidia-s-shoddy-gpu-drivers-caused-nvcontainer-proce-5477b932.html",
+      "title": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
+      "tag": "demand",
+      "date": "2026-11-29",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "while-most-4-tb-m-2-ssds-cost-over-500-team-group-sl-f6afe52b",
+      "url": "/stories/while-most-4-tb-m-2-ssds-cost-over-500-team-group-sl-f6afe52b.html",
+      "title": "While Most 4 TB M.2 SSDs Cost Over $500, Team Group Slashed Its T-Force G50 EVO 4 TB PCIe 4.0 SSD To Just $399",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-pressures-component-suppliers-over-memory-cost-832048c1",
+      "url": "/stories/apple-pressures-component-suppliers-over-memory-cost-832048c1.html",
+      "title": "Apple Pressures Component Suppliers Over Memory Costs, but Samsung Electro-Mechanics and Others Refuse Price Cuts - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-s-non-memory-suppliers-have-begun-holding-thei-afa6ab08",
+      "url": "/stories/apple-s-non-memory-suppliers-have-begun-holding-thei-afa6ab08.html",
+      "title": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs - Wccftech",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "Wccftech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-s-non-memory-suppliers-have-begun-holding-thei-bf1a32f2",
+      "url": "/stories/apple-s-non-memory-suppliers-have-begun-holding-thei-bf1a32f2.html",
+      "title": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "cooling-memory-prices-could-ease-costs-for-taiwan-s-ab5daddd",
+      "url": "/stories/cooling-memory-prices-could-ease-costs-for-taiwan-s-ab5daddd.html",
+      "title": "Cooling memory prices could ease costs for Taiwan’s AI server giants - Crypto Briefing",
+      "tag": "demand",
+      "date": "2026-11-29",
+      "score": 7,
+      "pick": false,
+      "source": "Crypto Briefing",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "memory-shortage-phones-up-16-6-earbuds-down-16-3-sha-41519c30",
+      "url": "/stories/memory-shortage-phones-up-16-6-earbuds-down-16-3-sha-41519c30.html",
+      "title": "Memory Shortage: Phones Up 16.6%, Earbuds Down 16.3% - shattered.io",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-capitalizes-on-tsmc-s-chip-capacity-crunch-b-2f7f01cc",
+      "url": "/stories/samsung-capitalizes-on-tsmc-s-chip-capacity-crunch-b-2f7f01cc.html",
+      "title": "Samsung Capitalizes On TSMC’s Chip Capacity Crunch; Becomes Contender for Amazon Graviton 6 & Google Axion 3 Server CPUs Using Its 2nm Node",
+      "tag": "fab",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "lexar-s-fast-4tb-gen-5-ssd-is-350-off-this-cyber-mon-6f77eadb",
+      "url": "/stories/lexar-s-fast-4tb-gen-5-ssd-is-350-off-this-cyber-mon-6f77eadb.html",
+      "title": "Lexar's fast 4TB Gen 5 SSD is $350 off this Cyber Monday",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "samsung-and-sk-face-uncertain-outlook-for-next-year-c5493c46",
       "url": "/stories/samsung-and-sk-face-uncertain-outlook-for-next-year-c5493c46.html",
