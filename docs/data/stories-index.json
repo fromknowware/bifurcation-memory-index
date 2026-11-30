@@ -1,7 +1,150 @@
 {
-  "generatedAt": "2026-11-29T20:28:33.890Z",
-  "count": 3197,
+  "generatedAt": "2026-11-30T08:13:26.118Z",
+  "count": 3211,
   "stories": [
+    {
+      "slug": "cpi-excluding-energy-commodities-9676477a",
+      "url": "/stories/cpi-excluding-energy-commodities-9676477a.html",
+      "title": "CPI excluding energy commodities",
+      "tag": "macro",
+      "date": "2026-11-30",
+      "score": 6,
+      "pick": false,
+      "source": "FRED Blog",
+      "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "dram-demand-may-weaken-electronics-weekly-e270d955",
+      "url": "/stories/dram-demand-may-weaken-electronics-weekly-e270d955.html",
+      "title": "DRAM demand may weaken - Electronics Weekly",
+      "tag": "supply",
+      "date": "2026-11-30",
+      "score": 8,
+      "pick": false,
+      "source": "Electronics Weekly",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "when-could-dram-contract-prices-fall-trendforce-s-20-ca154805",
+      "url": "/stories/when-could-dram-contract-prices-fall-trendforce-s-20-ca154805.html",
+      "title": "When Could DRAM Contract Prices Fall? TrendForce’s 2028 Forecast - NeoTeo",
+      "tag": "supply",
+      "date": "2026-11-30",
+      "score": 8,
+      "pick": false,
+      "source": "NeoTeo",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "export-curbs-slower-ai-spending-weigh-on-memory-chip-6245b7c1",
+      "url": "/stories/export-curbs-slower-ai-spending-weigh-on-memory-chip-6245b7c1.html",
+      "title": "Export Curbs, Slower AI Spending Weigh on Memory Chips, Says Morningstar Analyst - 조선일보",
+      "tag": "supply",
+      "date": "2026-11-30",
+      "score": 8,
+      "pick": false,
+      "source": "조선일보",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "trendforce-warns-of-potential-dram-price-declines-in-3a89c8d4",
+      "url": "/stories/trendforce-warns-of-potential-dram-price-declines-in-3a89c8d4.html",
+      "title": "TrendForce Warns of Potential DRAM Price Declines in 2028 - EE Times Asia",
+      "tag": "supply",
+      "date": "2026-11-30",
+      "score": 8,
+      "pick": false,
+      "source": "EE Times Asia",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "big-tech-pays-upfront-to-secure-memory-supply-throug-9d89498e",
+      "url": "/stories/big-tech-pays-upfront-to-secure-memory-supply-throug-9d89498e.html",
+      "title": "Big Tech Pays Upfront to Secure Memory Supply Through 2029 - Businesskorea",
+      "tag": "supply",
+      "date": "2026-11-30",
+      "score": 8,
+      "pick": false,
+      "source": "Businesskorea",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-earnings-dec-17-54-23b-quarter-vs-nand-slide-eb84907e",
+      "url": "/stories/micron-earnings-dec-17-54-23b-quarter-vs-nand-slide-eb84907e.html",
+      "title": "Micron Earnings Dec. 17: $54.23B Quarter vs NAND Slide - shattered.io",
+      "tag": "earnings",
+      "date": "2026-11-30",
+      "score": 7,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "if-chips-show-up-we-take-it-apacer-borrows-money-to-cbac3b03",
+      "url": "/stories/if-chips-show-up-we-take-it-apacer-borrows-money-to-cbac3b03.html",
+      "title": "“If chips show up, we take it”: Apacer borrows money to secure memory supply — as shortages push up prices of 36 Blackmagic products - MIXED News",
+      "tag": "supply",
+      "date": "2026-11-30",
+      "score": 8,
+      "pick": false,
+      "source": "MIXED News",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-r-69b87ae5",
+      "url": "/stories/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-r-69b87ae5.html",
+      "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
+      "tag": "supply",
+      "date": "2026-11-30",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "morningstar-expanded-us-export-controls-weaken-memor-2100d3f8",
+      "url": "/stories/morningstar-expanded-us-export-controls-weaken-memor-2100d3f8.html",
+      "title": "Morningstar: Expanded US Export Controls Weaken Memory Fundamentals, but DRAM Will Hold Up Through Next Year - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "kb-securities-memory-supply-glut-fears-overdone-room-895ff7d6",
+      "url": "/stories/kb-securities-memory-supply-glut-fears-overdone-room-895ff7d6.html",
+      "title": "KB Securities: Memory Supply Glut Fears Overdone — Room for Revaluation at Samsung Electronics, SK Hynix - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "kb-securities-says-memory-chip-oversupply-fears-are-3b09ae74",
+      "url": "/stories/kb-securities-says-memory-chip-oversupply-fears-are-3b09ae74.html",
+      "title": "KB Securities Says Memory Chip Oversupply Fears Are Overdone, Sees Samsung and SK Hynix Rerating - bloomingbit",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "bloomingbit",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-and-sk-hynix-both-post-80-margins-yet-one-tra-8e7e75d2",
+      "url": "/stories/micron-and-sk-hynix-both-post-80-margins-yet-one-tra-8e7e75d2.html",
+      "title": "Micron and SK Hynix Both Post 80% Margins, Yet One Trades at a 57% Discount - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-9ccf37f2",
       "url": "/stories/gigabyte-launches-amd-radeon-rx-9060-gaming-oc-8-gb-9ccf37f2.html",
@@ -23,6 +166,17 @@
       "pick": false,
       "source": "Wisevoter",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "goldman-sees-memory-taking-nearly-40-of-hyperscaler-2507ff20",
+      "url": "/stories/goldman-sees-memory-taking-nearly-40-of-hyperscaler-2507ff20.html",
+      "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron - TIKR.com",
+      "tag": "supply",
+      "date": "2026-11-29",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "goldman-sees-memory-taking-nearly-40-of-hyperscaler-d2628b16",
