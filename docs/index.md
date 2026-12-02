@@ -166,17 +166,17 @@ Watchlist
 The intellectual foundation: the paper library, rendered from data/papers.json.
 ### The Ramification Index: Original composite
 
-- **Version:** v1 · **Status:** SSRN submitted · **Date:** 2023
+- **Version:** v1 · **Status:** Archived · **Date:** 2023
 - **Byline:** Khayyam Wakil · 2023 · 40 years of data
 - [Version 1 site](https://fromknowware.github.io/memory-index/)
 
-The original Ramification Index: the original composite index, built on 40 years of data. Established the 6/6 NBER recession signal and Granger causality as confirmed in that version. Superseded by v2 (bifurcation) and v3 (self-audit of data provenance and statistical power). Submitted to SSRN.
+The original Ramification Index: the original composite index, built on 40 years of data. Established the 6/6 NBER recession signal and Granger causality as confirmed in that version. Superseded by v2 (bifurcation) and v3 (self-audit of data provenance and statistical power).
 
 **Headline figures:** 6/6 (NBER Recessions) · 40 yrs (Time Series) · v1 (Original Composite)
 
 ### The Ramification Index v2: The Bifurcated Index
 
-- **Version:** v2 · **Status:** Published · **Date:** 2025
+- **Version:** v2 · **Status:** Published · SSRN · **Date:** 2025
 - **Byline:** Khayyam Wakil · 2025 · 44 years of data (1980–2026)
 - [Download PDF](https://ram-index.com/Wakil_RamificationIndex_v2.pdf)
 - [Read on web](https://ram-index.com/paper.html)
@@ -196,7 +196,6 @@ A supply-side macroeconomic indicator built on DRAM prices. v2 introduces bifurc
 - [Executive summary](https://ram-index.com/v3/executive-summary.html)
 - [Methods](https://ram-index.com/v3/methods.html)
 - [Full audit PDF (site mirror)](https://ram-index.com/v3/full-audit.pdf)
-- [SSRN #6726483](https://ssrn.com/abstract=6726483)
 
 This third version is a correction and a method, not a new result. (1) The primary source for the 1980–2017 segment — the McCallum memory-price archive — has lapsed; the original workbook is recovered from the Internet Archive and republished. (2) The 1988 "RAM drought" is absent from the published price table; the recovered archive shows a +82.5% move where the published series shows −21.8%. (3) A point-in-time construction standard is specified, with a monthly index (RI-M) built from the recovered archive. (4) The v2 Granger result is carried by its last six observations; withholding 2020–2026 flips the forward p-value from 0.0243 to 0.2984. A corrected quality-adjusted series is published alongside the original — nothing is overwritten — with an eight-guard test protocol.
 

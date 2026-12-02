@@ -288,7 +288,7 @@ The library is driven by [papers.json](https://ram-index.com/data/papers.json); 
 
 ## Author
 
-Khayyam Wakil is Director of the Knowware Institute and the author of the Ramification Index — v1 (2023), v2: The Bifurcated Index (2025/2026), and the v3 self-audit (2026, SSRN #6726483), published under Knowware Institute: Applied Research in Cybernetics, Calgary, AB. The index is the applied-economics branch of a broader research programme, **Constitutional Forcing** — the claim that every domain has structural constraints that uniquely determine its governing constants, forced by the algebra rather than fitted from data (nine papers, Lean4-verified, open-source). The v3 audit's scope condition — *concentrated buyers + discretionary forward commitment + fast, elastic, private-market price* — is that argument applied to memory markets.
+Khayyam Wakil is Director of the Knowware Institute and the author of the Ramification Index — v1 (2023), v2: The Bifurcated Index (2025/2026, SSRN), and the v3 self-audit (2026, not yet submitted), published under Knowware Institute: Applied Research in Cybernetics, Calgary, AB. The index is the applied-economics branch of a broader research programme, **Constitutional Forcing** — the claim that every domain has structural constraints that uniquely determine its governing constants, forced by the algebra rather than fitted from data (nine papers, Lean4-verified, open-source). The v3 audit's scope condition — *concentrated buyers + discretionary forward commitment + fast, elastic, private-market price* — is that argument applied to memory markets.
 
 His wider track record: award-winning creative technologist; former Chief Strategy Officer at Immersive Media (acquired by Digital Domain) and Chief Strategy Officer at Live Planet, where VideoCoin was derived from; founder of CacheCow (coordinated edge intelligence). 20+ years of World's Firsts across immersive media, frontier tech, and deep tech.
 
@@ -359,7 +359,7 @@ ${researchLibraryFull(loadPapers())}
 
 ## 7. Author — Khayyam Wakil
 
-**Identity:** Director, Knowware Institute · Knowware Institute: Applied Research in Cybernetics · Calgary, AB · Author of the Ramification Index (v1 2023 → v2 2025/2026 → v3 2026 self-audit, SSRN #6726483).
+**Identity:** Director, Knowware Institute · Knowware Institute: Applied Research in Cybernetics · Calgary, AB · Author of the Ramification Index (v1 2023 → v2 2025/2026, on SSRN → v3 2026 self-audit, not yet submitted).
 
 Khayyam Wakil built the Ramification Index as the applied-economics branch of a broader research programme, **Constitutional Forcing** — the claim that every domain has structural constraints that uniquely determine its governing constants, forced by the algebra rather than fitted from data. Nine papers, Lean4-verified, open-source. The index is the working example: DRAM prices lead the macroeconomy because memory is bought by a few hundred capacity-planning firms ahead of deploying compute, so the purchase *is* a forward expectation expressed as a price. The v3 audit states the scope condition explicitly — **concentrated buyers + discretionary forward commitment + fast, elastic, private-market price** — and treats agriculture (tested and failed) as the boundary case.
 

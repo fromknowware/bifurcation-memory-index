@@ -33,8 +33,8 @@
 
 ## Research library
 
-- [v1 · The Ramification Index: Original composite](https://fromknowware.github.io/memory-index/) (SSRN submitted, 2023): Original composite DRAM-price index establishing a 6/6 recession signal across 40 years and Granger causality to GDP.
-- [v2 · The Ramification Index v2: The Bifurcated Index](https://ram-index.com/Wakil_RamificationIndex_v2.pdf) (Published, 2025): Splits the index into commodity DRAM (R_C) and AI/HBM (R_AI) sub-indices; documents RAMageddon 2026 and Granger causality to GDP.
+- [v1 · The Ramification Index: Original composite](https://fromknowware.github.io/memory-index/) (Archived, 2023): Original composite DRAM-price index establishing a 6/6 recession signal across 40 years and Granger causality to GDP.
+- [v2 · The Ramification Index v2: The Bifurcated Index](https://ram-index.com/Wakil_RamificationIndex_v2.pdf) (Published · SSRN, 2025): Splits the index into commodity DRAM (R_C) and AI/HBM (R_AI) sub-indices; documents RAMageddon 2026 and Granger causality to GDP.
 - [v3·audit · v3: Provenance, Construction, and What the Series Can Support](https://ram-index.com/papers/Wakil_RamificationIndex_v3D.pdf) (Self-audit, Aug 2026): Correction, not a new result: source recovered, 1988 endpoint restored, Granger result restated as untested pending higher-frequency data.
 - [v3·practitioner · v3: The Bifurcated Index, Granger Causality, Supply-Side Divergence, and the Practitioner Gap](https://ram-index.com/papers/Wakil_RamificationIndex_v3_arXiv.pdf) (arXiv preprint, Aug 2026): Extends v2 in eight ways — bifurcation, Granger causality, RAMageddon 2025–2026, oligopoly cartel history, and the practitioner gap.
 - [v4·scope · v4: A Fourth Firm, and Why It Fails the Scope Condition](https://ram-index.com/papers/Wakil_RamificationIndex_v4.pdf) (Working paper, Aug 2026): CXMT's state-administered price does not extend the index — it tightens the scope condition. The fourth firm is untestable, not a fifth regime.
@@ -54,7 +54,7 @@ The library is driven by [papers.json](https://ram-index.com/data/papers.json); 
 
 ## Author
 
-Khayyam Wakil is Director of the Knowware Institute and the author of the Ramification Index — v1 (2023), v2: The Bifurcated Index (2025/2026), and the v3 self-audit (2026, SSRN #6726483), published under Knowware Institute: Applied Research in Cybernetics, Calgary, AB. The index is the applied-economics branch of a broader research programme, **Constitutional Forcing** — the claim that every domain has structural constraints that uniquely determine its governing constants, forced by the algebra rather than fitted from data (nine papers, Lean4-verified, open-source). The v3 audit's scope condition — *concentrated buyers + discretionary forward commitment + fast, elastic, private-market price* — is that argument applied to memory markets.
+Khayyam Wakil is Director of the Knowware Institute and the author of the Ramification Index — v1 (2023), v2: The Bifurcated Index (2025/2026, SSRN), and the v3 self-audit (2026, not yet submitted), published under Knowware Institute: Applied Research in Cybernetics, Calgary, AB. The index is the applied-economics branch of a broader research programme, **Constitutional Forcing** — the claim that every domain has structural constraints that uniquely determine its governing constants, forced by the algebra rather than fitted from data (nine papers, Lean4-verified, open-source). The v3 audit's scope condition — *concentrated buyers + discretionary forward commitment + fast, elastic, private-market price* — is that argument applied to memory markets.
 
 His wider track record: award-winning creative technologist; former Chief Strategy Officer at Immersive Media (acquired by Digital Domain) and Chief Strategy Officer at Live Planet, where VideoCoin was derived from; founder of CacheCow (coordinated edge intelligence). 20+ years of World's Firsts across immersive media, frontier tech, and deep tech.
 

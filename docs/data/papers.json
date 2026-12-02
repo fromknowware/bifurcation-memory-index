@@ -6,14 +6,14 @@
       "slot": "v1",
       "version": "v1",
       "status": "archived",
-      "statusLabel": "SSRN submitted",
+      "statusLabel": "Archived",
       "type": "Working Paper · Knowware Institute",
       "title": "The Ramification Index: Original composite",
       "thesis": "Original composite DRAM-price index establishing a 6/6 recession signal across 40 years and Granger causality to GDP.",
       "byline": "Khayyam Wakil · 2023 · 40 years of data",
       "date": "2023",
       "dateLabel": "2023",
-      "abstract": "The original Ramification Index: the original composite index, built on 40 years of data. Established the 6/6 NBER recession signal and Granger causality as confirmed in that version. Superseded by v2 (bifurcation) and v3 (self-audit of data provenance and statistical power). Submitted to SSRN.",
+      "abstract": "The original Ramification Index: the original composite index, built on 40 years of data. Established the 6/6 NBER recession signal and Granger causality as confirmed in that version. Superseded by v2 (bifurcation) and v3 (self-audit of data provenance and statistical power).",
       "pdf": null,
       "webUrl": "https://fromknowware.github.io/memory-index/",
       "links": [
@@ -57,7 +57,7 @@
       "slot": "v2",
       "version": "v2",
       "status": "published",
-      "statusLabel": "Published",
+      "statusLabel": "Published · SSRN",
       "type": "Working Paper · Knowware Institute",
       "title": "The Ramification Index v2: The Bifurcated Index",
       "thesis": "Splits the index into commodity DRAM (R_C) and AI/HBM (R_AI) sub-indices; documents RAMageddon 2026 and Granger causality to GDP.",
@@ -179,11 +179,6 @@
         {
           "label": "Full audit PDF (site mirror) →",
           "href": "v3/full-audit.pdf",
-          "newTab": true
-        },
-        {
-          "label": "SSRN #6726483 →",
-          "href": "https://ssrn.com/abstract=6726483",
           "newTab": true
         }
       ],
