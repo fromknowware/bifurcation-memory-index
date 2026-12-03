@@ -166,8 +166,8 @@ Watchlist
 The intellectual foundation: the paper library, rendered from data/papers.json.
 ### The Ramification Index: Original composite
 
-- **Version:** v1 · **Status:** Archived · **Date:** 2023
-- **Byline:** Khayyam Wakil · 2023 · 40 years of data
+- **Version:** v1 · **Status:** Archived · **Date:** Apr 2026
+- **Byline:** Khayyam Wakil · Apr 2026 · 40 years of data
 - [Version 1 site](https://fromknowware.github.io/memory-index/)
 
 The original Ramification Index: the original composite index, built on 40 years of data. Established the 6/6 NBER recession signal and Granger causality as confirmed in that version. Superseded by v2 (bifurcation) and v3 (self-audit of data provenance and statistical power).
@@ -176,17 +176,18 @@ The original Ramification Index: the original composite index, built on 40 years
 
 ### The Ramification Index v2: The Bifurcated Index
 
-- **Version:** v2 · **Status:** Published · SSRN · **Date:** 2025
-- **Byline:** Khayyam Wakil · 2025 · 44 years of data (1980–2026)
+- **Version:** v2 · **Status:** Published · SSRN · **Date:** May 2026
+- **Byline:** Khayyam Wakil · May 2026 · 44 years of data (1980–2026)
 - [Download PDF](https://ram-index.com/Wakil_RamificationIndex_v2.pdf)
 - [Read on web](https://ram-index.com/paper.html)
 - [Interactive dashboard](https://ram-index.com/dashboard.html)
+- [SSRN #6726483](https://ssrn.com/abstract=6726483)
 
 A supply-side macroeconomic indicator built on DRAM prices. v2 introduces bifurcated sub-indices separating commodity DRAM from AI/HBM markets, documents the 2025–2026 RAMageddon event, and demonstrates Granger causality from the RAM index to real GDP growth. 6 of 6 NBER recessions covered; correlation r = 0.41 with real GDP YoY.
 
 **Headline figures:** 6/6 (NBER Recessions) · r = 0.41 (GDP Correlation) · F = 5.83 (Granger F-stat) · 44 yrs (Time Series) · p <.01 (Significance)
 
-**Cite:** Wakil, K. (2025). The Ramification Index v2: The Bifurcated Index. Knowware Institute: Applied Research in Cybernetics (Calgary, AB). ram-index.com
+**Cite:** Wakil, K. (2026). The Ramification Index v2: The Bifurcated Index. Knowware Institute: Applied Research in Cybernetics (Calgary, AB). ram-index.com
 
 ### v3: Provenance, Construction, and What the Series Can Support
 
