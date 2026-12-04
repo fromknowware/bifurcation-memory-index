@@ -1,7 +1,161 @@
 {
-  "generatedAt": "2026-12-04T07:53:20.373Z",
-  "count": 3363,
+  "generatedAt": "2026-12-04T20:46:52.325Z",
+  "count": 3379,
   "stories": [
+    {
+      "slug": "tsmc-reportedly-slashes-advanced-1-nanometer-chip-de-41659367",
+      "url": "/stories/tsmc-reportedly-slashes-advanced-1-nanometer-chip-de-41659367.html",
+      "title": "TSMC Reportedly Slashes Advanced 1-nanometer Chip Development Timeline From 28 Months To 22 Months By Reworking How It Develops Advanced Processes",
+      "tag": "fab",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "intel-reportedly-launching-all-single-tile-nova-lake-7473cb26",
+      "url": "/stories/intel-reportedly-launching-all-single-tile-nova-lake-7473cb26.html",
+      "title": "Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-foundry-customers-mulling-equity-investments-c-e623c4d6",
+      "url": "/stories/intel-foundry-customers-mulling-equity-investments-c-e623c4d6.html",
+      "title": "Intel Foundry customers mulling equity investments, CFO reveals",
+      "tag": "fab",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "arizona-attorney-general-kris-mayes-warns-she-could-8cbfe37b",
+      "url": "/stories/arizona-attorney-general-kris-mayes-warns-she-could-8cbfe37b.html",
+      "title": "Arizona Attorney General Kris Mayes Warns She Could Use Nuisance Laws Against SpaceX’s 6 GW Colossus 3 Data Center As Firm Outlines $3.6 Billion In Infrastructure Upgrades And Up To 1,000 Jobs",
+      "tag": "demand",
+      "date": "2026-12-04",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "amd-s-rebadged-steam-deck-chip-begins-to-appear-in-b-1d5e28ad",
+      "url": "/stories/amd-s-rebadged-steam-deck-chip-begins-to-appear-in-b-1d5e28ad.html",
+      "title": "AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "best-buy-accused-of-stealing-4tb-ssd-worth-1-100-dur-f84a9182",
+      "url": "/stories/best-buy-accused-of-stealing-4tb-ssd-worth-1-100-dur-f84a9182.html",
+      "title": "Best Buy Accused Of Stealing 4TB SSD Worth $1,100 During Gaming Laptop Service; Owner Says High-Capacity Drive Was Replaced With 1TB OEM One",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-becomes-the-only-foundry-able-to-mass-produce-7dc5cb70",
+      "url": "/stories/intel-becomes-the-only-foundry-able-to-mass-produce-7dc5cb70.html",
+      "title": "Intel Becomes The Only Foundry Able To Mass-Produce 9x Reticle Packages Spanning 120 x 120 mm, With 240 x 240 mm Quarter-Panel Designs In Development",
+      "tag": "fab",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "enterprise-ssd-roadmaps-examined-who-has-dated-512tb-5215d489",
+      "url": "/stories/enterprise-ssd-roadmaps-examined-who-has-dated-512tb-5215d489.html",
+      "title": "Enterprise SSD roadmaps examined: who has dated 512TB drives and 100 million IOPS",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-stock-gets-stunning-upgrade-at-goldman-sachs-78daee96",
+      "url": "/stories/micron-stock-gets-stunning-upgrade-at-goldman-sachs-78daee96.html",
+      "title": "Micron Stock Gets Stunning Upgrade at Goldman Sachs - TradingView",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "musk-says-a-chip-bug-left-tesla-s-ai3-with-1-8-of-ai-09c11e8e",
+      "url": "/stories/musk-says-a-chip-bug-left-tesla-s-ai3-with-1-8-of-ai-09c11e8e.html",
+      "title": "Musk says a chip bug left Tesla's AI3 with 1/8 of AI4 memory bandwidth - MLQ.ai",
+      "tag": "demand",
+      "date": "2026-12-04",
+      "score": 7,
+      "pick": false,
+      "source": "MLQ.ai",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "pr-v-color-launches-exclusive-gbs-lighting-control-w-fcd5a189",
+      "url": "/stories/pr-v-color-launches-exclusive-gbs-lighting-control-w-fcd5a189.html",
+      "title": "(PR) V-Color Launches Exclusive GBS Lighting Control with Single-Module Up to 128GB DDR5-8000 OC RDIMM for Workstation",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-foundry-s-lee-all-three-hbm-makers-chips-valid-889c03aa",
+      "url": "/stories/intel-foundry-s-lee-all-three-hbm-makers-chips-valid-889c03aa.html",
+      "title": "Intel Foundry's Lee: All Three HBM Makers' Chips Validated for Giant AI Packaging - Seoul Economic Daily",
+      "tag": "fab",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "Seoul Economic Daily",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "advanced-packaging-and-ai-chips-drive-materials-inno-98b738df",
+      "url": "/stories/advanced-packaging-and-ai-chips-drive-materials-inno-98b738df.html",
+      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "EE Times",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ai-boom-to-worsen-memory-chip-shortage-in-2027-suppl-7de6337d",
+      "url": "/stories/ai-boom-to-worsen-memory-chip-shortage-in-2027-suppl-7de6337d.html",
+      "title": "AI boom to worsen memory chip shortage in 2027, supply crunch may last until 2029: Deloitte report - ET Enterprise AI",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "ET Enterprise AI",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "innodisk-launches-ddr5-8000-rdimm-for-edge-ai-comput-1a1207e7",
       "url": "/stories/innodisk-launches-ddr5-8000-rdimm-for-edge-ai-comput-1a1207e7.html",
@@ -11,6 +165,17 @@
       "score": 8,
       "pick": false,
       "source": "Military Aerospace",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sandisk-ceo-says-shift-to-slc-could-slow-nand-supply-eff691da",
+      "url": "/stories/sandisk-ceo-says-shift-to-slc-could-slow-nand-supply-eff691da.html",
+      "title": "Sandisk CEO says shift to SLC could slow NAND supply growth - digitimes",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "digitimes",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
@@ -77,6 +242,17 @@
       "score": 8,
       "pick": false,
       "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "dram-prices-rise-for-eighth-month-squeezing-pc-phone-3acf9e62",
+      "url": "/stories/dram-prices-rise-for-eighth-month-squeezing-pc-phone-3acf9e62.html",
+      "title": "DRAM prices rise for eighth month, squeezing PC, phone makers - 매일경제",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "매일경제",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
