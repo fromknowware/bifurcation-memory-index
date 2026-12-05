@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-04T20:46:52.325Z",
-  "count": 3379,
+  "generatedAt": "2026-12-05T07:40:47.937Z",
+  "count": 3384,
   "stories": [
+    {
+      "slug": "ai-memory-crunch-shakes-smartphones-and-pcs-cfcc3159",
+      "url": "/stories/ai-memory-crunch-shakes-smartphones-and-pcs-cfcc3159.html",
+      "title": "AI memory crunch shakes smartphones and PCs - 디지털투데이",
+      "tag": "demand",
+      "date": "2026-12-05",
+      "score": 7,
+      "pick": false,
+      "source": "디지털투데이",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-cost-6cc97631",
+      "url": "/stories/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-cost-6cc97631.html",
+      "title": "TSMC CEO C.C. Wei Jokes Every Meeting With Trump Costs Another $100 Billion, As Trump Says First Advanced 1.4-nanometer Chips Will Be Made In US",
+      "tag": "fab",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "goldman-sachs-just-called-micron-stock-a-buy-here-s-20d19b7a",
+      "url": "/stories/goldman-sachs-just-called-micron-stock-a-buy-here-s-20d19b7a.html",
+      "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet. - The Globe and Mail",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "The Globe and Mail",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "amazon-s-next-ai-chip-is-set-to-use-samsung-and-sk-h-02a2aac8",
+      "url": "/stories/amazon-s-next-ai-chip-is-set-to-use-samsung-and-sk-h-02a2aac8.html",
+      "title": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory - GSMArena.com news - GSMArena.com",
+      "tag": "demand",
+      "date": "2026-12-04",
+      "score": 7,
+      "pick": false,
+      "source": "GSMArena.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "kioxia-cd9p-r-7-68tb-ssd-review-rock-steady-gen-5-pe-f231bedf",
+      "url": "/stories/kioxia-cd9p-r-7-68tb-ssd-review-rock-steady-gen-5-pe-f231bedf.html",
+      "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
+      "tag": "supply",
+      "date": "2026-12-04",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "tsmc-reportedly-slashes-advanced-1-nanometer-chip-de-41659367",
       "url": "/stories/tsmc-reportedly-slashes-advanced-1-nanometer-chip-de-41659367.html",
