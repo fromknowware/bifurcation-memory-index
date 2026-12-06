@@ -1,7 +1,106 @@
 {
-  "generatedAt": "2026-12-05T20:26:30.440Z",
-  "count": 3397,
+  "generatedAt": "2026-12-06T07:27:25.702Z",
+  "count": 3406,
   "stories": [
+    {
+      "slug": "sony-won-t-be-able-to-keep-the-playstation-6-price-a-960c8990",
+      "url": "/stories/sony-won-t-be-able-to-keep-the-playstation-6-price-a-960c8990.html",
+      "title": "Sony won't be able to keep the PlayStation 6 price at $600 without its own DRAM production. - GameGPU",
+      "tag": "supply",
+      "date": "2026-12-06",
+      "score": 8,
+      "pick": false,
+      "source": "GameGPU",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-and-sk-shift-to-ai-memory-as-chinese-rivals-6a02894f",
+      "url": "/stories/samsung-and-sk-shift-to-ai-memory-as-chinese-rivals-6a02894f.html",
+      "title": "Samsung and SK shift to AI memory as Chinese rivals expand in legacy DRAM - Chosunbiz",
+      "tag": "demand",
+      "date": "2026-12-06",
+      "score": 7,
+      "pick": false,
+      "source": "Chosunbiz",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "musk-s-ai5-memory-limit-10x-gain-micron-in-focus-sha-1866ed0b",
+      "url": "/stories/musk-s-ai5-memory-limit-10x-gain-micron-in-focus-sha-1866ed0b.html",
+      "title": "Musk’s AI5 Memory Limit: ~10x Gain, Micron in Focus - shattered.io",
+      "tag": "supply",
+      "date": "2026-12-06",
+      "score": 8,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-nand-outlook-trendforce-s-2027-forecast-neote-1ab25fb7",
+      "url": "/stories/micron-nand-outlook-trendforce-s-2027-forecast-neote-1ab25fb7.html",
+      "title": "Micron NAND outlook: TrendForce’s 2027 forecast - NeoTeo",
+      "tag": "supply",
+      "date": "2026-12-06",
+      "score": 8,
+      "pick": false,
+      "source": "NeoTeo",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nvidia-reportedly-halts-all-server-shipments-for-exp-c7c45879",
+      "url": "/stories/nvidia-reportedly-halts-all-server-shipments-for-exp-c7c45879.html",
+      "title": "NVIDIA Reportedly Halts All Server Shipments for Export Compliance Re-Checks",
+      "tag": "demand",
+      "date": "2026-12-06",
+      "score": 7,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "report-nand-costs-are-pushing-the-switch-2-toward-ga-6287941c",
+      "url": "/stories/report-nand-costs-are-pushing-the-switch-2-toward-ga-6287941c.html",
+      "title": "Report: NAND Costs Are Pushing the Switch 2 Toward Game-Key Cards",
+      "tag": "supply",
+      "date": "2026-12-05",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ai-memory-crunch-creates-a-niche-china-s-cxmt-chases-6fc4211b",
+      "url": "/stories/ai-memory-crunch-creates-a-niche-china-s-cxmt-chases-6fc4211b.html",
+      "title": "AI Memory Crunch Creates a Niche: China's CXMT Chases Micron in Mobile DRAM - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-05",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "memory-market-in-super-boom-yet-inventories-pile-up-414b90bb",
+      "url": "/stories/memory-market-in-super-boom-yet-inventories-pile-up-414b90bb.html",
+      "title": "Memory market in super boom, yet inventories pile up… The paradox of mobile DRAM - 머니투데이",
+      "tag": "supply",
+      "date": "2026-12-05",
+      "score": 8,
+      "pick": false,
+      "source": "머니투데이",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "best-buy-accused-of-taking-4tb-samsung-ssd-during-la-959325cd",
+      "url": "/stories/best-buy-accused-of-taking-4tb-samsung-ssd-during-la-959325cd.html",
+      "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
+      "tag": "supply",
+      "date": "2026-12-05",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "exclusive-qualcomm-s-firewheel-ai-coprocessor-brings-25c2b22b",
       "url": "/stories/exclusive-qualcomm-s-firewheel-ai-coprocessor-brings-25c2b22b.html",
