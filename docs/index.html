@@ -647,6 +647,21 @@ audio{
 .ff-ps{font-family:var(--mono);font-size:9px;padding:2px 6px;background:none;border:1px solid var(--line2);color:var(--dim);cursor:pointer;letter-spacing:0.04em;}
 .ff-ps.active,.ff-ps:hover{color:var(--text);border-color:var(--line);}
 .ff-ps:disabled{opacity:0.25;cursor:default;}
+.ff-pg{font-family:var(--mono);font-size:9px;background:none;border:1px solid var(--line2);color:var(--dim);cursor:pointer;letter-spacing:0.04em;}
+.ff-pg:hover:not(:disabled){color:var(--text);border-color:var(--line);}
+.ff-pg:disabled{opacity:0.25;cursor:default;}
+.tree-toggle{display:none;}
+.feed-pager{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:14px 16px;border-top:1px solid var(--line);flex-shrink:0;
+}
+.pg-btn{
+  font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
+  padding:10px 16px;min-height:40px;border:1px solid var(--line2);background:none;color:var(--text);cursor:pointer;
+}
+.pg-btn:hover:not(:disabled){border-color:var(--ram);color:var(--ram);}
+.pg-btn:disabled{opacity:0.25;cursor:default;}
+.pg-count{font-family:var(--mono);font-size:10px;color:var(--dim);text-align:center;}
 .feed-items{flex:1;}
 .fi{
   padding:16px 20px;border-bottom:1px solid var(--line);
@@ -816,9 +831,11 @@ audio{
   .research-sidebar{padding:20px 24px;}
   .rc-stats-row{flex-wrap:wrap;}
 
-  /* feed: single column, aside as 3-col strip */
-  .feed-layout{grid-template-columns:1fr;}
-  .feed-list{border-right:none;}
+  /* feed: single column, aside as 3-col strip. The whole section scrolls as
+     one surface; before, the list was a nested scroller squeezed under the
+     treemap and only ~300px tall on a phone. */
+  .feed-layout{display:block;flex:none;overflow:visible;}
+  .feed-list{display:block;border-right:none;overflow:visible;}
   .feed-aside{
     border-top:1px solid var(--line);
     padding:16px 20px;
@@ -973,18 +990,33 @@ audio{
   .research-sidebar{padding:14px 12px;}
   audio{height:28px;}
 
-  /* feed: treemap + feed only, hide sidebar entirely */
-  .feed-layout{grid-template-columns:1fr;}
-  .feed-list{border-right:none;}
+  /* feed: stories first. Topic map is a tap-to-open panel, filters are one
+     swipeable row, paging is at the bottom of the list, sidebar is hidden. */
   .feed-aside{display:none!important;}
+  .tree-toggle{
+    display:flex;align-items:center;gap:8px;width:100%;
+    padding:12px;border:0;border-bottom:1px solid var(--line);
+    background:var(--bg1);color:var(--text);cursor:pointer;text-align:left;
+    font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;
+  }
+  .tree-toggle .tt-caret{color:var(--ram);display:inline-block;transition:transform 0.15s;}
+  .tree-toggle[aria-expanded="true"] .tt-caret{transform:rotate(90deg);}
+  .tree-toggle .tt-hint{margin-left:auto;font-weight:400;letter-spacing:0.04em;color:var(--dim);text-transform:none;}
+  #sec-feed .feed-tree-strip{height:230px;}
+  #sec-feed .feed-tree-strip.collapsed{height:0;border-bottom:0;}
   .fi{padding:14px 12px;}
-  .fi-hl{font-size:12px;}
-  .fi-ann{font-size:10px;}
-  /* bigger tap targets for feed controls */
-  .feed-filters{gap:5px 5px;padding:10px 12px;}
-  .ff-chip{padding:7px 11px;font-size:10px;}
-  .ff-ps{padding:6px 10px;font-size:10px;}
-  #pg-prev,#pg-next{padding:6px 11px!important;}
+  .fi-hl{font-size:14px;line-height:1.35;}
+  .fi-ann{font-size:11px;}
+  .feed-filters{
+    flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+    gap:6px;padding:8px 12px;
+  }
+  .feed-filters::-webkit-scrollbar{display:none;}
+  .feed-filters .ff-desk{display:none;}
+  .ff-chip{padding:8px 12px;min-height:36px;font-size:10px;flex-shrink:0;}
+  .ff-count{flex-shrink:0;margin-left:8px;}
+  .feed-pager{padding:14px 12px calc(18px + env(safe-area-inset-bottom));}
+  .pg-btn{flex:1;max-width:140px;}
 }
 
 /* ── SMALL MOBILE ≤374px ────────────────────────── */
@@ -1448,7 +1480,10 @@ audio{
     <div class="sh-rule"></div>
     <span class="sh-meta">Curated events relevant to the RAM cycle · editorially annotated<span id="feed-updated"></span><span> · <a href="/briefing/index.html" style="color:var(--ram);">Briefing</a> · <a href="/stories/index.html" style="color:var(--ram);">Stories</a></span></span>
   </div>
-  <div class="feed-tree-strip">
+  <button class="tree-toggle" id="tree-toggle" type="button" aria-expanded="false" aria-controls="feed-tree-strip">
+    <span class="tt-caret" aria-hidden="true">▸</span> Topic map <span class="tt-hint">tap to explore</span>
+  </button>
+  <div class="feed-tree-strip collapsed" id="feed-tree-strip">
     <feed-tree id="feed-tree-main" src="/feed.xml" max-terms="8" style="display:block;width:100%;height:100%;"></feed-tree>
   </div>
   <div class="feed-layout">
@@ -1463,19 +1498,24 @@ audio{
         <button class="ff-chip macro" data-filter="macro">MACRO</button>
         <div class="ff-sep"></div>
         <button class="ff-chip pick-chip" data-filter="pick">★ PICK</button>
-        <div class="ff-sep"></div>
-        <button class="ff-ps active" data-size="25">25</button>
-        <button class="ff-ps" data-size="50">50</button>
-        <button class="ff-ps" data-size="75">75</button>
+        <div class="ff-sep ff-desk"></div>
+        <button class="ff-ps ff-desk active" data-size="25">25</button>
+        <button class="ff-ps ff-desk" data-size="50">50</button>
+        <button class="ff-ps ff-desk" data-size="75">75</button>
         <span class="ff-count" id="ff-count"></span>
-        <div style="display:flex;gap:4px;margin-left:8px;">
-          <button id="pg-prev" class="ff-ps" style="padding:2px 7px;" disabled>‹</button>
-          <button id="pg-next" class="ff-ps" style="padding:2px 7px;">›</button>
+        <div class="ff-desk" style="display:flex;gap:4px;margin-left:8px;">
+          <button id="pg-prev" class="ff-pg" style="padding:2px 7px;" disabled aria-label="Newer stories">‹</button>
+          <button id="pg-next" class="ff-pg" style="padding:2px 7px;" aria-label="Older stories">›</button>
         </div>
       </div>
       <div class="feed-items">
       <div id="feed-live-items"><div class="fi-loading">Loading live feed…</div></div>
       </div><!-- /.feed-items -->
+      <nav class="feed-pager" aria-label="Feed pages">
+        <button id="pg-prev2" class="pg-btn" type="button" disabled>‹ Newer</button>
+        <span class="pg-count" id="ff-count2" aria-live="polite"></span>
+        <button id="pg-next2" class="pg-btn" type="button">Older ›</button>
+      </nav>
     </div>
     <div class="feed-aside">
       <div class="fa-block">
@@ -2036,6 +2076,47 @@ function guessTag(sourceFeed, title){
   return {cls:'supply', label:'SUPPLY'};
 }
 
+const FEED = [];
+
+function feedItemHTML(it){
+  // Google News descriptions are HTML-entity-escaped, not literal tags,
+  // and some existing entries pick up an extra escaping layer on each
+  // feed refresh (the XML parser only unwraps one) — decode repeatedly
+  // until stable, or a raw <a href="..."> shows up as visible text once
+  // this is rendered, instead of being stripped below.
+  let decoded = it.dirtyExcerpt, prevDecoded;
+  do {
+    prevDecoded = decoded;
+    decoded = decoded.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+  } while (decoded !== prevDecoded);
+  // Normalize: collapse whitespace/newlines, fix common encoding corruption
+  const excerpt = decoded
+    .replace(/<[^>]*>/g, ' ')
+    // A few legacy entries were truncated mid-tag before decoding existed —
+    // a well-formed-pair regex can't match those, so drop a dangling,
+    // never-closed tag at the very end too.
+    .replace(/<[^>]*$/, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/[\r\n\t]+/g, ' ')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/¢/g, "'")
+    .replace(/â€™/g, "'").replace(/â€œ/g, '“').replace(/â€/g, '”')
+    .replace(/ /g, ' ')
+    .trim();
+  const summary = excerpt + (it.riImpl ? ` <em>RI implication:</em> ${it.riImpl}` : '');
+  return `<div class="fi" data-tag="${it.tag}" data-pick="${it.pick?1:0}">
+        <div class="fi-top">
+          <span class="fi-date">${it.dateStr}</span>
+          <span class="fi-tag ${it.tag}">${it.label}</span>
+          ${it.pick?'<span class="fi-tag pick-chip" style="color:var(--ram);border:1px solid rgba(232,164,40,0.3)">★ PICK</span>':''}
+        </div>
+        <a href="${it.story || it.url}" ${it.story?'':'target="_blank" rel="noopener"'} class="fi-hl fi-link">${it.title}</a>
+        ${summary?`<div class="fi-ann">${summary}</div>`:''}
+        <div class="fi-src">${it.author}${it.story?` · <a href="${it.url}" target="_blank" rel="noopener" style="color:var(--dim);">source ↗</a>`:''}</div>
+      </div>`;
+}
+
 async function loadFeed(){
   const container = document.getElementById('feed-live-items');
   if(!container || container.dataset.loaded) return;
@@ -2056,8 +2137,11 @@ async function loadFeed(){
       container.innerHTML = '<div class="fi-empty">Feed is empty — the next GitHub Actions refresh runs within 6 hours.<br>Check back after it completes.</div>';
       return;
     }
+    // Keep a light row per story; build DOM only for the page being shown.
+    // (Building all ~3,400 stories made a 30k-node page — too heavy for a phone.)
     const treeItems = [];
-    container.innerHTML = entries.map(e=>{
+    FEED.length = 0;
+    entries.forEach(e=>{
       const title   = e.querySelector('title')?.textContent || '';
       const url     = e.querySelector('link')?.getAttribute('href') || '#';
       const story   = e.querySelector('link[rel="related"]')?.getAttribute('href') || '';
@@ -2065,32 +2149,6 @@ async function loadFeed(){
       const riSplit = rawSummary.indexOf(' RI implication: ');
       const dirtyExcerpt = riSplit >= 0 ? rawSummary.slice(0, riSplit) : rawSummary;
       const riImpl  = riSplit >= 0 ? rawSummary.slice(riSplit + 17) : '';
-      // Google News descriptions are HTML-entity-escaped, not literal tags,
-      // and some existing entries pick up an extra escaping layer on each
-      // feed refresh (the XML parser only unwraps one) — decode repeatedly
-      // until stable, or a raw <a href="..."> shows up as visible text once
-      // this is rendered, instead of being stripped below.
-      let decoded = dirtyExcerpt, prevDecoded;
-      do {
-        prevDecoded = decoded;
-        decoded = decoded.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-          .replace(/&quot;/g, '"').replace(/&#39;/g, "'");
-      } while (decoded !== prevDecoded);
-      // Normalize: collapse whitespace/newlines, fix common encoding corruption
-      const excerpt = decoded
-        .replace(/<[^>]*>/g, ' ')
-        // A few legacy entries were truncated mid-tag before decoding existed —
-        // a well-formed-pair regex can't match those, so drop a dangling,
-        // never-closed tag at the very end too.
-        .replace(/<[^>]*$/, ' ')
-        .replace(/&nbsp;/g, ' ')
-        .replace(/[\r\n\t]+/g, ' ')
-        .replace(/\s{2,}/g, ' ')
-        .replace(/¢/g, "'")
-        .replace(/â€™/g, "'").replace(/â€œ/g, '“').replace(/â€/g, '”')
-        .replace(/ /g, ' ')
-        .trim();
-      const summary = excerpt + (riImpl ? ` <em>RI implication:</em> ${riImpl}` : '');
       const updated = e.querySelector('updated')?.textContent || '';
       const author  = e.querySelector('name')?.textContent || '';
       const cats    = Array.from(e.querySelectorAll('category')).map(c=>c.getAttribute('term')||'');
@@ -2099,17 +2157,8 @@ async function loadFeed(){
       const tag     = storedTag ? TAG_META[storedTag] || guessTag('', title) : guessTag(cats.find(c=>c&&c!=='editorial-pick')||'', title);
       const dateStr = updated ? updated.slice(0,10) : '';
       treeItems.push({ title, tag: tag.cls, source: author, editorialPick: isPick, riImplication: riImpl });
-      return `<div class="fi" data-tag="${tag.cls}" data-pick="${isPick?1:0}">
-        <div class="fi-top">
-          <span class="fi-date">${dateStr}</span>
-          <span class="fi-tag ${tag.cls}">${tag.label}</span>
-          ${isPick?'<span class="fi-tag pick-chip" style="color:var(--ram);border:1px solid rgba(232,164,40,0.3)">★ PICK</span>':''}
-        </div>
-        <a href="${story || url}" ${story?'':'target="_blank" rel="noopener"'} class="fi-hl fi-link">${title}</a>
-        ${summary?`<div class="fi-ann">${summary}</div>`:''}
-        <div class="fi-src">${author}${story?` · <a href="${url}" target="_blank" rel="noopener" style="color:var(--dim);">source ↗</a>`:''}</div>
-      </div>`;
-    }).join('');
+      FEED.push({ tag: tag.cls, label: tag.label, pick: isPick, title, url, story, dirtyExcerpt, riImpl, author, dateStr });
+    });
     if(window._feedFilterHook) window._feedFilterHook();
     ['feed-tree-main', 'feed-tree-index', 'feed-tree-home'].forEach(id => {
       document.getElementById(id)?.setData(treeItems);
@@ -2174,42 +2223,35 @@ document.querySelector('.hd-brand').addEventListener('click',()=>{
   let pageSize  = 25;
 
   function getFiltered(){
-    const items = [...document.querySelectorAll('.feed-items .fi')];
-    return items.filter(el=>{
-      const tagEl  = el.querySelector('.fi-tag:not(.pick-chip)');
-      const tag    = tagEl ? tagEl.className.replace('fi-tag','').trim() : 'supply';
-      const isPick = el.innerHTML.includes('★ PICK') || el.dataset.pick === '1';
-      return (activeTag === 'all' || tag === activeTag) && (!pickOnly || isPick);
-    });
+    return FEED.filter(it => (activeTag === 'all' || it.tag === activeTag) && (!pickOnly || it.pick));
   }
 
   function applyFilters(){
-    const all      = [...document.querySelectorAll('.feed-items .fi')];
+    if(!FEED.length) return;                       // feed not loaded yet; the load hook calls back
     const filtered = getFiltered();
-    const start    = page * pageSize;
-    const end      = start + pageSize;
-    const pageItems= new Set(filtered.slice(start, end));
+    const maxPage  = Math.max(0, Math.ceil(filtered.length / pageSize) - 1);
+    if(page > maxPage) page = maxPage;
+    const start = page * pageSize;
+    const end   = start + pageSize;
 
-    all.forEach(el => el.style.display = pageItems.has(el) ? '' : 'none');
+    document.getElementById('feed-live-items').innerHTML =
+      filtered.slice(start, end).map(feedItemHTML).join('') ||
+      '<div class="fi-empty">No stories match this filter.</div>';
 
-    const countEl = document.getElementById('ff-count');
-    if(countEl){
-      const total = filtered.length;
-      const from  = Math.min(start + 1, total);
-      const to    = Math.min(end, total);
-      countEl.textContent = total === 0 ? '0 items'
-        : total <= pageSize  ? `${total} items`
-        : `${from}–${to} of ${total}`;
-    }
-    updatePager(filtered.length);
+    const total = filtered.length;
+    const from  = Math.min(start + 1, total);
+    const to    = Math.min(end, total);
+    const label = total === 0 ? '0 items'
+      : total <= pageSize  ? `${total} items`
+      : `${from}–${to} of ${total}`;
+    ['ff-count','ff-count2'].forEach(id => { const el = document.getElementById(id); if(el) el.textContent = label; });
+    updatePager(total);
   }
 
   function updatePager(total){
     const maxPage = Math.max(0, Math.ceil(total / pageSize) - 1);
-    const prev = document.getElementById('pg-prev');
-    const next = document.getElementById('pg-next');
-    if(prev) prev.disabled = page === 0;
-    if(next) next.disabled = page >= maxPage;
+    ['pg-prev','pg-prev2'].forEach(id => { const b = document.getElementById(id); if(b) b.disabled = page === 0; });
+    ['pg-next','pg-next2'].forEach(id => { const b = document.getElementById(id); if(b) b.disabled = page >= maxPage; });
   }
 
   function initFilters(){
@@ -2233,17 +2275,35 @@ document.querySelector('.hd-brand').addEventListener('click',()=>{
 
     // Page size buttons
     bar.addEventListener('click', e=>{
-      const ps = e.target.closest('.ff-ps');
+      const ps = e.target.closest('.ff-ps[data-size]');
       if(!ps) return;
-      pageSize = parseInt(ps.dataset.size);
+      pageSize = parseInt(ps.dataset.size, 10);
       page = 0;
       bar.querySelectorAll('.ff-ps').forEach(b=>b.classList.toggle('active', b===ps));
       applyFilters();
     });
 
     // Prev / Next
-    document.getElementById('pg-prev')?.addEventListener('click', ()=>{ if(page>0){ page--; applyFilters(); } });
-    document.getElementById('pg-next')?.addEventListener('click', ()=>{ page++; applyFilters(); });
+    const toListTop = () => {
+      const sec = document.getElementById('sec-feed');
+      const list = document.querySelector('.feed-list');
+      if(sec) sec.scrollTop = 0;
+      if(list) list.scrollTop = 0;
+    };
+    ['pg-prev','pg-prev2'].forEach(id => document.getElementById(id)?.addEventListener('click', ()=>{
+      if(page>0){ page--; applyFilters(); toListTop(); }
+    }));
+    ['pg-next','pg-next2'].forEach(id => document.getElementById(id)?.addEventListener('click', ()=>{
+      page++; applyFilters(); toListTop();
+    }));
+
+    // Phones: the topic map is collapsed until asked for
+    const tt = document.getElementById('tree-toggle');
+    const strip = document.getElementById('feed-tree-strip');
+    tt?.addEventListener('click', ()=>{
+      const open = strip.classList.toggle('collapsed') === false;
+      tt.setAttribute('aria-expanded', String(open));
+    });
   }
 
   // Called from treemap cell-click — navigate to feed and pre-filter
