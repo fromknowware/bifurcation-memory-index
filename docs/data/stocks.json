@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:25:21Z",
+  "updated": "2026-12-11T06:17:32Z",
   "source": "yfinance via GitHub Actions",
   "tickers": [
     {
@@ -8,13 +8,12 @@
       "tier": "manufacturer",
       "tier_label": "DRAM Manufacturer",
       "exchange": "NASDAQ",
-      "price": 739.08,
-      "prev_close": 656.0,
-      "change": 83.08,
-      "change_pct": 12.66,
-      "mkt_cap_b": 838.8,
+      "price": 709.77,
+      "prev_close": 742.66,
+      "change": -32.89,
+      "change_pct": -4.43,
+      "mkt_cap_b": 805.5,
       "sparkline": [
-        601.25,
         646.95,
         690.46,
         731.58,
@@ -23,7 +22,8 @@
         727.08,
         678.12,
         665.15,
-        739.08
+        739.08,
+        709.77
       ]
     },
     {
@@ -33,13 +33,12 @@
       "tier_label": "DRAM Manufacturer",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 188600.0,
-      "prev_close": 181500.0,
-      "change": 7100.0,
-      "change_pct": 3.91,
-      "mkt_cap_b": 1228149.5,
+      "price": 176900.0,
+      "prev_close": 188300.0,
+      "change": -11400.0,
+      "change_pct": -6.05,
+      "mkt_cap_b": 1151960.0,
       "sparkline": [
-        179100.0,
         191700.0,
         193200.0,
         195500.0,
@@ -48,7 +47,8 @@
         185500.0,
         187000.0,
         182400.0,
-        188600.0
+        186900.0,
+        176900.0
       ]
     },
     {
@@ -58,13 +58,12 @@
       "tier_label": "DRAM Manufacturer",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 1282000.0,
-      "prev_close": 1235500.0,
-      "change": 46500.0,
-      "change_pct": 3.76,
-      "mkt_cap_b": 904032.2,
+      "price": 1171000.0,
+      "prev_close": 1271000.0,
+      "change": -100000.0,
+      "change_pct": -7.87,
+      "mkt_cap_b": 825758.0,
       "sparkline": [
-        1110000.0,
         1237000.0,
         1260000.0,
         1291000.0,
@@ -73,7 +72,8 @@
         1234000.0,
         1270000.0,
         1229000.0,
-        1282000.0
+        1268000.0,
+        1171000.0
       ]
     },
     {
@@ -82,13 +82,12 @@
       "tier": "demand_driver",
       "tier_label": "HBM Demand",
       "exchange": "NASDAQ",
-      "price": 132.82,
-      "prev_close": 129.76,
-      "change": 3.06,
-      "change_pct": 2.36,
-      "mkt_cap_b": 3207.2,
+      "price": 125.57,
+      "prev_close": 136.9,
+      "change": -11.33,
+      "change_pct": -8.28,
+      "mkt_cap_b": 3032.1,
       "sparkline": [
-        149.06,
         150.25,
         152.31,
         156.42,
@@ -97,7 +96,8 @@
         138.81,
         130.87,
         129.86,
-        132.82
+        132.82,
+        125.57
       ]
     },
     {
@@ -106,22 +106,22 @@
       "tier": "demand_driver",
       "tier_label": "HBM Demand",
       "exchange": "NYSE",
-      "price": 341.43,
-      "prev_close": 337.01,
-      "change": 4.42,
-      "change_pct": 1.31,
-      "mkt_cap_b": 1770.8,
+      "price": 324.26,
+      "prev_close": 347.78,
+      "change": -23.52,
+      "change_pct": -6.76,
+      "mkt_cap_b": 1681.8,
       "sparkline": [
-        342.34,
-        353.34,
-        365.37,
-        378.32,
-        370.61,
-        376.05,
-        358.41,
-        340.8,
-        337.64,
-        341.43
+        352.24,
+        364.24,
+        377.15,
+        369.46,
+        374.88,
+        357.3,
+        339.74,
+        336.59,
+        340.37,
+        324.26
       ]
     },
     {
@@ -130,13 +130,12 @@
       "tier": "demand_driver",
       "tier_label": "HBM Demand",
       "exchange": "NASDAQ",
-      "price": 437.85,
-      "prev_close": 416.39,
-      "change": 21.46,
-      "change_pct": 5.15,
-      "mkt_cap_b": 724.7,
+      "price": 407.45,
+      "prev_close": 444.57,
+      "change": -37.12,
+      "change_pct": -8.35,
+      "mkt_cap_b": 674.4,
       "sparkline": [
-        406.03,
         424.54,
         427.78,
         463.7,
@@ -145,7 +144,8 @@
         451.14,
         428.69,
         418.96,
-        437.85
+        437.85,
+        407.45
       ]
     },
     {
@@ -154,13 +154,12 @@
       "tier": "downstream",
       "tier_label": "Downstream Consumer",
       "exchange": "NASDAQ",
-      "price": 57.55,
-      "prev_close": 54.65,
-      "change": 2.9,
-      "change_pct": 5.31,
-      "mkt_cap_b": 305.9,
+      "price": 53.28,
+      "prev_close": 57.75,
+      "change": -4.47,
+      "change_pct": -7.74,
+      "mkt_cap_b": 283.2,
       "sparkline": [
-        54.47,
         57.4,
         59.2,
         62.54,
@@ -169,7 +168,8 @@
         58.51,
         55.64,
         55.35,
-        57.55
+        57.55,
+        53.28
       ]
     },
     {
@@ -178,13 +178,12 @@
       "tier": "downstream",
       "tier_label": "Downstream Consumer",
       "exchange": "NASDAQ",
-      "price": 160.97,
-      "prev_close": 155.6,
-      "change": 5.37,
-      "change_pct": 3.45,
-      "mkt_cap_b": 172.2,
+      "price": 151.96,
+      "prev_close": 160.83,
+      "change": -8.87,
+      "change_pct": -5.52,
+      "mkt_cap_b": 162.6,
       "sparkline": [
-        167.73,
         178.28,
         169.79,
         169.73,
@@ -193,7 +192,8 @@
         161.97,
         155.93,
         156.7,
-        160.97
+        160.97,
+        151.96
       ]
     },
     {
@@ -202,13 +202,12 @@
       "tier": "downstream",
       "tier_label": "Downstream Consumer",
       "exchange": "NASDAQ",
-      "price": 315.12,
-      "prev_close": 295.0,
-      "change": 20.12,
-      "change_pct": 6.82,
-      "mkt_cap_b": 118.0,
+      "price": 296.74,
+      "prev_close": 320.0,
+      "change": -23.26,
+      "change_pct": -7.27,
+      "mkt_cap_b": 111.1,
       "sparkline": [
-        272.31,
         291.95,
         321.46,
         337.04,
@@ -217,7 +216,8 @@
         315.64,
         298.83,
         298.52,
-        315.12
+        315.12,
+        296.74
       ]
     },
     {
@@ -226,13 +226,12 @@
       "tier": "downstream",
       "tier_label": "Downstream Consumer",
       "exchange": "NASDAQ",
-      "price": 537.92,
-      "prev_close": 509.0,
-      "change": 28.92,
-      "change_pct": 5.68,
-      "mkt_cap_b": 123.5,
+      "price": 504.57,
+      "prev_close": 537.7,
+      "change": -33.13,
+      "change_pct": -6.16,
+      "mkt_cap_b": 115.8,
       "sparkline": [
-        472.33,
         509.66,
         563.59,
         593.65,
@@ -241,7 +240,8 @@
         543.12,
         509.63,
         513.79,
-        537.92
+        537.92,
+        504.57
       ]
     },
     {
@@ -251,13 +251,12 @@
       "tier_label": "DRAM Manufacturer",
       "exchange": "STAR Market",
       "currency": "CNY",
-      "price": 41.99,
-      "prev_close": 40.9,
-      "change": 1.09,
-      "change_pct": 2.67,
-      "mkt_cap_b": 2850.5,
+      "price": 39.97,
+      "prev_close": 41.76,
+      "change": -1.79,
+      "change_pct": -4.29,
+      "mkt_cap_b": 2713.3,
       "sparkline": [
-        36.93,
         39.82,
         39.27,
         39.45,
@@ -266,7 +265,8 @@
         39.0,
         39.9,
         40.9,
-        41.99
+        41.75,
+        39.97
       ]
     }
   ]
