@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-10T14:25:47.453Z",
-  "count": 3619,
+  "generatedAt": "2026-12-11T09:13:29.260Z",
+  "count": 3625,
   "stories": [
+    {
+      "slug": "toward-a-2-6t-semiconductor-market-can-you-trust-you-23a9fc8b",
+      "url": "/stories/toward-a-2-6t-semiconductor-market-can-you-trust-you-23a9fc8b.html",
+      "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+      "tag": "supply",
+      "date": "2026-12-11",
+      "score": 8,
+      "pick": false,
+      "source": "EE Times",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "pr-team-group-readies-new-ddr5-10400-specification-f-fa6a3802",
+      "url": "/stories/pr-team-group-readies-new-ddr5-10400-specification-f-fa6a3802.html",
+      "title": "(PR) Team Group Readies New DDR5-10400 Specification for T-Force Xtreem CKD",
+      "tag": "supply",
+      "date": "2026-12-11",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-explores-hbm-with-built-in-compute-to-take-a8fcd606",
+      "url": "/stories/sk-hynix-explores-hbm-with-built-in-compute-to-take-a8fcd606.html",
+      "title": "SK hynix Explores HBM With Built-In Compute to Take Load Off GPUs",
+      "tag": "demand",
+      "date": "2026-12-11",
+      "score": 7,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "team-group-launches-t-force-delta-rgb-ull-and-vulcan-a489f753",
+      "url": "/stories/team-group-launches-t-force-delta-rgb-ull-and-vulcan-a489f753.html",
+      "title": "Team Group launches T-Force Deltaα RGB ULL and Vulcanα ULL DDR5 memory kits",
+      "tag": "supply",
+      "date": "2026-12-10",
+      "score": 8,
+      "pick": false,
+      "source": "KitGuru",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nvidia-warns-it-may-face-export-control-fines-over-s-44f25b4a",
+      "url": "/stories/nvidia-warns-it-may-face-export-control-fines-over-s-44f25b4a.html",
+      "title": "Nvidia warns it may face export control fines over shipments to Taiwan customer",
+      "tag": "macro",
+      "date": "2026-12-10",
+      "score": 6,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "samsung-portable-ssd-p7-1tb-review-a-bursty-good-fir-3b3da545",
+      "url": "/stories/samsung-portable-ssd-p7-1tb-review-a-bursty-good-fir-3b3da545.html",
+      "title": "Samsung Portable SSD P7 1TB review: A bursty, good first impression",
+      "tag": "supply",
+      "date": "2026-12-10",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "gigabyte-chairman-says-firm-will-vet-customers-befor-72b91a24",
       "url": "/stories/gigabyte-chairman-says-firm-will-vet-customers-befor-72b91a24.html",
