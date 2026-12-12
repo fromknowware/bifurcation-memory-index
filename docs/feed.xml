@@ -5,11 +5,375 @@
   <subtitle>DRAM prices, semiconductor trade, and macroeconomic signals curated by The Ramification Index.</subtitle>
   <link href="https://ram-index.com/feed.xml" rel="self" />
   <link href="https://ram-index.com" />
-  <updated>2026-12-11T09:13:20.200Z</updated>
+  <updated>2026-12-12T05:51:44.087Z</updated>
   <generator>ram-index-feed/2.0 (github-actions)</generator>
   <author><name>Khayyam Wakil / Knowware Institute</name></author>
   <rights>CC BY 4.0 — Knowware Institute</rights>
 
+  <entry>
+    <id>https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026</id>
+    <title type="html">FOMC Summary of Economic Projections, December 2026</title>
+    <link href="https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026" />
+    <link rel="related" href="/stories/fomc-summary-of-economic-projections-december-2026-163bf0ec.html" />
+    <updated>2026-12-14T14:00:00.000Z</updated>
+    <author><name>FRED Blog</name></author>
+    <summary type="html"> RI implication: Provides macro context for judging whether the current RI surge is expansionary or contractionary.</summary>
+    <category term="opml" />
+    <category term="tag:macro" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Provides macro context for judging whether the current RI surge is expansionary or contractionary.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 6/10 — Deterministic MACRO signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiugFBVV95cUxNUW5NS1ZRb3JvMG0wT2gzRllVcEJwXzFseENERUpqRHQ1czFIOUJ6b0MteWVhZ3F4cUVzc2JQaG50cHYza0FnbWo5Xzd3T0ROQ2E5MFp6b2hqVnVNa0IyU1NZdlhqV1VqUkhFTEtiN1BZNUctX1dxYWxEendYcG5Jbi16bWJuaGdwWTdpVDllS2pFTkVfM0JGUHp1SURjM2Zfb3AzUTRtZzNOQ0pHT2ttdWJ1QnU3VnJyTFE?oc=5</id>
+    <title type="html">DDR5 Spot Prices Fall For Fifth Straight Week, But DRAM Modules Aren't Getting Cheaper - OpenCritic</title>
+    <link href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNUW5NS1ZRb3JvMG0wT2gzRllVcEJwXzFseENERUpqRHQ1czFIOUJ6b0MteWVhZ3F4cUVzc2JQaG50cHYza0FnbWo5Xzd3T0ROQ2E5MFp6b2hqVnVNa0IyU1NZdlhqV1VqUkhFTEtiN1BZNUctX1dxYWxEendYcG5Jbi16bWJuaGdwWTdpVDllS2pFTkVfM0JGUHp1SURjM2Zfb3AzUTRtZzNOQ0pHT2ttdWJ1QnU3VnJyTFE?oc=5" />
+    <link rel="related" href="/stories/ddr5-spot-prices-fall-for-fifth-straight-week-but-dr-b883213f.html" />
+    <updated>2026-12-12T02:58:55.000Z</updated>
+    <author><name>OpenCritic</name></author>
+    <summary type="html">DDR5 Spot Prices Fall For Fifth Straight Week, But DRAM Modules Aren't Getting Cheaper OpenCritic RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;DDR5 Spot Prices Fall For Fifth Straight Week, But DRAM Modules Aren't Getting Cheaper OpenCritic&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM1lBNEhGNGVhdEo4X3M4NXZIZDNlQ1FoN21aZHo1TVpPUkpUMC0zQUZzY2tCb091WVI3ZnBqVTR4a1BBODBCci0wSlhZNW1xS1lSeDI4bkdzNjFFNnRuNnlCclBrdmFyaUppZFY4b1FBRk1STG1WRk5CaFJPNXdMWktpbzdYeWd3eXdRUkhyeThEOXFHMzJKWGowZVZCN0d6bEUxVTFNNmQ0ZXlnREVSeFNDOXNxR3JST2FNYjlwNGhWdDNLQlBfVHlJa0pkdDdjZ0NKcm9HeEF1Zw?oc=5</id>
+    <title type="html">Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron - TIKR.com</title>
+    <link href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM1lBNEhGNGVhdEo4X3M4NXZIZDNlQ1FoN21aZHo1TVpPUkpUMC0zQUZzY2tCb091WVI3ZnBqVTR4a1BBODBCci0wSlhZNW1xS1lSeDI4bkdzNjFFNnRuNnlCclBrdmFyaUppZFY4b1FBRk1STG1WRk5CaFJPNXdMWktpbzdYeWd3eXdRUkhyeThEOXFHMzJKWGowZVZCN0d6bEUxVTFNNmQ0ZXlnREVSeFNDOXNxR3JST2FNYjlwNGhWdDNLQlBfVHlJa0pkdDdjZ0NKcm9HeEF1Zw?oc=5" />
+    <link rel="related" href="/stories/nvidia-s-lpx-rack-carries-12-tb-of-ddr5-per-semianal-53bec05a.html" />
+    <updated>2026-12-11T23:03:45.000Z</updated>
+    <author><name>TIKR.com</name></author>
+    <summary type="html">Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron TIKR.com RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMi1AFBVV95cUxObXFBdVdaaVhVQWxnNTh6YXpSWnJ5MzdMTFhTT0RqZ1dIZFBTUV9rZElpWHg5WjhEZ0M0ckVmdU4taUpJSThLOU1JcFBZWkZGSEJ2MFdDODhqVzJHeThjUFZzdFdKd3JDWWtRLUNBS0RBUFZTb0tJMnducGYyWGwwVGlhR0c5bWRleXd2dDZZTTlieDU3LWx4VVJSU1AtX185c3JCQXRna0hzMVQ1UlJXNDhpNVdGWGRKdHhmMTcwWnNKU3poLUhRNzFvdnVqSE5oTHV6dNIB2gFBVV95cUxORmhfM0R6b1BSaUduaFJGdWI1a0NxcnFtdUc5NVktT2ZfVm5CT0ZxRzhUVDItMU9UZ0U4Vno0OUVoOUJIbVM5NVhfY3BXeEtPUGdFYnIzLUxHTGVVRUI0QWJFdG1YenFqeDlObFBsaVp5U2pKNGpvSzFrQkpldExpSkxmb3BCeTk4LXUxMFFSbjBfMlN2TTlKSjVoekRtRUgtNmcxLWpaNXNOcURGblVJQjJfcmt6MVRzMkpuVjVFZk5TS0ZPcHdldkI2US01dU1SWWVuZGdrUXNLdw?oc=5</id>
+    <title type="html">China Wants To Challenge DRAM With Revolutionary 2D Memory Chips That Could Consume 99% Less Energy When Writing Data - Wccftech</title>
+    <link href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxObXFBdVdaaVhVQWxnNTh6YXpSWnJ5MzdMTFhTT0RqZ1dIZFBTUV9rZElpWHg5WjhEZ0M0ckVmdU4taUpJSThLOU1JcFBZWkZGSEJ2MFdDODhqVzJHeThjUFZzdFdKd3JDWWtRLUNBS0RBUFZTb0tJMnducGYyWGwwVGlhR0c5bWRleXd2dDZZTTlieDU3LWx4VVJSU1AtX185c3JCQXRna0hzMVQ1UlJXNDhpNVdGWGRKdHhmMTcwWnNKU3poLUhRNzFvdnVqSE5oTHV6dNIB2gFBVV95cUxORmhfM0R6b1BSaUduaFJGdWI1a0NxcnFtdUc5NVktT2ZfVm5CT0ZxRzhUVDItMU9UZ0U4Vno0OUVoOUJIbVM5NVhfY3BXeEtPUGdFYnIzLUxHTGVVRUI0QWJFdG1YenFqeDlObFBsaVp5U2pKNGpvSzFrQkpldExpSkxmb3BCeTk4LXUxMFFSbjBfMlN2TTlKSjVoekRtRUgtNmcxLWpaNXNOcURGblVJQjJfcmt6MVRzMkpuVjVFZk5TS0ZPcHdldkI2US01dU1SWWVuZGdrUXNLdw?oc=5" />
+    <link rel="related" href="/stories/china-wants-to-challenge-dram-with-revolutionary-2d-8a58a4ae.html" />
+    <updated>2026-12-11T21:34:02.000Z</updated>
+    <author><name>Wccftech</name></author>
+    <summary type="html">China Wants To Challenge DRAM With Revolutionary 2D Memory Chips That Could Consume 99% Less Energy When Writing Data Wccftech RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;China Wants To Challenge DRAM With Revolutionary 2D Memory Chips That Could Consume 99% Less Energy When Writing Data Wccftech&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/</id>
+    <title type="html">China Wants To Challenge DRAM With Revolutionary 2D Memory Chips That Could Consume 99% Less Energy When Writing Data</title>
+    <link href="https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/" />
+    <link rel="related" href="/stories/china-wants-to-challenge-dram-with-revolutionary-2d-540f677e.html" />
+    <updated>2026-12-11T21:34:02.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting on a fundamentally different approach to memory technology that could eventually challenge both conventional DRAM and NAND flash storage. What's particularly interesting is that Lenovo is already backing the project. China's Revolutionary 2D Memory Technology Promises DRAM-Like RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting on a fundamentally different approach to memory technology that could eventually challenge both conventional DRAM and NAND flash storage. What's particularly interesting is that Lenovo is already backing the project. China's Revolutionary 2D Memory Technology Promises DRAM-Like&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/</id>
+    <title type="html">Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare</title>
+    <link href="https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/" />
+    <link rel="related" href="/stories/macronix-nvm-overcoming-next-gen-storage-hurdles-in-36bcf377.html" />
+    <updated>2026-12-11T21:11:05.000Z</updated>
+    <author><name>EE Times</name></author>
+    <summary type="html"> RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW80T2R1Q0w5Z2dZNnpRM1c4Q3VsdTdJTHNnR0xoN3kzdUVPSUZ0TXQyUE42TGstRHd1cVkySXVYNWVLOTVmZG9USEcwc2I0dGpzX05KWHNRY3hJcjREdkdtQjN1bGI4NWlkNmYyaGpvM0JqSlE1WEdONDRWcGhWb28tN0JPem5oOWJhSHA5YlVWWEdIaWotcDlkNk9PVHNsYk41ckhvaGh0bHJhc21uMW9OMTdTSjhEWnhVT3cyZ2hZZw?oc=5</id>
+    <title type="html">Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early - TIKR.com</title>
+    <link href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW80T2R1Q0w5Z2dZNnpRM1c4Q3VsdTdJTHNnR0xoN3kzdUVPSUZ0TXQyUE42TGstRHd1cVkySXVYNWVLOTVmZG9USEcwc2I0dGpzX05KWHNRY3hJcjREdkdtQjN1bGI4NWlkNmYyaGpvM0JqSlE1WEdONDRWcGhWb28tN0JPem5oOWJhSHA5YlVWWEdIaWotcDlkNk9PVHNsYk41ckhvaGh0bHJhc21uMW9OMTdTSjhEWnhVT3cyZ2hZZw?oc=5" />
+    <link rel="related" href="/stories/samsung-reportedly-lifted-q4-dram-contract-prices-ab-15a0edc7.html" />
+    <updated>2026-12-11T20:30:22.000Z</updated>
+    <author><name>TIKR.com</name></author>
+    <summary type="html">Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early TIKR.com RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3ExZXB1Sm80MGtmRnA0cWFfMVk5OTBfTjdKbXZCd0Ewd0hleFVJMURjMHBnNmpubUhENjJLbHpxUy10RTZrOUtkbTc2VDhOMGM5TEd0dkkxUmZsUHEwOHVMUUQ0YnVYNEluMWI0bHU4QS1DVElxaHdtSUtmRUxmT2g2cXIwV2N3NzZ5dzJENzBMWDRfV21Ldzdyc3ZDRUFLUjRJ?oc=5</id>
+    <title type="html">Micron’s CEO Claims “30% Lower Power Than Competitors.” That’s a Shot at SK Hynix - TIKR.com</title>
+    <link href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3ExZXB1Sm80MGtmRnA0cWFfMVk5OTBfTjdKbXZCd0Ewd0hleFVJMURjMHBnNmpubUhENjJLbHpxUy10RTZrOUtkbTc2VDhOMGM5TEd0dkkxUmZsUHEwOHVMUUQ0YnVYNEluMWI0bHU4QS1DVElxaHdtSUtmRUxmT2g2cXIwV2N3NzZ5dzJENzBMWDRfV21Ldzdyc3ZDRUFLUjRJ?oc=5" />
+    <link rel="related" href="/stories/micron-s-ceo-claims-30-lower-power-than-competitors-2bbd28f1.html" />
+    <updated>2026-12-11T20:12:48.000Z</updated>
+    <author><name>TIKR.com</name></author>
+    <summary type="html">Micron’s CEO Claims “30% Lower Power Than Competitors.” That’s a Shot at SK Hynix TIKR.com RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:Samsung SK Hynix Micron earnings" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Micron’s CEO Claims “30% Lower Power Than Competitors.” That’s a Shot at SK Hynix TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMilAFBVV95cUxNMjNEaURMNURBeExJaHZaWmhFWVNCQkRpdjV1ZkRuUEVEN1Y2eVM3U05kaHdMQlFqS0puNDg0V1Q1QVdOd0JRNE9MSGVFNTY5OFFjZ1RjTklHQzduaWhhaHljYXVnazZiVTlFREQwRk9kTXprdENJUEFxaWkxYzhtempfSW01dWllN1RnZlB5VVlXcFc1?oc=5</id>
+    <title type="html">Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron - Yahoo Finance</title>
+    <link href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNMjNEaURMNURBeExJaHZaWmhFWVNCQkRpdjV1ZkRuUEVEN1Y2eVM3U05kaHdMQlFqS0puNDg0V1Q1QVdOd0JRNE9MSGVFNTY5OFFjZ1RjTklHQzduaWhhaHljYXVnazZiVTlFREQwRk9kTXprdENJUEFxaWkxYzhtempfSW01dWllN1RnZlB5VVlXcFc1?oc=5" />
+    <link rel="related" href="/stories/nvidia-s-lpx-rack-carries-12-tb-of-ddr5-per-semianal-cc76deb8.html" />
+    <updated>2026-12-11T18:21:24.000Z</updated>
+    <author><name>Yahoo Finance</name></author>
+    <summary type="html">Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron Yahoo Finance RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:DDR5 market" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron Yahoo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin</id>
+    <title type="html">Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them</title>
+    <link href="https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin" />
+    <link rel="related" href="/stories/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-be2c2fa2.html" />
+    <updated>2026-12-11T17:49:54.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDFZZGtjeFBMekdzRFNYSHE4Sm9LcE5MNHV0QWUxaG9mSWVSR2ROUmJtMmxXNzZKV1FCMGlCVWZKbFhrSzNvUzRXTXNIQ010dGl3VllMSUJ5aDZvV3pGQnExM1lPQ01Cc0E5RkJlZkxMaW5FSzRXMDFiejNFT3pacFY0alY5OGZVLTRmVWlfeDFkVExBcm81TG44SXZnU3UtVHExWlQ2T0FFeWRjYVpIcWMzaFhaSkhfRDNBd0FVRWlqeTd0MW9r?oc=5</id>
+    <title type="html">Sandisk Sinks 16% in a Week as Bernstein Sees Memory Prices “Peak in 6/12 Months.” Is the Selling Overdone? - TIKR.com</title>
+    <link href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOeDFZZGtjeFBMekdzRFNYSHE4Sm9LcE5MNHV0QWUxaG9mSWVSR2ROUmJtMmxXNzZKV1FCMGlCVWZKbFhrSzNvUzRXTXNIQ010dGl3VllMSUJ5aDZvV3pGQnExM1lPQ01Cc0E5RkJlZkxMaW5FSzRXMDFiejNFT3pacFY0alY5OGZVLTRmVWlfeDFkVExBcm81TG44SXZnU3UtVHExWlQ2T0FFeWRjYVpIcWMzaFhaSkhfRDNBd0FVRWlqeTd0MW9r?oc=5" />
+    <link rel="related" href="/stories/sandisk-sinks-16-in-a-week-as-bernstein-sees-memory-6dc58cfa.html" />
+    <updated>2026-12-11T17:32:37.000Z</updated>
+    <author><name>TIKR.com</name></author>
+    <summary type="html">Sandisk Sinks 16% in a Week as Bernstein Sees Memory Prices “Peak in 6/12 Months.” Is the Selling Overdone? TIKR.com RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Sandisk Sinks 16% in a Week as Bernstein Sees Memory Prices “Peak in 6/12 Months.” Is the Selling Overdone? TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china</id>
+    <title type="html">Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution</title>
+    <link href="https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china" />
+    <link rel="related" href="/stories/elon-musk-plans-to-build-massive-64-foot-tall-wall-a-c2eb2159.html" />
+    <updated>2026-12-11T17:27:18.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS01CVHNXcDE4MFUtSjBNQTVsWlcyX3ZxdTlPVjgydGJkM1VMMnU0VTBQWThQa0ZlMDY0V3BhRk94czJpRE04Q0pHZ2dmSDdNUG5XOEpmQ1BPSWlVZ2hCY2xLbXcyVVA4NUJ5ZXpWNU51cE9aRW1yc0xKc01qTjdJWGRrMFBkM2hvZkhKLVlhZUhNUjlST0Zwd3BISXZzc2VmUFdMWFQwZWtSQzlScXhKRFQ4cXBETm1Xc0xUQkxEN0d2N2s?oc=5</id>
+    <title type="html">Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge - EEJournal</title>
+    <link href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS01CVHNXcDE4MFUtSjBNQTVsWlcyX3ZxdTlPVjgydGJkM1VMMnU0VTBQWThQa0ZlMDY0V3BhRk94czJpRE04Q0pHZ2dmSDdNUG5XOEpmQ1BPSWlVZ2hCY2xLbXcyVVA4NUJ5ZXpWNU51cE9aRW1yc0xKc01qTjdJWGRrMFBkM2hvZkhKLVlhZUhNUjlST0Zwd3BISXZzc2VmUFdMWFQwZWtSQzlScXhKRFQ4cXBETm1Xc0xUQkxEN0d2N2s?oc=5" />
+    <link rel="related" href="/stories/micron-first-to-ship-automotive-grade-lpddr6-acceler-6ae05d11.html" />
+    <updated>2026-12-11T16:49:27.000Z</updated>
+    <author><name>EEJournal</name></author>
+    <summary type="html">Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge EEJournal RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:AI memory bandwidth" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge EEJournal&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiekFVX3lxTE9rZXJDQWhqYVA3SFFrTlZYYkdpeEpjNnlNNjdscm81S0JpbHIxN0dhRXA3Q2pqQjNjRkhWcHRCVXl5Ym51UVYwaU5ST2I2QnpLamRYN2J3ajVCZlllU3R4NXpISHV3RU95OXd0V19DMTFRcUFnNTZKQ0pn?oc=5</id>
+    <title type="html">Amazon Is in Talks With SK Hynix and Samsung for Trainium4 Memory. Where’s Micron? - TIKR.com</title>
+    <link href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9rZXJDQWhqYVA3SFFrTlZYYkdpeEpjNnlNNjdscm81S0JpbHIxN0dhRXA3Q2pqQjNjRkhWcHRCVXl5Ym51UVYwaU5ST2I2QnpLamRYN2J3ajVCZlllU3R4NXpISHV3RU95OXd0V19DMTFRcUFnNTZKQ0pn?oc=5" />
+    <link rel="related" href="/stories/amazon-is-in-talks-with-sk-hynix-and-samsung-for-tra-0d5a9d71.html" />
+    <updated>2026-12-11T16:41:15.000Z</updated>
+    <author><name>TIKR.com</name></author>
+    <summary type="html">Amazon Is in Talks With SK Hynix and Samsung for Trainium4 Memory. Where’s Micron? TIKR.com RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:Samsung SK Hynix Micron earnings" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Amazon Is in Talks With SK Hynix and Samsung for Trainium4 Memory. Where’s Micron? TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vemZtQ2pSamNnREdacGNTcHF3VDFobU53NThDSER4cHg4VU5PN3BBT3ZybElDbzQtTXpCcVpTZzVsbGJHamtkNFNrWF9OOVdqem5wcXozSFgwQ2NSdDgwcG8wOE1YZzA?oc=5</id>
+    <title type="html">HyperAccel Raises Bertha Launch Price by Up to 50% as Memory Costs Surge - THE ELEC, Korea Electronics Industry Media</title>
+    <link href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vemZtQ2pSamNnREdacGNTcHF3VDFobU53NThDSER4cHg4VU5PN3BBT3ZybElDbzQtTXpCcVpTZzVsbGJHamtkNFNrWF9OOVdqem5wcXozSFgwQ2NSdDgwcG8wOE1YZzA?oc=5" />
+    <link rel="related" href="/stories/hyperaccel-raises-bertha-launch-price-by-up-to-50-as-5795e43e.html" />
+    <updated>2026-12-11T16:35:40.000Z</updated>
+    <author><name>THE ELEC, Korea Electronics Industry Media</name></author>
+    <summary type="html">HyperAccel Raises Bertha Launch Price by Up to 50% as Memory Costs Surge THE ELEC, Korea Electronics Industry Media RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;HyperAccel Raises Bertha Launch Price by Up to 50% as Memory Costs Surge THE ELEC, Korea Electronics Industry Media&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDk5N2pFYWxZNDVZQWZEWW9xNHpGcnZsRkpyRFVSMDNIMlZjSllJYzI0amhqOVQ2MmU3LUdPWHBUNmNPcXFKVFhHdlZsaUNmZTVxOXFNdkUxOWlMOVJERkJCelpheXExMjFkMElxb3NYSHdvVF9sZDd1c1J0X1otd2VvMHd0eGxGUWVCVURB?oc=5</id>
+    <title type="html">Intel expects PC sales to fall 10% in 2027 as memory costs climb - Pasquale Pillitteri</title>
+    <link href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDk5N2pFYWxZNDVZQWZEWW9xNHpGcnZsRkpyRFVSMDNIMlZjSllJYzI0amhqOVQ2MmU3LUdPWHBUNmNPcXFKVFhHdlZsaUNmZTVxOXFNdkUxOWlMOVJERkJCelpheXExMjFkMElxb3NYSHdvVF9sZDd1c1J0X1otd2VvMHd0eGxGUWVCVURB?oc=5" />
+    <link rel="related" href="/stories/intel-expects-pc-sales-to-fall-10-in-2027-as-memory-24b28808.html" />
+    <updated>2026-12-11T16:21:36.000Z</updated>
+    <author><name>Pasquale Pillitteri</name></author>
+    <summary type="html">Intel expects PC sales to fall 10% in 2027 as memory costs climb Pasquale Pillitteri RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Intel expects PC sales to fall 10% in 2027 as memory costs climb Pasquale Pillitteri&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUnpQd1h0eWRya044RFdQRC02d3Z5QzNpc3I5c1JMb21LNS00RWliYlBMalpEQ01rdkZBUnVoNDhZOEU3ZVRyaTdqekRqSmNMS1FqeVpXRWZMRXhLeldVZTl3MDQ5aWdzNVk5RnkydE1aWUFYbG9MX01LSXpaTzZkakgwMU1jZjFBaE44N2paalE3NEFjbnhVdk9TVFNlSnd5M2ZRVi1mbHZDaFo0T3ctTUlZZDZfMl9Mc2pWRlI5Ujk5cWM?oc=5</id>
+    <title type="html">AI Software Rewrites Cut DRAM Use “Up to 90%” in Some Services, Says an Amazon Exec. Bad News for Micron - TIKR.com</title>
+    <link href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUnpQd1h0eWRya044RFdQRC02d3Z5QzNpc3I5c1JMb21LNS00RWliYlBMalpEQ01rdkZBUnVoNDhZOEU3ZVRyaTdqekRqSmNMS1FqeVpXRWZMRXhLeldVZTl3MDQ5aWdzNVk5RnkydE1aWUFYbG9MX01LSXpaTzZkakgwMU1jZjFBaE44N2paalE3NEFjbnhVdk9TVFNlSnd5M2ZRVi1mbHZDaFo0T3ctTUlZZDZfMl9Mc2pWRlI5Ujk5cWM?oc=5" />
+    <link rel="related" href="/stories/ai-software-rewrites-cut-dram-use-up-to-90-in-some-s-653a808d.html" />
+    <updated>2026-12-11T15:33:54.000Z</updated>
+    <author><name>TIKR.com</name></author>
+    <summary type="html">AI Software Rewrites Cut DRAM Use “Up to 90%” in Some Services, Says an Amazon Exec. Bad News for Micron TIKR.com RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;AI Software Rewrites Cut DRAM Use “Up to 90%” in Some Services, Says an Amazon Exec. Bad News for Micron TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1RfQ3JZS2VUaDdxTGM0RV9OajVtOGhyYV9BbzlyaEItbHF2ZHJCXzJGbmxpa0JmYWk2cU02Wno0SHJPLTRyeUpJaDhySlkxYW82dVdTZUwxN29RM2oxRXhJV3RCSnBQRkRZT1NaR0M2bk9iQ2MyRkNlc3RJS1JXcWpBOUFkVnFBdkM1OFR4Rkc1MlBONlYwRllEQjNIWWlvQWdtYWgyd21Zdw?oc=5</id>
+    <title type="html">SK Hynix Considers Malaysia Chip Processing Facility as Memory Production Expands - Tekedia</title>
+    <link href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1RfQ3JZS2VUaDdxTGM0RV9OajVtOGhyYV9BbzlyaEItbHF2ZHJCXzJGbmxpa0JmYWk2cU02Wno0SHJPLTRyeUpJaDhySlkxYW82dVdTZUwxN29RM2oxRXhJV3RCSnBQRkRZT1NaR0M2bk9iQ2MyRkNlc3RJS1JXcWpBOUFkVnFBdkM1OFR4Rkc1MlBONlYwRllEQjNIWWlvQWdtYWgyd21Zdw?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-considers-malaysia-chip-processing-facility-388f5041.html" />
+    <updated>2026-12-11T14:52:56.000Z</updated>
+    <author><name>Tekedia</name></author>
+    <summary type="html">SK Hynix Considers Malaysia Chip Processing Facility as Memory Production Expands Tekedia RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;SK Hynix Considers Malaysia Chip Processing Facility as Memory Production Expands Tekedia&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium</id>
+    <title type="html">400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection</title>
+    <link href="https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium" />
+    <link rel="related" href="/stories/400-megawatt-texas-ai-data-center-pauses-constructio-6d46737d.html" />
+    <updated>2026-12-11T14:22:13.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095</id>
+    <title type="html">Server industry revenue nearly doubles as AI sucks the life out of everything else</title>
+    <link href="https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095" />
+    <link rel="related" href="/stories/server-industry-revenue-nearly-doubles-as-ai-sucks-t-00ea01f4.html" />
+    <updated>2026-12-11T13:26:00.000Z</updated>
+    <author><name>The Register</name></author>
+    <summary type="html">Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57% RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.</summary>
+    <category term="opml" />
+    <category term="tag:earnings" />
+    
+    <content type="html">&lt;p&gt;Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/samsung-us-2nm-production-threatened-tsmc-tesla-poaching/</id>
+    <title type="html">Samsung’s 2nm Production Plans Being Threatened In The Most Unlikely Manner; TSMC &amp; Tesla Begin Poaching Tactics With Workers Offered 70% Base Pay Hikes &amp; More</title>
+    <link href="https://wccftech.com/samsung-us-2nm-production-threatened-tsmc-tesla-poaching/" />
+    <link rel="related" href="/stories/samsung-s-2nm-production-plans-being-threatened-in-t-634376e2.html" />
+    <updated>2026-12-11T12:49:35.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">It was the lackluster yields of Samsung’s 2nm process that prevented the Korean giant from commencing mass production of next-generation wafers on a grander scale. Now, based on the latest report, the company is facing a mounting talent exodus at its semiconductor manufacturing facilities in Texas as Tesla, TSMC, and major AI datacenter operators aggressively recruit experienced engineers away fro RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.</summary>
+    <category term="opml" />
+    <category term="tag:fab" />
+    
+    <content type="html">&lt;p&gt;It was the lackluster yields of Samsung’s 2nm process that prevented the Korean giant from commencing mass production of next-generation wafers on a grander scale. Now, based on the latest report, the company is facing a mounting talent exodus at its semiconductor manufacturing facilities in Texas as Tesla, TSMC, and major AI datacenter operators aggressively recruit experienced engineers away fro&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic FAB signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMidkFVX3lxTE45bno2OGNob3E4NG0yQjFXMENCakdGdlVQLTktRWZJZVFmWGljOTlpbWtCYUdMRDBZcU9TNWNTTkZHSC1ic2ZVYVo4UGNfS2c4RFJtaXdPX05hclRZUlU0ZFVRNGtCd3hHR216VEN4a3EyRUVlTnc?oc=5</id>
+    <title type="html">Deutsche Bank Cuts Micron Price Target by More Than 30% But Stays Bullish, Sees AI Raising the Earnings Floor - BigGo Finance</title>
+    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE45bno2OGNob3E4NG0yQjFXMENCakdGdlVQLTktRWZJZVFmWGljOTlpbWtCYUdMRDBZcU9TNWNTTkZHSC1ic2ZVYVo4UGNfS2c4RFJtaXdPX05hclRZUlU0ZFVRNGtCd3hHR216VEN4a3EyRUVlTnc?oc=5" />
+    <link rel="related" href="/stories/deutsche-bank-cuts-micron-price-target-by-more-than-35d91d08.html" />
+    <updated>2026-12-11T12:05:00.000Z</updated>
+    <author><name>BigGo Finance</name></author>
+    <summary type="html">Deutsche Bank Cuts Micron Price Target by More Than 30% But Stays Bullish, Sees AI Raising the Earnings Floor BigGo Finance RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:earnings" />
+    
+    <content type="html">&lt;p&gt;Deutsche Bank Cuts Micron Price Target by More Than 30% But Stays Bullish, Sees AI Raising the Earnings Floor BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMilwJBVV95cUxNelIxSFc5bXM5LXNUNjEyVG94czY1c3NEUzBPdFNhYVRWTUMwSXoxRk8tR3VxWm1mMFVnbm5vU1hYOTBTZkRxNnpvQnhZMzdRaFJpWDZUUG9YcWxWRWZtOE5na3RQUks2alE2V1VuOG8wQkxKc2NNTy1hMEJ5V0dWems3MHdkYnhLaE9pOFNJakhQb25mWjV5RVA0dmRFZjdMWjJfamRXX0RDeDdCckVURXlua29fMDlGdzBXaUxmSFZJSlhMYUY1Uzd4VmVOREpuV056YkhWQ2RpdVJvNFk4R2FxMDBRc211QnRGNzBXcHhBVTRBOTBlUTZXWkxNUGVNY25DdGZOWFh6bkRKOV9KUmJpa3o4Q3M?oc=5</id>
+    <title type="html">With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online - Tom's Hardware</title>
+    <link href="https://news.google.com/rss/articles/CBMilwJBVV95cUxNelIxSFc5bXM5LXNUNjEyVG94czY1c3NEUzBPdFNhYVRWTUMwSXoxRk8tR3VxWm1mMFVnbm5vU1hYOTBTZkRxNnpvQnhZMzdRaFJpWDZUUG9YcWxWRWZtOE5na3RQUks2alE2V1VuOG8wQkxKc2NNTy1hMEJ5V0dWems3MHdkYnhLaE9pOFNJakhQb25mWjV5RVA0dmRFZjdMWjJfamRXX0RDeDdCckVURXlua29fMDlGdzBXaUxmSFZJSlhMYUY1Uzd4VmVOREpuV056YkhWQ2RpdVJvNFk4R2FxMDBRc211QnRGNzBXcHhBVTRBOTBlUTZXWkxNUGVNY25DdGZOWFh6bkRKOV9KUmJpa3o4Q3M?oc=5" />
+    <link rel="related" href="/stories/with-flash-prices-dropping-ssds-are-primed-to-get-ch-c703d0b5.html" />
+    <updated>2026-12-11T12:00:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html">With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online Tom's Hardware RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online Tom's Hardware&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online</id>
+    <title type="html">With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online</title>
+    <link href="https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online" />
+    <link rel="related" href="/stories/with-flash-prices-dropping-ssds-are-primed-to-get-ch-0f8d0bf1.html" />
+    <updated>2026-12-11T12:00:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd/</id>
+    <title type="html">Researcher Runs Alibaba’s Massive 235B AI Model On A PC With Just 32 GB Of RAM And No GPU Acceleration, Using An Ordinary SSD</title>
+    <link href="https://wccftech.com/researcher-runs-alibabas-massive-235b-ai-model-on-a-pc-with-just-32-gb-of-ram-and-no-gpu-acceleration-using-an-ordinary-ssd/" />
+    <link rel="related" href="/stories/researcher-runs-alibaba-s-massive-235b-ai-model-on-a-7ef3caa2.html" />
+    <updated>2026-12-11T11:27:47.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">Running some of the largest AI models locally typically requires expensive hardware and enormous amounts of memory. However, an independent researcher has demonstrated that even Alibaba's massive Qwen3-235B-A22B can run on a relatively ordinary desktop PC equipped with just 32 GB of RAM, using an NVMe SSD to overcome its memory limitations. A 133 GB AI Model Running On A PC With Just 32 GB Of RAM? RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Running some of the largest AI models locally typically requires expensive hardware and enormous amounts of memory. However, an independent researcher has demonstrated that even Alibaba's massive Qwen3-235B-A22B can run on a relatively ordinary desktop PC equipped with just 32 GB of RAM, using an NVMe SSD to overcome its memory limitations. A 133 GB AI Model Running On A PC With Just 32 GB Of RAM?&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.techpowerup.com/355721/intel-releases-arc-gpu-graphics-drivers-101-9261-whql</id>
+    <title type="html">Intel Releases Arc GPU Graphics Drivers 101.9261 WHQL</title>
+    <link href="https://www.techpowerup.com/355721/intel-releases-arc-gpu-graphics-drivers-101-9261-whql" />
+    <link rel="related" href="/stories/intel-releases-arc-gpu-graphics-drivers-101-9261-whq-4a39db15.html" />
+    <updated>2026-12-11T11:22:32.000Z</updated>
+    <author><name>TechPowerUp</name></author>
+    <summary type="html">Intel today released its latest Arc GPU drivers, version 101.9261 WHQL, providing game-ready support for multiple titles. First in line is support for Path of Exile 2 with DirectX 12, which the latest drivers now handle without any issues. Next is support for Silver Palace with DirectX 12 optimizations, included in the latest driver. This release also addresses persistent problems across all Intel RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Intel today released its latest Arc GPU drivers, version 101.9261 WHQL, providing game-ready support for multiple titles. First in line is support for Path of Exile 2 with DirectX 12, which the latest drivers now handle without any issues. Next is support for Silver Palace with DirectX 12 optimizations, included in the latest driver. This release also addresses persistent problems across all Intel&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.techpowerup.com/355720/nand-flash-giants-reconsider-capacity-expansion-as-prices-continue-to-fall</id>
+    <title type="html">NAND Flash Giants Reconsider Capacity Expansion as Prices Continue to Fall</title>
+    <link href="https://www.techpowerup.com/355720/nand-flash-giants-reconsider-capacity-expansion-as-prices-continue-to-fall" />
+    <link rel="related" href="/stories/nand-flash-giants-reconsider-capacity-expansion-as-p-915192a9.html" />
+    <updated>2026-12-11T10:50:36.000Z</updated>
+    <author><name>TechPowerUp</name></author>
+    <summary type="html">According to research from investment bank Morgan Stanley, non-Chinese NAND Flash makers—SK hynix, Samsung, and Micron—are considering reducing capital expenditure and scaling back their planned wafer capacity expansion amid falling NAND prices. As the market is expected to stabilize in 2027, key NAND makers are now deciding whether to continue their planned expansion or introduce cuts to their ca RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.</summary>
+    <category term="opml" />
+    <category term="tag:fab" />
+    
+    <content type="html">&lt;p&gt;According to research from investment bank Morgan Stanley, non-Chinese NAND Flash makers—SK hynix, Samsung, and Micron—are considering reducing capital expenditure and scaling back their planned wafer capacity expansion amid falling NAND prices. As the market is expected to stabilize in 2027, key NAND makers are now deciding whether to continue their planned expansion or introduce cuts to their ca&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic FAB signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNC1Qc0RsWUdCbWZoRXo0NXVoZWNvcEdvQWVpeWhReFlueGFIMTBBYnZlQ1JSTkZXOFAtdEs5Zm05NmVpT3d5ekN0QXpIZi1leW9tU3lSczdpbXZXbUdUbFlKWW0xeUFRbkZyN1dVZmlDb1NVM0hxd1EyRmJMWjFBam4zdS1EWWhPLWw4SDg2em1RR2szQjdfN21wWXlpUTgwbU93M1pqSWdQRm_SAbMBQVVfeXFMTkw5N0RKYTk3anFFVFpoQUcxbk85azc3MjB3bVRFSGFrcXljLTFtVDY3d1g4Z2ltaF9kSnotS24yQnNWdU1pNlZMWEQtY1VWYUtIYkx3emk2aUZVc1U2X203ZTNPZlhUYlh6ckhKQ2xMUzNpb0JFZ3FUWVJERFRtMWkzejI3LTZZZHNjVEtWVWhUbHlud1NPOEVCRWdQbHBhM1g1UEZYTW04WDZZVTRQRGVYRms?oc=5</id>
+    <title type="html">Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC - TelecomLead</title>
+    <link href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNC1Qc0RsWUdCbWZoRXo0NXVoZWNvcEdvQWVpeWhReFlueGFIMTBBYnZlQ1JSTkZXOFAtdEs5Zm05NmVpT3d5ekN0QXpIZi1leW9tU3lSczdpbXZXbUdUbFlKWW0xeUFRbkZyN1dVZmlDb1NVM0hxd1EyRmJMWjFBam4zdS1EWWhPLWw4SDg2em1RR2szQjdfN21wWXlpUTgwbU93M1pqSWdQRm_SAbMBQVVfeXFMTkw5N0RKYTk3anFFVFpoQUcxbk85azc3MjB3bVRFSGFrcXljLTFtVDY3d1g4Z2ltaF9kSnotS24yQnNWdU1pNlZMWEQtY1VWYUtIYkx3emk2aUZVc1U2X203ZTNPZlhUYlh6ckhKQ2xMUzNpb0JFZ3FUWVJERFRtMWkzejI3LTZZZHNjVEtWVWhUbHlud1NPOEVCRWdQbHBhM1g1UEZYTW04WDZZVTRQRGVYRms?oc=5" />
+    <link rel="related" href="/stories/global-semiconductor-market-to-hit-2-9-trillion-in-2-8b2b40c2.html" />
+    <updated>2026-12-11T08:59:21.000Z</updated>
+    <author><name>TelecomLead</name></author>
+    <summary type="html">Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:fab" />
+    
+    <content type="html">&lt;p&gt;Global Semiconductor Market to Hit $2.9 Trillion in 2027 as AI Chips, Memory and Foundry Revenue Surge: IDC TelecomLead&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic FAB signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/</id>
     <title type="html">Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?</title>
@@ -21,7 +385,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.techpowerup.com/355715/team-group-readies-new-ddr5-10400-specification-for-t-force-xtreem-ckd</id>
@@ -34,7 +398,46 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Team Group Inc., a global leader in memory solutions, announces an upcoming 10400 MT/s high-speed specification (1.45 V, CL46) for its T-FORCE XTREEM CKD DDR5 Desktop Memory, further advancing its high-frequency DDR5 technology. Delivering higher data transfer rates and enhanced performance, the new specification is designed to meet the demands of next-generation overclocking and high-performance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Team Group Inc., a global leader in memory solutions, announces an upcoming 10400 MT/s high-speed specification (1.45 V, CL46) for its T-FORCE XTREEM CKD DDR5 Desktop Memory, further advancing its high-frequency DDR5 technology. Delivering higher data transfer rates and enhanced performance, the new specification is designed to meet the demands of next-generation overclocking and high-performance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMidkFVX3lxTFBDT0ZHeEk4UTd4XzJOWWZHR1ZyX2k0Wm9OWGNfc3BsX25fRVJxQ3BRNG5JcXhrNEE0Zl9COERqaUdmZlRrS05jb0ZNNHliSE5zM055TS1uNnF5QVprb0NEaXdTZWNYd0RqVnVkcTRtVFVxOHFjcEE?oc=5</id>
+    <title type="html">Micron First to Sample Automotive-Grade LPDDR6, Bandwidth Tops 2TB/s in ~80% Jump Over Previous Generation - BigGo Finance</title>
+    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBDT0ZHeEk4UTd4XzJOWWZHR1ZyX2k0Wm9OWGNfc3BsX25fRVJxQ3BRNG5JcXhrNEE0Zl9COERqaUdmZlRrS05jb0ZNNHliSE5zM055TS1uNnF5QVprb0NEaXdTZWNYd0RqVnVkcTRtVFVxOHFjcEE?oc=5" />
+    <link rel="related" href="/stories/micron-first-to-sample-automotive-grade-lpddr6-bandw-2cd5200f.html" />
+    <updated>2026-12-11T07:55:00.000Z</updated>
+    <author><name>BigGo Finance</name></author>
+    <summary type="html">Micron First to Sample Automotive-Grade LPDDR6, Bandwidth Tops 2TB/s in ~80% Jump Over Previous Generation BigGo Finance RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:AI memory bandwidth" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Micron First to Sample Automotive-Grade LPDDR6, Bandwidth Tops 2TB/s in ~80% Jump Over Previous Generation BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2xaMzFGbUNJaUhFbm5mLXNhajNNcVpVU0hxNXQ1QzZaZjlET3RvUVhiV0VCWGVmTnc4QXBLQm1CSG9nSUtDekdKRVVDY2pjZW04VExsMEV0NXZUSWRDMl85cEYyZkt4VDlPYmpjTzg4U2c4OFdtMnZQN1I1YjlRSm5DTUQxNkxnYlVvd2wyRHpkQm42SDl1UlRrcEd4c21VU0JqYmxpc2x6MTRlcUI1Ry00QmlZTXVQd2NRNk45WFROTGJBcnpr?oc=5</id>
+    <title type="html">Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year - TradingView</title>
+    <link href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2xaMzFGbUNJaUhFbm5mLXNhajNNcVpVU0hxNXQ1QzZaZjlET3RvUVhiV0VCWGVmTnc4QXBLQm1CSG9nSUtDekdKRVVDY2pjZW04VExsMEV0NXZUSWRDMl85cEYyZkt4VDlPYmpjTzg4U2c4OFdtMnZQN1I1YjlRSm5DTUQxNkxnYlVvd2wyRHpkQm42SDl1UlRrcEd4c21VU0JqYmxpc2x6MTRlcUI1Ry00QmlZTXVQd2NRNk45WFROTGJBcnpr?oc=5" />
+    <link rel="related" href="/stories/memory-tightness-qualcomm-exec-sees-some-demand-redu-2bfd1da5.html" />
+    <updated>2026-12-11T06:46:00.000Z</updated>
+    <author><name>TradingView</name></author>
+    <summary type="html">Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year TradingView RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year TradingView&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMie0FVX3lxTFBEWVBaeWZUdFpCcV8wQkw5U1dLb0IzSm9acXg1Vll6ZWp5Vkp4TUg4WEVqdzVpN285UVQ4VkdsSzd0bVFrWUotV1MwbWtNaXN5S1MydTBYQjl3alowb3FwbVBhRlBMSE5uNXJ4LUUtUFpZRnF4RmxFTnJENA?oc=5</id>
+    <title type="html">When Will DDR5 Prices Finally Fall? - Root-Nation.com</title>
+    <link href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBEWVBaeWZUdFpCcV8wQkw5U1dLb0IzSm9acXg1Vll6ZWp5Vkp4TUg4WEVqdzVpN285UVQ4VkdsSzd0bVFrWUotV1MwbWtNaXN5S1MydTBYQjl3alowb3FwbVBhRlBMSE5uNXJ4LUUtUFpZRnF4RmxFTnJENA?oc=5" />
+    <link rel="related" href="/stories/when-will-ddr5-prices-finally-fall-root-nation-com-29810104.html" />
+    <updated>2026-12-11T06:35:32.000Z</updated>
+    <author><name>Root-Nation.com</name></author>
+    <summary type="html">When Will DDR5 Prices Finally Fall? Root-Nation.com RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;When Will DDR5 Prices Finally Fall? Root-Nation.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.techpowerup.com/355707/sk-hynix-explores-hbm-with-built-in-compute-to-take-load-off-gpus</id>
@@ -47,7 +450,7 @@
     <category term="opml" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;Apparently, most of the math in AI inference is simple enough that the memory could probably handle it on its own, and SK hynix is reportedly looking into exactly that. According to Korea's Chosun Biz , the company is reviewing a next-generation HBM design that adds compute logic to the base die, which is the layer at the bottom of the stack that mostly handles I/O today. The idea is that the HBM&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Apparently, most of the math in AI inference is simple enough that the memory could probably handle it on its own, and SK hynix is reportedly looking into exactly that. According to Korea's Chosun Biz , the company is reviewing a next-generation HBM design that adds compute logic to the base die, which is the layer at the bottom of the stack that mostly handles I/O today. The idea is that the HBM&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.kitguru.net/components/memory/joao-silva/team-group-launches-t-force-delta%ce%b1-rgb-ull-and-vulcan%ce%b1-ull-ddr5-memory-kits/</id>
@@ -60,7 +463,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Two new DDR5 desktop memory kits built around AMD EXPO ULL (Ultra Low Latency) technology have been announced under Team Group's T-Force gaming brand. These are the T-Force Deltaα RGB ULL DDR5 and T-Force Vulcanα ULL DDR5, both of which arrive in 2x16GB configurations. Delivering speeds of up to 6000MT/s with CL28-36-36-76 timings via one-click … The post Team Group launches T-Force Deltaα RGB ULL&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Two new DDR5 desktop memory kits built around AMD EXPO ULL (Ultra Low Latency) technology have been announced under Team Group's T-Force gaming brand. These are the T-Force Deltaα RGB ULL DDR5 and T-Force Vulcanα ULL DDR5, both of which arrive in 2x16GB configurations. Delivering speeds of up to 6000MT/s with CL28-36-36-76 timings via one-click … The post Team Group launches T-Force Deltaα RGB ULL&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material</id>
@@ -73,7 +476,7 @@
     <category term="opml" />
     <category term="tag:macro" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Provides macro context for judging whether the current RI surge is expansionary or contractionary.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 6/10 — Deterministic MACRO signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Provides macro context for judging whether the current RI surge is expansionary or contractionary.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 6/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review</id>
@@ -86,7 +489,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://wccftech.com/gigabyte-chairman-says-firm-will-vet-customers-before-building-servers-after-restricted-nvidia-blackwell-unit-allegedly-surfaced-in-shanghai-data-center/</id>
