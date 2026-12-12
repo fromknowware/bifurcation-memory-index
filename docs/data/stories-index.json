@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T05:51:47.395Z",
-  "count": 3656,
+  "generatedAt": "2026-12-12T22:06:02.795Z",
+  "count": 3666,
   "stories": [
     {
       "slug": "fomc-summary-of-economic-projections-december-2026-163bf0ec",
@@ -14,6 +14,105 @@
       "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
     },
     {
+      "slug": "ai-servers-are-eating-dram-capacity-european-automak-4ac14411",
+      "url": "/stories/ai-servers-are-eating-dram-capacity-european-automak-4ac14411.html",
+      "title": "AI Servers Are Eating DRAM Capacity. European Automakers May Pay €4 Billion More in 2027 - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-12",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-s-first-gaming-optimized-chip-with-massive-l3-710d8dac",
+      "url": "/stories/intel-s-first-gaming-optimized-chip-with-massive-l3-710d8dac.html",
+      "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+      "tag": "supply",
+      "date": "2026-12-12",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "hp-shows-elitebook-x-flip-g3i-with-an-8-core-intel-n-21a3c49b",
+      "url": "/stories/hp-shows-elitebook-x-flip-g3i-with-an-8-core-intel-n-21a3c49b.html",
+      "title": "HP Shows EliteBook X Flip G3i With An 8-Core Intel Nova Lake Engineering Sample, Even Though Mobile Chips Aren’t Due Until Second Half Of 2027",
+      "tag": "supply",
+      "date": "2026-12-12",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "amazon-customer-picks-up-a-1-100-4tb-samsung-990-pro-aadcd194",
+      "url": "/stories/amazon-customer-picks-up-a-1-100-4tb-samsung-990-pro-aadcd194.html",
+      "title": "Amazon Customer Picks Up A $1,100 4TB Samsung 990 PRO SSD From A Locker, Only To Discover A Peeled Security Seal And An Empty Plastic Tray Inside",
+      "tag": "supply",
+      "date": "2026-12-12",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "developer-rewrites-counter-strike-2-from-scratch-ach-0dc253e1",
+      "url": "/stories/developer-rewrites-counter-strike-2-from-scratch-ach-0dc253e1.html",
+      "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
+      "tag": "demand",
+      "date": "2026-12-12",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "elon-musk-s-terafab-and-tsmc-move-to-poach-chip-engi-ad31969c",
+      "url": "/stories/elon-musk-s-terafab-and-tsmc-move-to-poach-chip-engi-ad31969c.html",
+      "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+      "tag": "fab",
+      "date": "2026-12-12",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "snapdragon-8-elite-extreme-gen-7-reportedly-drops-on-f473c2ca",
+      "url": "/stories/snapdragon-8-elite-extreme-gen-7-reportedly-drops-on-f473c2ca.html",
+      "title": "Snapdragon 8 Elite Extreme Gen 7 Reportedly Drops On-Package Memory For A Bare-Die Laptop Layout, A Decision That Could Shed 250mAh Of Battery Capacity",
+      "tag": "demand",
+      "date": "2026-12-12",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "nand-flash-prices-crash-as-supply-outpaces-demand-va-5c1f9d0a",
+      "url": "/stories/nand-flash-prices-crash-as-supply-outpaces-demand-va-5c1f9d0a.html",
+      "title": "NAND Flash Prices Crash as Supply Outpaces Demand - varindia",
+      "tag": "supply",
+      "date": "2026-12-12",
+      "score": 8,
+      "pick": false,
+      "source": "varindia",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "memory-prices-to-peak-in-the-first-half-of-next-year-632a9036",
+      "url": "/stories/memory-prices-to-peak-in-the-first-half-of-next-year-632a9036.html",
+      "title": "Memory prices to peak in the first half of next year; will NAND weaken before DRAM? JPMorgan - 富途牛牛",
+      "tag": "supply",
+      "date": "2026-12-12",
+      "score": 8,
+      "pick": false,
+      "source": "富途牛牛",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "ddr5-spot-prices-fall-for-fifth-straight-week-but-dr-b883213f",
       "url": "/stories/ddr5-spot-prices-fall-for-fifth-straight-week-but-dr-b883213f.html",
       "title": "DDR5 Spot Prices Fall For Fifth Straight Week, But DRAM Modules Aren't Getting Cheaper - OpenCritic",
@@ -23,6 +122,17 @@
       "pick": false,
       "source": "OpenCritic",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "custom-hbm-brings-higher-value-higher-margins-says-m-22d3b804",
+      "url": "/stories/custom-hbm-brings-higher-value-higher-margins-says-m-22d3b804.html",
+      "title": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix - TIKR.com",
+      "tag": "demand",
+      "date": "2026-12-11",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
       "slug": "nvidia-s-lpx-rack-carries-12-tb-of-ddr5-per-semianal-53bec05a",
