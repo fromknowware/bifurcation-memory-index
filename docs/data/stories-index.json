@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T22:06:02.795Z",
-  "count": 3666,
+  "generatedAt": "2026-12-13T13:23:56.024Z",
+  "count": 3674,
   "stories": [
     {
       "slug": "fomc-summary-of-economic-projections-december-2026-163bf0ec",
@@ -12,6 +12,94 @@
       "pick": false,
       "source": "FRED Blog",
       "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-4287729d",
+      "url": "/stories/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-4287729d.html",
+      "title": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show",
+      "tag": "demand",
+      "date": "2026-12-13",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "tsmc-s-employee-only-shop-lists-five-chip-fab-and-hq-e8208d73",
+      "url": "/stories/tsmc-s-employee-only-shop-lists-five-chip-fab-and-hq-e8208d73.html",
+      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+      "tag": "fab",
+      "date": "2026-12-13",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "samsung-closes-in-on-sk-hynix-in-race-for-hbm-domina-5d4b7803",
+      "url": "/stories/samsung-closes-in-on-sk-hynix-in-race-for-hbm-domina-5d4b7803.html",
+      "title": "Samsung closes in on SK Hynix in race for HBM dominance - KED Global",
+      "tag": "demand",
+      "date": "2026-12-13",
+      "score": 7,
+      "pick": false,
+      "source": "KED Global",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "an-amazon-pricing-glitch-drops-asus-rtx-5070-powered-8566ea8f",
+      "url": "/stories/an-amazon-pricing-glitch-drops-asus-rtx-5070-powered-8566ea8f.html",
+      "title": "An Amazon Pricing Glitch Drops ASUS’ RTX 5070-Powered ROG NUC Mini PCs With 32GB RAM To Just $155 From $2,000+; Buyer Grabs Three Units Totaling $470 Only",
+      "tag": "supply",
+      "date": "2026-12-13",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "this-could-be-your-last-chance-to-grab-samsung-s-hig-a38cfb60",
+      "url": "/stories/this-could-be-your-last-chance-to-grab-samsung-s-hig-a38cfb60.html",
+      "title": "This Could Be Your Last Chance To Grab Samsung’s High-Performance And High-Capacity 990 PRO, With The 4TB PCIe NVMe Gen 4 SSD Available On Amazon At $400 Off",
+      "tag": "supply",
+      "date": "2026-12-13",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "huawei-vp-zhang-xiwei-foresees-china-s-grand-ai-scal-530a1a42",
+      "url": "/stories/huawei-vp-zhang-xiwei-foresees-china-s-grand-ai-scal-530a1a42.html",
+      "title": "Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027",
+      "tag": "demand",
+      "date": "2026-12-13",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "samsung-electronics-hbm-share-hits-35-narrowing-gap-3084f551",
+      "url": "/stories/samsung-electronics-hbm-share-hits-35-narrowing-gap-3084f551.html",
+      "title": "Samsung Electronics' HBM Share Hits 35%, Narrowing Gap With SK Hynix to 9 Percentage Points - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-13",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "apple-s-space-black-14-inch-m6-macbook-pro-gets-a-fl-154e3287",
+      "url": "/stories/apple-s-space-black-14-inch-m6-macbook-pro-gets-a-fl-154e3287.html",
+      "title": "Apple’s Space Black 14-Inch M6 MacBook Pro Gets A Flat $200 Off Thanks To Amazon’s Limited-Time Coupon, Get 16GB Unified RAM & A 1TB SSD For $1,799",
+      "tag": "supply",
+      "date": "2026-12-13",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "ai-servers-are-eating-dram-capacity-european-automak-4ac14411",
