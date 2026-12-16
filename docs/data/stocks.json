@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:12:51Z",
+  "updated": "2026-12-16T06:44:12Z",
   "source": "yfinance via GitHub Actions",
   "tickers": [
     {
@@ -33,11 +33,11 @@
       "tier_label": "DRAM Manufacturer",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 173100.0,
+      "price": 174600.0,
       "prev_close": 171100.0,
-      "change": 2000.0,
-      "change_pct": 1.17,
-      "mkt_cap_b": 1127214.6,
+      "change": 3500.0,
+      "change_pct": 2.05,
+      "mkt_cap_b": 1136982.5,
       "sparkline": [
         201000.0,
         188800.0,
@@ -48,7 +48,7 @@
         175900.0,
         175500.0,
         171700.0,
-        173100.0
+        174600.0
       ]
     },
     {
@@ -58,11 +58,11 @@
       "tier_label": "DRAM Manufacturer",
       "exchange": "KRX",
       "currency": "KRW",
-      "price": 1175000.0,
+      "price": 1185000.0,
       "prev_close": 1151000.0,
-      "change": 24000.0,
-      "change_pct": 2.09,
-      "mkt_cap_b": 828578.7,
+      "change": 34000.0,
+      "change_pct": 2.95,
+      "mkt_cap_b": 835630.4,
       "sparkline": [
         1337000.0,
         1253000.0,
@@ -73,7 +73,7 @@
         1165000.0,
         1191000.0,
         1155000.0,
-        1175500.0
+        1185000.0
       ]
     },
     {
@@ -251,11 +251,11 @@
       "tier_label": "DRAM Manufacturer",
       "exchange": "STAR Market",
       "currency": "CNY",
-      "price": 40.09,
+      "price": 40.18,
       "prev_close": 40.04,
-      "change": 0.05,
-      "change_pct": 0.12,
-      "mkt_cap_b": 2721.5,
+      "change": 0.14,
+      "change_pct": 0.35,
+      "mkt_cap_b": 2727.6,
       "sparkline": [
         39.1,
         39.3,
@@ -266,7 +266,7 @@
         39.77,
         40.3,
         40.07,
-        40.09
+        40.18
       ]
     }
   ]
