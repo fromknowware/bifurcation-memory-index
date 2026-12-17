@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-17T00:02:02.544Z",
-  "count": 3842,
+  "generatedAt": "2026-12-17T05:47:49.020Z",
+  "count": 3850,
   "stories": [
+    {
+      "slug": "hbm-market-to-reach-157-42-billion-by-2035-hbm4-ai-c-55252ae1",
+      "url": "/stories/hbm-market-to-reach-157-42-billion-by-2035-hbm4-ai-c-55252ae1.html",
+      "title": "HBM Market to Reach $157.42 Billion by 2035: HBM4, AI Chips and the Future of Advanced Computing - TimesTech",
+      "tag": "demand",
+      "date": "2026-12-17",
+      "score": 7,
+      "pick": false,
+      "source": "TimesTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-boosts-hbm-output-despite-dram-price-surge-d2f2a1f3",
+      "url": "/stories/sk-hynix-boosts-hbm-output-despite-dram-price-surge-d2f2a1f3.html",
+      "title": "SK Hynix boosts HBM output despite DRAM price surge - digitimes",
+      "tag": "demand",
+      "date": "2026-12-17",
+      "score": 7,
+      "pick": false,
+      "source": "digitimes",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "brokerages-diverge-on-samsung-electronics-targets-ov-cec16516",
+      "url": "/stories/brokerages-diverge-on-samsung-electronics-targets-ov-cec16516.html",
+      "title": "Brokerages diverge on Samsung Electronics targets over chip market outlook - Chosunbiz",
+      "tag": "supply",
+      "date": "2026-12-17",
+      "score": 8,
+      "pick": false,
+      "source": "Chosunbiz",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "foreigners-sell-4-6-billion-of-samsung-sk-hynix-in-9-46c1a21d",
+      "url": "/stories/foreigners-sell-4-6-billion-of-samsung-sk-hynix-in-9-46c1a21d.html",
+      "title": "Foreigners Sell $4.6 Billion of Samsung, SK Hynix in 9 Days Ahead of Micron Earnings - bloomingbit",
+      "tag": "earnings",
+      "date": "2026-12-17",
+      "score": 7,
+      "pick": false,
+      "source": "bloomingbit",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
     {
       "slug": "upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-seri-525efab1",
       "url": "/stories/upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-seri-525efab1.html",
@@ -11,6 +55,17 @@
       "score": 8,
       "pick": false,
       "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "omdia-still-sees-dram-prices-up-30-in-2027-after-322-0b96dc1a",
+      "url": "/stories/omdia-still-sees-dram-prices-up-30-in-2027-after-322-0b96dc1a.html",
+      "title": "Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron’s Bears Are a Year Early - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-16",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
@@ -78,6 +133,17 @@
       "pick": false,
       "source": "WCCFTech",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "is-micron-the-best-high-growth-memory-chip-stock-as-60948f9f",
+      "url": "/stories/is-micron-the-best-high-growth-memory-chip-stock-as-60948f9f.html",
+      "title": "Is Micron the Best High-Growth Memory Chip Stock as Q1 Earnings Approach? - Nasdaq",
+      "tag": "earnings",
+      "date": "2026-12-16",
+      "score": 7,
+      "pick": false,
+      "source": "Nasdaq",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
     },
     {
       "slug": "is-micron-the-best-high-growth-memory-chip-stock-as-8ff35a24",
@@ -300,6 +366,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "apple-just-handed-micron-an-8-5-billion-deal-why-the-13608c67",
+      "url": "/stories/apple-just-handed-micron-an-8-5-billion-deal-why-the-13608c67.html",
+      "title": "Apple just handed Micron an $8.5 billion deal: why the timing matters - Invezz",
+      "tag": "supply",
+      "date": "2026-12-16",
+      "score": 8,
+      "pick": false,
+      "source": "Invezz",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "developers-build-an-open-source-os-that-runs-ai-agen-f989c554",
       "url": "/stories/developers-build-an-open-source-os-that-runs-ai-agen-f989c554.html",
       "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
@@ -429,6 +506,17 @@
       "score": 8,
       "pick": false,
       "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "omdia-sees-dram-prices-to-fall-12-in-2028-micron-s-c-14299e31",
+      "url": "/stories/omdia-sees-dram-prices-to-fall-12-in-2028-micron-s-c-14299e31.html",
+      "title": "Omdia Sees DRAM Prices to “Fall 12% in 2028.” Micron’s CEO Calls 2028 Tighter. Who’s Right? - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-16",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
