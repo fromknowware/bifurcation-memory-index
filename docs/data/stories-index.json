@@ -1,7 +1,315 @@
 {
-  "generatedAt": "2026-12-18T12:39:07.571Z",
-  "count": 3969,
+  "generatedAt": "2026-12-18T21:56:20.162Z",
+  "count": 4001,
   "stories": [
+    {
+      "slug": "micron-hbm-is-sold-out-but-conventional-dram-holds-t-96220bc0",
+      "url": "/stories/micron-hbm-is-sold-out-but-conventional-dram-holds-t-96220bc0.html",
+      "title": "Micron: HBM Is Sold Out, But Conventional DRAM Holds The Key To Its 4.4x P/E (NASDAQ:MU) - Seeking Alpha",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Seeking Alpha",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "kioxia-to-acquire-toshiba-039-s-philippine-ssd-assem-85f1908a",
+      "url": "/stories/kioxia-to-acquire-toshiba-039-s-philippine-ssd-assem-85f1908a.html",
+      "title": "Kioxia to Acquire Toshiba&#039;s Philippine SSD Assembly Plant",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "spain-creates-one-semiconductor-company-every-month-d869da37",
+      "url": "/stories/spain-creates-one-semiconductor-company-every-month-d869da37.html",
+      "title": "Spain Creates One Semiconductor Company Every Month",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "EE Times",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-hits-an-eye-watering-86-7-gross-margin-after-14e1791c",
+      "url": "/stories/micron-hits-an-eye-watering-86-7-gross-margin-after-14e1791c.html",
+      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "pr-adata-japan-announces-chainsaw-man-reze-arc-ssd-a-369bce94",
+      "url": "/stories/pr-adata-japan-announces-chainsaw-man-reze-arc-ssd-a-369bce94.html",
+      "title": "(PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD &amp; USB Drive Collaboration",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "west-virginia-locals-up-in-arms-over-515-million-in-88c576b9",
+      "url": "/stories/west-virginia-locals-up-in-arms-over-515-million-in-88c576b9.html",
+      "title": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy’s $2.48 Billion “Vaporware” Data Center Power Plant",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "the-fed-is-fighting-a-boom-it-mistakes-for-inflation-c7a3edc5",
+      "url": "/stories/the-fed-is-fighting-a-boom-it-mistakes-for-inflation-c7a3edc5.html",
+      "title": "‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne - TradingView",
+      "tag": "macro",
+      "date": "2026-12-18",
+      "score": 6,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "micron-forecasts-revenue-to-triple-as-ai-skeptics-di-82d35241",
+      "url": "/stories/micron-forecasts-revenue-to-triple-as-ai-skeptics-di-82d35241.html",
+      "title": "Micron Forecasts Revenue to Triple as AI Skeptics Dig In - The Tech Buzz",
+      "tag": "earnings",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "The Tech Buzz",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "micron-s-ceo-just-predicted-2-more-years-of-memory-c-ae6a7271",
+      "url": "/stories/micron-s-ceo-just-predicted-2-more-years-of-memory-c-ae6a7271.html",
+      "title": "Micron’s CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit. - The Globe and Mail",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "The Globe and Mail",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-s-ceo-just-predicted-2-more-years-of-memory-c-f43b98a4",
+      "url": "/stories/micron-s-ceo-just-predicted-2-more-years-of-memory-c-f43b98a4.html",
+      "title": "Micron’s CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit. - 24/7 Wall St.",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "24/7 Wall St.",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-has-already-sold-all-its-2027-hbm-and-warns-o-d3fd3ca6",
+      "url": "/stories/micron-has-already-sold-all-its-2027-hbm-and-warns-o-d3fd3ca6.html",
+      "title": "Micron Has Already Sold All Its 2027 HBM and Warns of a Worsening DRAM Shortage - Mezha",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Mezha",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "texas-researchers-show-closed-loop-ai-data-center-co-957c261c",
+      "url": "/stories/texas-researchers-show-closed-loop-ai-data-center-co-957c261c.html",
+      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-slips-as-micron-s-post-earnings-drop-and-me-7d7cefa4",
+      "url": "/stories/sk-hynix-slips-as-micron-s-post-earnings-drop-and-me-7d7cefa4.html",
+      "title": "SK hynix Slips as Micron's Post-Earnings Drop and Memory Demand Worries Hit Chip Stocks - BigGo Finance",
+      "tag": "earnings",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "micron-posts-seventh-consecutive-quarter-of-record-r-75391c50",
+      "url": "/stories/micron-posts-seventh-consecutive-quarter-of-record-r-75391c50.html",
+      "title": "Micron Posts Seventh Consecutive Quarter of Record Revenue - 조선일보",
+      "tag": "earnings",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "조선일보",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "sandisk-plunges-10-after-micron-says-export-curbs-an-c20a4a01",
+      "url": "/stories/sandisk-plunges-10-after-micron-says-export-curbs-an-c20a4a01.html",
+      "title": "SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Despite a Record Quarter - 24/7 Wall St.",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "24/7 Wall St.",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "strix-halo-and-gorgon-halo-are-still-scoring-new-des-31864a3e",
+      "url": "/stories/strix-halo-and-gorgon-halo-are-still-scoring-new-des-31864a3e.html",
+      "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "netapp-builds-out-lustre-storage-as-ai-hpc-workload-e986c499",
+      "url": "/stories/netapp-builds-out-lustre-storage-as-ai-hpc-workload-e986c499.html",
+      "title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "The Next Platform",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "tight-dram-and-nand-supply-powers-strong-micron-q1-b-1b54d52c",
+      "url": "/stories/tight-dram-and-nand-supply-powers-strong-micron-q1-b-1b54d52c.html",
+      "title": "Tight DRAM and NAND supply powers strong Micron Q1 - Blocks &amp; Files",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "Blocks &amp; Files",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nvidia-will-charge-5-per-gpu-hour-to-rent-ai-servers-6c63f240",
+      "url": "/stories/nvidia-will-charge-5-per-gpu-hour-to-rent-ai-servers-6c63f240.html",
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "huawei-reportedly-asks-some-customers-to-supply-thei-61bc4ec3",
+      "url": "/stories/huawei-reportedly-asks-some-customers-to-supply-thei-61bc4ec3.html",
+      "title": "Huawei reportedly asks some customers to supply their own HBM memory for AI chips - Crypto Briefing",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Crypto Briefing",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "3-china-tech-giants-push-memory-price-cuts-as-dram-s-748886a9",
+      "url": "/stories/3-china-tech-giants-push-memory-price-cuts-as-dram-s-748886a9.html",
+      "title": "3 China Tech Giants Push Memory Price Cuts as DRAM Slips - shattered.io",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "china-s-huawei-asks-customers-to-bring-their-own-hbm-94f9b575",
+      "url": "/stories/china-s-huawei-asks-customers-to-bring-their-own-hbm-94f9b575.html",
+      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments — targets 2 million AI chip deliveries, but China's homegrown HBM3E production only enough for 800,000 - Tom's Hardware",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "china-s-huawei-asks-customers-to-bring-their-own-hbm-0461b8ac",
+      "url": "/stories/china-s-huawei-asks-customers-to-bring-their-own-hbm-0461b8ac.html",
+      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "huawei-targets-2-million-ascend-chips-in-2027-despit-a89c86c4",
+      "url": "/stories/huawei-targets-2-million-ascend-chips-in-2027-despit-a89c86c4.html",
+      "title": "Huawei targets 2 million Ascend chips in 2027 despite HBM shortage - Cryptopolitan",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Cryptopolitan",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "memory-prices-rose-again-as-micron-warns-dram-supply-f48a6bbd",
+      "url": "/stories/memory-prices-rose-again-as-micron-warns-dram-supply-f48a6bbd.html",
+      "title": "Memory Prices Rose Again as Micron Warns DRAM Supply Will Be Tighter in 2027 - gHacks",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "gHacks",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "is-sk-hynix-stock-a-buy-analysts-cut-targets-but-see-12902b51",
+      "url": "/stories/is-sk-hynix-stock-a-buy-analysts-cut-targets-but-see-12902b51.html",
+      "title": "Is SK hynix Stock a Buy? Analysts Cut Targets but See Upside Despite 2028 HBM Risks - International Business Times",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "International Business Times",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "micron-s-planned-100-billion-ai-memory-chip-complex-66d76723",
+      "url": "/stories/micron-s-planned-100-billion-ai-memory-chip-complex-66d76723.html",
+      "title": "Micron’s planned $100 billion AI memory chip complex takes shape in upstate New York - Crypto Briefing",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Crypto Briefing",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "pr-supermicro-pioneers-ultra-capacity-20pb-petascale-c5f2ad54",
+      "url": "/stories/pr-supermicro-pioneers-ultra-capacity-20pb-petascale-c5f2ad54.html",
+      "title": "(PR) Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage Server for AI Data Centers",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "micron-s-most-wanted-memory-isn-t-its-most-profitabl-e3cb722c",
       "url": "/stories/micron-s-most-wanted-memory-isn-t-its-most-profitabl-e3cb722c.html",
@@ -333,6 +641,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "huawei-s-2-million-ai-chip-ambition-runs-into-a-memo-b84b3d3e",
+      "url": "/stories/huawei-s-2-million-ai-chip-ambition-runs-into-a-memo-b84b3d3e.html",
+      "title": "Huawei's 2 Million AI Chip Ambition Runs Into a Memory Wall - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
       "slug": "micron-s-earnings-expose-a-new-risk-for-samsung-and-09352397",
       "url": "/stories/micron-s-earnings-expose-a-new-risk-for-samsung-and-09352397.html",
       "title": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks - Invezz",
@@ -388,6 +707,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "samsung-elec-sk-hynix-trade-mixed-as-micron-s-result-5b9e165c",
+      "url": "/stories/samsung-elec-sk-hynix-trade-mixed-as-micron-s-result-5b9e165c.html",
+      "title": "Samsung Elec, SK hynix trade mixed as Micron’s results disappoint investors - 매일경제",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "매일경제",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "chinese-big-tech-moves-to-cut-long-term-memory-contr-445721f4",
       "url": "/stories/chinese-big-tech-moves-to-cut-long-term-memory-contr-445721f4.html",
       "title": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge - BigGo Finance",
@@ -419,6 +749,17 @@
       "pick": false,
       "source": "SiliconANGLE",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "micron-posts-record-results-shortages-to-persist-thr-6ad63cb7",
+      "url": "/stories/micron-posts-record-results-shortages-to-persist-thr-6ad63cb7.html",
+      "title": "Micron Posts Record Results, Shortages to Persist Through 2028, Lifting Samsung, SK Hynix Earnings Hopes - 뉴스1",
+      "tag": "earnings",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "뉴스1",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
     },
     {
       "slug": "micron-announces-25-billion-new-york-memory-chip-fac-831d5508",
@@ -550,6 +891,17 @@
       "score": 8,
       "pick": false,
       "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-secures-more-long-term-sales-commitments-as-m-b912a05b",
+      "url": "/stories/micron-secures-more-long-term-sales-commitments-as-m-b912a05b.html",
+      "title": "Micron secures more long-term sales commitments as memory prices climb - CNBC",
+      "tag": "supply",
+      "date": "2026-12-17",
+      "score": 8,
+      "pick": false,
+      "source": "CNBC",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
