@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-19T17:00:01.002Z",
-  "count": 4021,
+  "generatedAt": "2026-12-19T21:14:38.905Z",
+  "count": 4025,
   "stories": [
+    {
+      "slug": "hp-unveils-next-gen-elitebook-x-intel-core-ultra-ser-9b3d0428",
+      "url": "/stories/hp-unveils-next-gen-elitebook-x-intel-core-ultra-ser-9b3d0428.html",
+      "title": "HP Unveils Next-Gen EliteBook X “Intel Core Ultra Series 4” & ZBook Ultra “AMD Ryzen AI 500” Laptops: Nova Lake With Up To 85 TOPS NPU, 9600 MT/s Memory, Launches In March",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "hbm-will-triple-year-over-year-in-2027-says-micron-s-421ad395",
+      "url": "/stories/hbm-will-triple-year-over-year-in-2027-says-micron-s-421ad395.html",
+      "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix - TIKR.com",
+      "tag": "demand",
+      "date": "2026-12-19",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "memory-shortage-pushes-brand-new-gaming-pcs-to-ship-4a42d95c",
       "url": "/stories/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-4a42d95c.html",
@@ -154,6 +176,28 @@
       "score": 8,
       "pick": false,
       "source": "igor´sLAB",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "jim-cramer-micron-has-too-much-demand-for-what-they-148c30bb",
+      "url": "/stories/jim-cramer-micron-has-too-much-demand-for-what-they-148c30bb.html",
+      "title": "Jim Cramer: Micron Has “Too Much Demand for What They Make.” Omdia’s Price Drop Forecast Says Not by 2028 - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "global-retail-ssd-shipments-fall-19-in-2025-as-top-t-aa53e82e",
+      "url": "/stories/global-retail-ssd-shipments-fall-19-in-2025-as-top-t-aa53e82e.html",
+      "title": "Global retail SSD shipments fall 19% in 2025 as top ten take 95% share - news.lavx.hu",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "news.lavx.hu",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
