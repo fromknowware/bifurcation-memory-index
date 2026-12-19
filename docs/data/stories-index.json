@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-18T21:56:20.162Z",
-  "count": 4001,
+  "generatedAt": "2026-12-19T05:05:57.331Z",
+  "count": 4007,
   "stories": [
+    {
+      "slug": "agentic-ai-for-root-cause-analysis-in-semiconductor-9a92734e",
+      "url": "/stories/agentic-ai-for-root-cause-analysis-in-semiconductor-9a92734e.html",
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "tag": "fab",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "SemiEngineering",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "jim-cramer-micron-has-too-much-demand-for-what-they-c310f3e7",
+      "url": "/stories/jim-cramer-micron-has-too-much-demand-for-what-they-c310f3e7.html",
+      "title": "Jim Cramer: Micron Has “Too Much Demand for What They Make.” Omdia’s Price Drop Forecast Says Not by 2028 - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "iphone-to-become-even-more-expensive-next-year-due-t-976ed55b",
+      "url": "/stories/iphone-to-become-even-more-expensive-next-year-due-t-976ed55b.html",
+      "title": "iPhone to become even more expensive next year due to DRAM price hikes! No sign of relief until 2028 - TechPana",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "TechPana",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-hbm-is-sold-out-but-conventional-dram-holds-t-fa5a2f38",
+      "url": "/stories/micron-hbm-is-sold-out-but-conventional-dram-holds-t-fa5a2f38.html",
+      "title": "Micron: HBM Is Sold Out, But Conventional DRAM Holds The Key To Its 4.4x P/E (NASDAQ:MU) - Seeking Alpha",
+      "tag": "demand",
+      "date": "2026-12-18",
+      "score": 7,
+      "pick": false,
+      "source": "Seeking Alpha",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "micron-hbm-is-sold-out-but-conventional-dram-holds-t-96220bc0",
       "url": "/stories/micron-hbm-is-sold-out-but-conventional-dram-holds-t-96220bc0.html",
@@ -520,6 +564,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "32gb-ddr5-rdimm-spot-prices-fall-38-from-their-peak-b878fb08",
+      "url": "/stories/32gb-ddr5-rdimm-spot-prices-fall-38-from-their-peak-b878fb08.html",
+      "title": "32GB DDR5 RDIMM spot prices fall 38% from their peak, but DRAM contract prices remain elevated - TweakTown",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "TweakTown",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "is-it-a-good-time-to-buy-sk-hynix-stock-analysts-sla-adb84e6b",
       "url": "/stories/is-it-a-good-time-to-buy-sk-hynix-stock-analysts-sla-adb84e6b.html",
       "title": "Is It a Good Time to Buy SK Hynix Stock? Analysts Slash Targets but See Upside as HBM Boom Faces 2028 Test - International Business Times Australia",
@@ -573,6 +628,17 @@
       "pick": false,
       "source": "bloomingbit",
       "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "huawei-targets-over-2-million-ai-chips-in-2027-but-m-9fa10d45",
+      "url": "/stories/huawei-targets-over-2-million-ai-chips-in-2027-but-m-9fa10d45.html",
+      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - CNA",
+      "tag": "supply",
+      "date": "2026-12-18",
+      "score": 8,
+      "pick": false,
+      "source": "CNA",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "japan-south-korea-stocks-diverge-at-close-nikkei-clo-d21985de",
