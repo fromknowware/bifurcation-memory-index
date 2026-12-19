@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2026-12-19T05:05:57.331Z",
-  "count": 4007,
+  "generatedAt": "2026-12-19T11:59:02.195Z",
+  "count": 4015,
   "stories": [
+    {
+      "slug": "how-to-sell-ordinary-memory-more-profitably-than-hbm-25f87e0b",
+      "url": "/stories/how-to-sell-ordinary-memory-more-profitably-than-hbm-25f87e0b.html",
+      "title": "How to Sell Ordinary Memory More Profitably Than HBM: Proven Success Strategies - 36Kr",
+      "tag": "demand",
+      "date": "2026-12-19",
+      "score": 7,
+      "pick": false,
+      "source": "36Kr",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "the-ddr5-price-drop-that-does-not-mean-ddr5-is-getti-c95afba3",
+      "url": "/stories/the-ddr5-price-drop-that-does-not-mean-ddr5-is-getti-c95afba3.html",
+      "title": "The DDR5 Price Drop That Does Not Mean DDR5 Is Getting Cheaper - Vocal",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "Vocal",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ram-and-ssd-prices-falling-spot-drops-micron-pushes-101ce847",
+      "url": "/stories/ram-and-ssd-prices-falling-spot-drops-micron-pushes-101ce847.html",
+      "title": "RAM and SSD Prices Falling? Spot Drops, Micron Pushes Back - Meteora Web",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "Meteora Web",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "revenue-soared-366-but-shares-plunged-11-intraday-a-02ac51cf",
+      "url": "/stories/revenue-soared-366-but-shares-plunged-11-intraday-a-02ac51cf.html",
+      "title": "“Revenue Soared 366%, but Shares Plunged 11% Intraday”... A Chilling Warning for Samsung Electronics and SK hynix Retail Investors [Money Signal] - 파이낸셜뉴스",
+      "tag": "earnings",
+      "date": "2026-12-19",
+      "score": 7,
+      "pick": false,
+      "source": "파이낸셜뉴스",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "ai-profit-doubts-threaten-korea-s-chip-boom-and-spen-8f5e4d03",
+      "url": "/stories/ai-profit-doubts-threaten-korea-s-chip-boom-and-spen-8f5e4d03.html",
+      "title": "AI profit doubts threaten Korea's chip boom and spending plans - Chosunbiz",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "Chosunbiz",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "iphone-price-increase-dram-up-322-30-more-in-2027-sh-4b8b4d42",
+      "url": "/stories/iphone-price-increase-dram-up-322-30-more-in-2027-sh-4b8b4d42.html",
+      "title": "iPhone Price Increase: DRAM Up 322%, 30% More in 2027 - shattered.io",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "huawei-relying-on-customers-for-hbm-chips-to-survive-2ece244e",
+      "url": "/stories/huawei-relying-on-customers-for-hbm-chips-to-survive-2ece244e.html",
+      "title": "Huawei relying on customers for HBM chips to survive tight supply chain - Huawei Central",
+      "tag": "demand",
+      "date": "2026-12-19",
+      "score": 7,
+      "pick": false,
+      "source": "Huawei Central",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "fewer-pcs-but-dram-remains-tight-micron-s-forecast-i-3f6f34ec",
+      "url": "/stories/fewer-pcs-but-dram-remains-tight-micron-s-forecast-i-3f6f34ec.html",
+      "title": "Fewer PCs, but DRAM remains tight: Micron’s forecast - igor´sLAB",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "igor´sLAB",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "agentic-ai-for-root-cause-analysis-in-semiconductor-9a92734e",
       "url": "/stories/agentic-ai-for-root-cause-analysis-in-semiconductor-9a92734e.html",
