@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-20T12:08:52.706Z",
-  "count": 4043,
+  "generatedAt": "2026-12-20T17:18:28.238Z",
+  "count": 4050,
   "stories": [
+    {
+      "slug": "how-to-check-and-stop-nvidia-drivers-from-excessivel-3bfc13b9",
+      "url": "/stories/how-to-check-and-stop-nvidia-drivers-from-excessivel-3bfc13b9.html",
+      "title": "How To Check And Stop NVIDIA Drivers From Excessively Writing To Your SSD",
+      "tag": "demand",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "us-blacklists-three-nvidia-backed-japanese-ai-firms-d2ee5ef7",
+      "url": "/stories/us-blacklists-three-nvidia-backed-japanese-ai-firms-d2ee5ef7.html",
+      "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+      "tag": "demand",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "amd-radeon-rx-9000-gpu-prices-hold-steady-this-month-ac347658",
+      "url": "/stories/amd-radeon-rx-9000-gpu-prices-hold-steady-this-month-ac347658.html",
+      "title": "AMD Radeon RX 9000 GPU Prices Hold Steady This Month As Board Partners Reportedly Clear Inventory Before A January 2027 Hike Tied To GDDR6",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-says-long-term-contracts-are-stable-amid-fa-2f35ffcc",
+      "url": "/stories/sk-hynix-says-long-term-contracts-are-stable-amid-fa-2f35ffcc.html",
+      "title": "SK Hynix says long-term contracts are stable amid falling DRAM and NAND prices. - GameGPU",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "GameGPU",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "amd-runs-deepseek-s-763-billion-parameter-ai-model-o-6afd066e",
+      "url": "/stories/amd-runs-deepseek-s-763-billion-parameter-ai-model-o-6afd066e.html",
+      "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "grist-report-warns-130-ai-data-center-gas-plants-in-9fddccc0",
       "url": "/stories/grist-report-warns-130-ai-data-center-gas-plants-in-9fddccc0.html",
@@ -33,6 +88,17 @@
       "score": 8,
       "pick": false,
       "source": "Howl.link",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "dram-peak-still-far-off-prices-seen-rising-41-next-y-be32dbe9",
+      "url": "/stories/dram-peak-still-far-off-prices-seen-rising-41-next-y-be32dbe9.html",
+      "title": "DRAM Peak Still Far Off? Prices Seen Rising 41% Next Year as Sales Top $1 Trillion - 국민일보",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "국민일보",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
@@ -177,6 +243,17 @@
       "pick": false,
       "source": "BigGo Finance",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "chipmakers-are-basically-buying-ahead-on-hbm-memory-6cbe2e3f",
+      "url": "/stories/chipmakers-are-basically-buying-ahead-on-hbm-memory-6cbe2e3f.html",
+      "title": "Chipmakers Are “Basically Buying Ahead” on HBM Memory, per Elad Gil. Micron’s $172 Billion Order Book Shows It - TIKR.com",
+      "tag": "demand",
+      "date": "2026-12-19",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
       "slug": "hbm-will-triple-year-over-year-in-2027-says-micron-s-f79e5391",
