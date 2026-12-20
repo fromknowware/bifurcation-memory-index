@@ -5,11 +5,24 @@
   <subtitle>DRAM prices, semiconductor trade, and macroeconomic signals curated by The Ramification Index.</subtitle>
   <link href="https://ram-index.com/feed.xml" rel="self" />
   <link href="https://ram-index.com" />
-  <updated>2026-12-20T17:18:22.962Z</updated>
+  <updated>2026-12-20T21:33:22.963Z</updated>
   <generator>ram-index-feed/2.0 (github-actions)</generator>
   <author><name>Khayyam Wakil / Knowware Institute</name></author>
   <rights>CC BY 4.0 — Knowware Institute</rights>
 
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMickFVX3lxTE85S2RQNFRhaHJ4d3RybnYyaDgyV2QtTzJWQkkweURBX1pHQUVZMFhtck5NNk9Sb3F6U3I1U3RqeGhjQm9IczczMHg1MmRfMUVja1pUQW5vZnVDYjhJdkFfRGdPZktzcTBTVXVTRjhvRUhLdw?oc=5</id>
+    <title type="html">Micron says HBM still trails regular DRAM on profitability - Crypto Briefing</title>
+    <link href="https://news.google.com/rss/articles/CBMickFVX3lxTE85S2RQNFRhaHJ4d3RybnYyaDgyV2QtTzJWQkkweURBX1pHQUVZMFhtck5NNk9Sb3F6U3I1U3RqeGhjQm9IczczMHg1MmRfMUVja1pUQW5vZnVDYjhJdkFfRGdPZktzcTBTVXVTRjhvRUhLdw?oc=5" />
+    <link rel="related" href="/stories/micron-says-hbm-still-trails-regular-dram-on-profita-129e8496.html" />
+    <updated>2026-12-20T17:34:01.000Z</updated>
+    <author><name>Crypto Briefing</name></author>
+    <summary type="html">Micron says HBM still trails regular DRAM on profitability Crypto Briefing RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;Micron says HBM still trails regular DRAM on profitability Crypto Briefing&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://wccftech.com/how-to/how-to-check-and-stop-nvidia-drivers-from-excessively-writing-to-your-ssd/</id>
     <title type="html">How To Check And Stop NVIDIA Drivers From Excessively Writing To Your SSD</title>
@@ -21,7 +34,7 @@
     <category term="opml" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;Your NVIDIA GeForce GPU driver could be quietly hammering your SSD with gigabytes of unnecessary writes, even when your PC is sitting idle. As we previously reported, some affected users have reported write rates of up to 30 GB per hour — hardly ideal given skyrocketing NAND flash prices. While NVIDIA has since released multiple driver updates aimed at addressing the excessive SSD write bug, some&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Your NVIDIA GeForce GPU driver could be quietly hammering your SSD with gigabytes of unnecessary writes, even when your PC is sitting idle. As we previously reported, some affected users have reported write rates of up to 30 GB per hour — hardly ideal given skyrocketing NAND flash prices. While NVIDIA has since released multiple driver updates aimed at addressing the excessive SSD write bug, some&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling</id>
@@ -34,7 +47,7 @@
     <category term="opml" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://wccftech.com/amd-board-partners-reportedly-put-a-hold-on-radeon-rx-9000-series-price-hike-temporarily/</id>
@@ -47,7 +60,20 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;According to the latest report by a prominent supply chain source, AIBs won't raise the prices for RX 9000 GPUs this month. AIBs Reportedly Postpone Radeon RX 9000 Price Hike to January 2027 as They Aim to Clear the Existing Inventory There appears to be a sudden change in the plans, as a prominent supply chain source is reporting that most AMD board partners aren't going to implement the price hi&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;According to the latest report by a prominent supply chain source, AIBs won't raise the prices for RX 9000 GPUs this month. AIBs Reportedly Postpone Radeon RX 9000 Price Hike to January 2027 as They Aim to Clear the Existing Inventory There appears to be a sudden change in the plans, as a prominent supply chain source is reporting that most AMD board partners aren't going to implement the price hi&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiXEFVX3lxTE96cFI4TXZtM2RCdVYyQlJtRndWQXkzeDdNbmpTcnpkeWZ3YmxELVhlbkU5YUFMRTEtc1JKcHpZSVRVU0U4VUc2YWw5N0FKRV9QUWNkZUljOS1Bb240?oc=5</id>
+    <title type="html">Despite Talk of a DRAM Peak, Annual Sales Forecast to Top $1 Trillion Next Year and Stay There Through 2030 - 국민일보</title>
+    <link href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE96cFI4TXZtM2RCdVYyQlJtRndWQXkzeDdNbmpTcnpkeWZ3YmxELVhlbkU5YUFMRTEtc1JKcHpZSVRVU0U4VUc2YWw5N0FKRV9QUWNkZUljOS1Bb240?oc=5" />
+    <link rel="related" href="/stories/despite-talk-of-a-dram-peak-annual-sales-forecast-to-190c4707.html" />
+    <updated>2026-12-20T15:18:00.000Z</updated>
+    <author><name>국민일보</name></author>
+    <summary type="html">Despite Talk of a DRAM Peak, Annual Sales Forecast to Top $1 Trillion Next Year and Stay There Through 2030 국민일보 RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Despite Talk of a DRAM Peak, Annual Sales Forecast to Top $1 Trillion Next Year and Stay There Through 2030 국민일보&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT19IZkRKVWVORWZyclU4dC05U0JkR0ROdWlGaHJ0ZWQ0N0UzWnNpbVVQMnZfc0F3MGd6VlI0dnNLWEJIRGI5eldpTmJXb1pOb1pLS0VXMjBGT0NubGlPckZzbmdyaDJGRnhDVEZCZ1VWcVE4bVpxWFE4M3ljc3o2SzV5d20tTVNDMUxnU1VvX2Rscmp5ZEIwZHhFTWRuZVdlc2xWRmExeGRfcGtLdHlaOWtnY3MzT29mTXV6OHhfTzBaaFpVdzFJaA?oc=5</id>
@@ -60,7 +86,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;SK Hynix says long-term contracts are stable amid falling DRAM and NAND prices. GameGPU&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK Hynix says long-term contracts are stable amid falling DRAM and NAND prices. GameGPU&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter</id>
@@ -73,7 +99,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors</id>
@@ -87,6 +113,19 @@
     <category term="tag:demand" />
     
     <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMingFBVV95cUxNUDdCSk52WS12aGxLUUVzQmowaTduTmtVdnQydEJ0dE5xeDFmOHlyZkZUaEFSdkwwYTZuWUJTVFREMXdhOEtsb3llc0I1d3ltQkp5NVN3NWFYWF9pUk9iVkplb1VLLVdJSEJVQkRtYlNtWnJLaE0tZEtvUHdjU1NObWdSRkNOUEIzRGl5aVhyZ2ZpS0dENDBxN2M2dzJyUQ?oc=5</id>
+    <title type="html">DRAM Prices Soar on Long-Term Contracts, HBM and Robots - Seoul Economic Daily</title>
+    <link href="https://news.google.com/rss/articles/CBMingFBVV95cUxNUDdCSk52WS12aGxLUUVzQmowaTduTmtVdnQydEJ0dE5xeDFmOHlyZkZUaEFSdkwwYTZuWUJTVFREMXdhOEtsb3llc0I1d3ltQkp5NVN3NWFYWF9pUk9iVkplb1VLLVdJSEJVQkRtYlNtWnJLaE0tZEtvUHdjU1NObWdSRkNOUEIzRGl5aVhyZ2ZpS0dENDBxN2M2dzJyUQ?oc=5" />
+    <link rel="related" href="/stories/dram-prices-soar-on-long-term-contracts-hbm-and-robo-e3e695ca.html" />
+    <updated>2026-12-20T08:53:05.000Z</updated>
+    <author><name>Seoul Economic Daily</name></author>
+    <summary type="html">DRAM Prices Soar on Long-Term Contracts, HBM and Robots Seoul Economic Daily RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;DRAM Prices Soar on Long-Term Contracts, HBM and Robots Seoul Economic Daily&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMixgFBVV95cUxOaTJjVFA2SFJJbTc1ZkZ1bHBWQzgxakJVZ3RZNVJFUUY0S1hHZ05QWE4zSFJZNFJ0ZjNyWUtpT1pBN2JHUVNNQkgzLXZSQnotVHgzd21uU3J6S25wWjR5OVNhNGU1U0R3NktEM1RVU1JWR2R2aTJaQk40Q2VWQlNGLV93TDR0a2h5VTlGcWNra0NVU2FFOG1rR0dCS0RuMG16RHRuNERmb1JuVVJrOXhkUU91dGljZXgyNTkxMVJfdS1jSWRpVlE?oc=5</id>
@@ -125,7 +164,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;DRAM Peak Still Far Off? Prices Seen Rising 41% Next Year as Sales Top $1 Trillion 국민일보&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;DRAM Peak Still Far Off? Prices Seen Rising 41% Next Year as Sales Top $1 Trillion 국민일보&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHhlS01sS0YzUHljN1NvNzIybWJSeF9hbmtrcHhnTE9wUUQ2M0VQTXhLak1QVVduVlo0TDFWUzJBNTRmWVl6ME9yWDVLZmpIQlZtRElIQXJUYW9EejhYNWtRdjluTk92WnpicUJ0VEpoUlFHalZnTm9aU21hT09xUC1UOTd4ejk4aWx0WEFDbFZOb0FlLVZSRWRB?oc=5</id>
@@ -307,7 +346,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;Chipmakers Are “Basically Buying Ahead” on HBM Memory, per Elad Gil. Micron’s $172 Billion Order Book Shows It TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Chipmakers Are “Basically Buying Ahead” on HBM Memory, per Elad Gil. Micron’s $172 Billion Order Book Shows It TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWi14MkpfZl9ZeDZaV3RQbEdBM2VIQWdQSkdnZjYxMXhYYVZPekE2WU1VR0UxUEtpSm1DNGpvdWFZMkxSamZQTTZjNEVwaHpDR0NLc0FuNG5IWk9lcXRmVmV1NjdiZ25JZVdmdzJkS0N5RE9XMmtlNE9wZ1V4QXE2QjVYTmJHYmRKVE5IOW1pcEVNMnJubzRXVktYdFllMHc5Qzc4MEhhd3FrbXp0MC1kOHFrOVJaSGdjdV9Da1RMdmtZU1E5SlFpdg?oc=5</id>

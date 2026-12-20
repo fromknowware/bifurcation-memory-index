@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-20T17:18:28.238Z",
-  "count": 4050,
+  "generatedAt": "2026-12-20T21:33:25.849Z",
+  "count": 4053,
   "stories": [
+    {
+      "slug": "micron-says-hbm-still-trails-regular-dram-on-profita-129e8496",
+      "url": "/stories/micron-says-hbm-still-trails-regular-dram-on-profita-129e8496.html",
+      "title": "Micron says HBM still trails regular DRAM on profitability - Crypto Briefing",
+      "tag": "demand",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "Crypto Briefing",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "how-to-check-and-stop-nvidia-drivers-from-excessivel-3bfc13b9",
       "url": "/stories/how-to-check-and-stop-nvidia-drivers-from-excessivel-3bfc13b9.html",
@@ -36,6 +47,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "despite-talk-of-a-dram-peak-annual-sales-forecast-to-190c4707",
+      "url": "/stories/despite-talk-of-a-dram-peak-annual-sales-forecast-to-190c4707.html",
+      "title": "Despite Talk of a DRAM Peak, Annual Sales Forecast to Top $1 Trillion Next Year and Stay There Through 2030 - 국민일보",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "국민일보",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "sk-hynix-says-long-term-contracts-are-stable-amid-fa-2f35ffcc",
       "url": "/stories/sk-hynix-says-long-term-contracts-are-stable-amid-fa-2f35ffcc.html",
       "title": "SK Hynix says long-term contracts are stable amid falling DRAM and NAND prices. - GameGPU",
@@ -66,6 +88,17 @@
       "score": 7,
       "pick": false,
       "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "dram-prices-soar-on-long-term-contracts-hbm-and-robo-e3e695ca",
+      "url": "/stories/dram-prices-soar-on-long-term-contracts-hbm-and-robo-e3e695ca.html",
+      "title": "DRAM Prices Soar on Long-Term Contracts, HBM and Robots - Seoul Economic Daily",
+      "tag": "demand",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "Seoul Economic Daily",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
