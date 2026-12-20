@@ -1,7 +1,117 @@
 {
-  "generatedAt": "2026-12-19T21:14:38.905Z",
-  "count": 4025,
+  "generatedAt": "2026-12-20T04:55:23.078Z",
+  "count": 4036,
   "stories": [
+    {
+      "slug": "global-dram-revenue-forecast-to-top-1-trillion-for-t-660d8f8f",
+      "url": "/stories/global-dram-revenue-forecast-to-top-1-trillion-for-t-660d8f8f.html",
+      "title": "\"Global DRAM Revenue Forecast to Top $1 Trillion for the First Time Next Year\" - 아시아경제",
+      "tag": "earnings",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "아시아경제",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "samsung-electronics-sk-hynix-set-for-windfall-as-glo-da414dd9",
+      "url": "/stories/samsung-electronics-sk-hynix-set-for-windfall-as-glo-da414dd9.html",
+      "title": "Samsung Electronics, SK Hynix Set for Windfall as Global DRAM Revenue Tops $1 Trillion Next Year - bloomingbit",
+      "tag": "earnings",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "bloomingbit",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "sk-hynix-says-its-contract-prices-haven-t-been-affec-fbb25842",
+      "url": "/stories/sk-hynix-says-its-contract-prices-haven-t-been-affec-fbb25842.html",
+      "title": "SK hynix Says Its Contract Prices Haven't Been Affected by Falling Spot Prices - TechPowerUp",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-says-its-contract-prices-haven-039-t-been-a-74285e35",
+      "url": "/stories/sk-hynix-says-its-contract-prices-haven-039-t-been-a-74285e35.html",
+      "title": "SK hynix Says Its Contract Prices Haven&#039;t Been Affected by Falling Spot Prices",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "omdia-raises-2027-dram-price-growth-forecast-to-40-9-61b36806",
+      "url": "/stories/omdia-raises-2027-dram-price-growth-forecast-to-40-9-61b36806.html",
+      "title": "Omdia raises 2027 DRAM price growth forecast to 40.9% - Crypto Briefing",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "Crypto Briefing",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "omdia-raises-2027-dram-forecast-sees-revenue-topping-ebd67dbf",
+      "url": "/stories/omdia-raises-2027-dram-forecast-sees-revenue-topping-ebd67dbf.html",
+      "title": "Omdia Raises 2027 DRAM Forecast, Sees Revenue Topping $1 Trillion for First Time - BigGo Finance",
+      "tag": "earnings",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "omdia-raises-dram-price-forecast-sees-market-topping-c530ac1b",
+      "url": "/stories/omdia-raises-dram-price-forecast-sees-market-topping-c530ac1b.html",
+      "title": "Omdia raises DRAM price forecast, sees market topping $1 trillion next year - Chosunbiz",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "Chosunbiz",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "dram-market-decouples-from-spot-prices-the-1-trillio-6c074501",
+      "url": "/stories/dram-market-decouples-from-spot-prices-the-1-trillio-6c074501.html",
+      "title": "DRAM Market Decouples From Spot Prices... The ‘$1 Trillion Era’ Begins Next Year - 파이낸셜뉴스",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "파이낸셜뉴스",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-sk-hynix-post-record-results-bet-on-hbm4-non-dee7085d",
+      "url": "/stories/samsung-sk-hynix-post-record-results-bet-on-hbm4-non-dee7085d.html",
+      "title": "Samsung, SK Hynix Post Record Results, Bet on HBM4, Non-Memory, Infrastructure in Three-Pronged Strategy - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "hbm-will-triple-year-over-year-in-2027-says-micron-s-f79e5391",
+      "url": "/stories/hbm-will-triple-year-over-year-in-2027-says-micron-s-f79e5391.html",
+      "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix - TIKR.com",
+      "tag": "demand",
+      "date": "2026-12-19",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "hp-unveils-next-gen-elitebook-x-intel-core-ultra-ser-9b3d0428",
       "url": "/stories/hp-unveils-next-gen-elitebook-x-intel-core-ultra-ser-9b3d0428.html",
@@ -23,6 +133,17 @@
       "pick": false,
       "source": "TIKR.com",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "nand-over-earned-as-an-overflow-from-dram-sandisk-s-4042f330",
+      "url": "/stories/nand-over-earned-as-an-overflow-from-dram-sandisk-s-4042f330.html",
+      "title": "NAND “Over Earned as an Overflow From DRAM.” Sandisk’s Record Profit May Have Been Borrowed - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-19",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "memory-shortage-pushes-brand-new-gaming-pcs-to-ship-4a42d95c",
