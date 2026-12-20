@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-20T04:55:23.078Z",
-  "count": 4036,
+  "generatedAt": "2026-12-20T12:08:52.706Z",
+  "count": 4043,
   "stories": [
+    {
+      "slug": "grist-report-warns-130-ai-data-center-gas-plants-in-9fddccc0",
+      "url": "/stories/grist-report-warns-130-ai-data-center-gas-plants-in-9fddccc0.html",
+      "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+      "tag": "demand",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "falling-memory-prices-rattle-samsung-sk-hynix-invest-d622ac41",
+      "url": "/stories/falling-memory-prices-rattle-samsung-sk-hynix-invest-d622ac41.html",
+      "title": "Falling memory prices rattle Samsung, SK hynix investors as peak fears grow - Korea JoongAng Daily",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "Korea JoongAng Daily",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "memory-contracts-bind-volume-not-price-that-distinct-99f84c84",
+      "url": "/stories/memory-contracts-bind-volume-not-price-that-distinct-99f84c84.html",
+      "title": "Memory Contracts Bind Volume, Not Price. That Distinction Is the Whole Cycle Question. - Howl.link",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "Howl.link",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "huawei-targets-2m-ai-chips-in-2027-but-hbm-is-the-li-9bb41521",
+      "url": "/stories/huawei-targets-2m-ai-chips-in-2027-but-hbm-is-the-li-9bb41521.html",
+      "title": "Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit - shattered.io",
+      "tag": "demand",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "dram-prices-to-rise-another-41-next-year-omdia-raise-835867e2",
+      "url": "/stories/dram-prices-to-rise-another-41-next-year-omdia-raise-835867e2.html",
+      "title": "DRAM prices to rise another 41% next year…Omdia raises its forecast in three months - 뉴스웍스",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "뉴스웍스",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "global-dram-revenue-forecast-to-top-1-trillion-for-t-660d8f8f",
       "url": "/stories/global-dram-revenue-forecast-to-top-1-trillion-for-t-660d8f8f.html",
@@ -23,6 +78,28 @@
       "pick": false,
       "source": "bloomingbit",
       "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "sk-hynix-claims-its-contract-prices-unaffected-by-fa-fb5c0171",
+      "url": "/stories/sk-hynix-claims-its-contract-prices-unaffected-by-fa-fb5c0171.html",
+      "title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices - TechPowerUp",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-claims-its-contract-prices-unaffected-by-fa-7066202d",
+      "url": "/stories/sk-hynix-claims-its-contract-prices-unaffected-by-fa-7066202d.html",
+      "title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "sk-hynix-says-its-contract-prices-haven-t-been-affec-fbb25842",

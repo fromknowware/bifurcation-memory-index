@@ -5,11 +5,76 @@
   <subtitle>DRAM prices, semiconductor trade, and macroeconomic signals curated by The Ramification Index.</subtitle>
   <link href="https://ram-index.com/feed.xml" rel="self" />
   <link href="https://ram-index.com" />
-  <updated>2026-12-20T04:55:19.815Z</updated>
+  <updated>2026-12-20T12:08:50.146Z</updated>
   <generator>ram-index-feed/2.0 (github-actions)</generator>
   <author><name>Khayyam Wakil / Knowware Institute</name></author>
   <rights>CC BY 4.0 — Knowware Institute</rights>
 
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors</id>
+    <title type="html">Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions</title>
+    <link href="https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors" />
+    <link rel="related" href="/stories/grist-report-warns-130-ai-data-center-gas-plants-in-9fddccc0.html" />
+    <updated>2026-12-20T11:50:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMixgFBVV95cUxOaTJjVFA2SFJJbTc1ZkZ1bHBWQzgxakJVZ3RZNVJFUUY0S1hHZ05QWE4zSFJZNFJ0ZjNyWUtpT1pBN2JHUVNNQkgzLXZSQnotVHgzd21uU3J6S25wWjR5OVNhNGU1U0R3NktEM1RVU1JWR2R2aTJaQk40Q2VWQlNGLV93TDR0a2h5VTlGcWNra0NVU2FFOG1rR0dCS0RuMG16RHRuNERmb1JuVVJrOXhkUU91dGljZXgyNTkxMVJfdS1jSWRpVlE?oc=5</id>
+    <title type="html">Falling memory prices rattle Samsung, SK hynix investors as peak fears grow - Korea JoongAng Daily</title>
+    <link href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOaTJjVFA2SFJJbTc1ZkZ1bHBWQzgxakJVZ3RZNVJFUUY0S1hHZ05QWE4zSFJZNFJ0ZjNyWUtpT1pBN2JHUVNNQkgzLXZSQnotVHgzd21uU3J6S25wWjR5OVNhNGU1U0R3NktEM1RVU1JWR2R2aTJaQk40Q2VWQlNGLV93TDR0a2h5VTlGcWNra0NVU2FFOG1rR0dCS0RuMG16RHRuNERmb1JuVVJrOXhkUU91dGljZXgyNTkxMVJfdS1jSWRpVlE?oc=5" />
+    <link rel="related" href="/stories/falling-memory-prices-rattle-samsung-sk-hynix-invest-d622ac41.html" />
+    <updated>2026-12-20T07:15:41.000Z</updated>
+    <author><name>Korea JoongAng Daily</name></author>
+    <summary type="html">Falling memory prices rattle Samsung, SK hynix investors as peak fears grow Korea JoongAng Daily RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:Samsung SK Hynix Micron earnings" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Falling memory prices rattle Samsung, SK hynix investors as peak fears grow Korea JoongAng Daily&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sTnAzQS10eG96Wkt1bFZuNkRyZkJXam5xNHI1ZTRUeVVWekp1bU9CQUpMMEFWNVRSZ1JJ?oc=5</id>
+    <title type="html">Memory Contracts Bind Volume, Not Price. That Distinction Is the Whole Cycle Question. - Howl.link</title>
+    <link href="https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sTnAzQS10eG96Wkt1bFZuNkRyZkJXam5xNHI1ZTRUeVVWekp1bU9CQUpMMEFWNVRSZ1JJ?oc=5" />
+    <link rel="related" href="/stories/memory-contracts-bind-volume-not-price-that-distinct-99f84c84.html" />
+    <updated>2026-12-20T07:12:33.000Z</updated>
+    <author><name>Howl.link</name></author>
+    <summary type="html">Memory Contracts Bind Volume, Not Price. That Distinction Is the Whole Cycle Question. Howl.link RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Memory Contracts Bind Volume, Not Price. That Distinction Is the Whole Cycle Question. Howl.link&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHhlS01sS0YzUHljN1NvNzIybWJSeF9hbmtrcHhnTE9wUUQ2M0VQTXhLak1QVVduVlo0TDFWUzJBNTRmWVl6ME9yWDVLZmpIQlZtRElIQXJUYW9EejhYNWtRdjluTk92WnpicUJ0VEpoUlFHalZnTm9aU21hT09xUC1UOTd4ejk4aWx0WEFDbFZOb0FlLVZSRWRB?oc=5</id>
+    <title type="html">Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit - shattered.io</title>
+    <link href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHhlS01sS0YzUHljN1NvNzIybWJSeF9hbmtrcHhnTE9wUUQ2M0VQTXhLak1QVVduVlo0TDFWUzJBNTRmWVl6ME9yWDVLZmpIQlZtRElIQXJUYW9EejhYNWtRdjluTk92WnpicUJ0VEpoUlFHalZnTm9aU21hT09xUC1UOTd4ejk4aWx0WEFDbFZOb0FlLVZSRWRB?oc=5" />
+    <link rel="related" href="/stories/huawei-targets-2m-ai-chips-in-2027-but-hbm-is-the-li-9bb41521.html" />
+    <updated>2026-12-20T06:33:00.000Z</updated>
+    <author><name>shattered.io</name></author>
+    <summary type="html">Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit shattered.io RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit shattered.io&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMibEFVX3lxTE56VmRCR0psZmYxQ05lQ0tSWmNwYzlYQjZNMHRQUjVpZzVjdC1SbVRmekVGa1RsdzUwUVRNanlrR1R5c1ltNjdiZmdtSXY3S1A1WGJzVk56VmFiZ2JjZWljaDJHZWxYRHJHQ3lnSA?oc=5</id>
+    <title type="html">DRAM prices to rise another 41% next year…Omdia raises its forecast in three months - 뉴스웍스</title>
+    <link href="https://news.google.com/rss/articles/CBMibEFVX3lxTE56VmRCR0psZmYxQ05lQ0tSWmNwYzlYQjZNMHRQUjVpZzVjdC1SbVRmekVGa1RsdzUwUVRNanlrR1R5c1ltNjdiZmdtSXY3S1A1WGJzVk56VmFiZ2JjZWljaDJHZWxYRHJHQ3lnSA?oc=5" />
+    <link rel="related" href="/stories/dram-prices-to-rise-another-41-next-year-omdia-raise-835867e2.html" />
+    <updated>2026-12-20T06:03:47.000Z</updated>
+    <author><name>뉴스웍스</name></author>
+    <summary type="html">DRAM prices to rise another 41% next year…Omdia raises its forecast in three months 뉴스웍스 RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;DRAM prices to rise another 41% next year…Omdia raises its forecast in three months 뉴스웍스&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jQ1BGYkZMaS1oZE9KV2JENFNKMElzOWNGbGdHcWRWa0EteTlQeDZQOEU4VDFfVW9HVnUxSHhGaHNLdEc4dEwybVc0SVNkd1JSOEJTSjVnZDhaaVcyYzlsUjlNUUI?oc=5</id>
     <title type="html">&quot;Global DRAM Revenue Forecast to Top $1 Trillion for the First Time Next Year&quot; - 아시아경제</title>
@@ -21,7 +86,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:earnings" />
     
-    <content type="html">&lt;p&gt;&quot;Global DRAM Revenue Forecast to Top $1 Trillion for the First Time Next Year&quot; 아시아경제&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&quot;Global DRAM Revenue Forecast to Top $1 Trillion for the First Time Next Year&quot; 아시아경제&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiVEFVX3lxTE12Q1hWRWMzTGpyeU1uSFhaME1nZV95d3pOWHJJbkxhakpHY1E0WjlDdUo2M1BPRE5DMDYtOEEwS1VheVkzZ1gxTHc1YkRNZ0VZRkw2cA?oc=5</id>
@@ -34,7 +99,33 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:earnings" />
     
-    <content type="html">&lt;p&gt;Samsung Electronics, SK Hynix Set for Windfall as Global DRAM Revenue Tops $1 Trillion Next Year bloomingbit&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Samsung Electronics, SK Hynix Set for Windfall as Global DRAM Revenue Tops $1 Trillion Next Year bloomingbit&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU1paXhXSWdLblhNWmVjYzdqdllUZXdLbTZvOXlOMWdhOVRZa21Ua0NHc0RUYVZrQ2UwR1hXSXVDbWFZeWVrQ1RqeTNwTzlnVm1rRXhza3ZwOG9QaS1FMThkLWpad3Q4Nk9EYmF2SVhJVU02Q2E5b1RMRVhPZXRKME90ZnB1T1lhYW5RbTE1RXBoOF94OWxVT3FyNUVXdkxfYlZzTklhRdIBrAFBVV95cUxPRDlfOEd1Sm1ZbHdKdHJiNnk4ZFpKblUzaTQtZHMwdFJiYkR5cE9YcGkyT2pKQWVJWDNsb1RrTHJfb3VsNUFXU2lYMVVWVnFoMThyRkpPX3RMRjYydS02N2Y5QkF0NUY0OWYxLWJpVC1nSXBCX3FyQ1IzdF9tRWdldGZWQl92WWdQYlZaY1hXNHBsM0l3VVhZYTlVS0JYUG1ITkFLWW5rY1hldDVN?oc=5</id>
+    <title type="html">SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices - TechPowerUp</title>
+    <link href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOTU1paXhXSWdLblhNWmVjYzdqdllUZXdLbTZvOXlOMWdhOVRZa21Ua0NHc0RUYVZrQ2UwR1hXSXVDbWFZeWVrQ1RqeTNwTzlnVm1rRXhza3ZwOG9QaS1FMThkLWpad3Q4Nk9EYmF2SVhJVU02Q2E5b1RMRVhPZXRKME90ZnB1T1lhYW5RbTE1RXBoOF94OWxVT3FyNUVXdkxfYlZzTklhRdIBrAFBVV95cUxPRDlfOEd1Sm1ZbHdKdHJiNnk4ZFpKblUzaTQtZHMwdFJiYkR5cE9YcGkyT2pKQWVJWDNsb1RrTHJfb3VsNUFXU2lYMVVWVnFoMThyRkpPX3RMRjYydS02N2Y5QkF0NUY0OWYxLWJpVC1nSXBCX3FyQ1IzdF9tRWdldGZWQl92WWdQYlZaY1hXNHBsM0l3VVhZYTlVS0JYUG1ITkFLWW5rY1hldDVN?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-claims-its-contract-prices-unaffected-by-fa-fb5c0171.html" />
+    <updated>2026-12-20T02:00:53.000Z</updated>
+    <author><name>TechPowerUp</name></author>
+    <summary type="html">SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices TechPowerUp RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices TechPowerUp&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices</id>
+    <title type="html">SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices</title>
+    <link href="https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices" />
+    <link rel="related" href="/stories/sk-hynix-claims-its-contract-prices-unaffected-by-fa-7066202d.html" />
+    <updated>2026-12-20T02:00:53.000Z</updated>
+    <author><name>TechPowerUp</name></author>
+    <summary type="html">We have reported recently that memory spot prices are starting to fall , although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the same. The memory market is dynamic with several factors at play, which is what SK hynix is also referring to. At an online employee event on Decembe RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;We have reported recently that memory spot prices are starting to fall , although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the same. The memory market is dynamic with several factors at play, which is what SK hynix is also referring to. At an online employee event on Decembe&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMisgFBVV95cUxQUXA4QXdMdDVURG9TMy1NR3BWSGhiVDlwelpidmtxMGpIUjhKMXU1cmZaRFJhanlyYk5YZDZkQm9IbEZLLVRrRGNhUlUxcGVvdl9BQ3FPc3lQU3U0cVJTMkRFbWhPbTl1TWNyOXpzV3BqWVVWcXQ3THc5eVBkVGdTNncxVHJTZkg2SFE4SVZwYkdhdllCOG5GajYtUEhhZVJ0Vi1DNjRjUWVTNE5TVEdBSmRn0gG3AUFVX3lxTE8yWFZLVHRGN2RMRGpvaHEyTjdRX25XMXM0cnF1Ql85dWJ4NXdNUE9hTWVva2k5Q053UU9FSy1SR1Nqdnc2bE15MUNiR0pGalFZNjdyT2sxRzBtYm9RTHB6bnFNVHZwM2E2VW43anlqZE14X3ZzbUl1dUpfZ1ZLRml1S2owQlVVdDBGbWlBSUxjOWFTWml1WU45WVFxZlFaWXp5M1FKNnZuaHJCcUdzNnNKc3JCX2xwYw?oc=5</id>
@@ -47,7 +138,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;SK hynix Says Its Contract Prices Haven't Been Affected by Falling Spot Prices TechPowerUp&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK hynix Says Its Contract Prices Haven't Been Affected by Falling Spot Prices TechPowerUp&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.techpowerup.com/355976/sk-hynix-says-its-contract-prices-havent-been-affected-by-falling-spot-prices</id>
@@ -60,7 +151,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;We have reported recently that memory spot prices are starting to fall , although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the same. The memory market is dynamic with several factors at play, which is what SK hynix is also referring to. At an online employee event on Decembe&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;We have reported recently that memory spot prices are starting to fall , although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the same. The memory market is dynamic with several factors at play, which is what SK hynix is also referring to. At an online employee event on Decembe&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMic0FVX3lxTFBYWWJXcGJVVlhvWHNWUzdjMzRMNUV0VjNHT1M3M2N5NkVzS3VkNTJBc1k2QkZrenEtc0pzSjU2cThOWEl0aDlVUll1RjNkRWx1czU2bm83NGw3TXNuZFZValRtOUNKd3JKYUVUMlhlQ0txT1U?oc=5</id>
@@ -73,7 +164,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Omdia raises 2027 DRAM price growth forecast to 40.9% Crypto Briefing&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Omdia raises 2027 DRAM price growth forecast to 40.9% Crypto Briefing&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMidkFVX3lxTE9NQlhHcGRUYnBRNEZsR0tSM2hEUUp2aHphUC01Ym5ZVXh1NUg0Xzg4dHF2eGVfc1FlYWNXT2VfZ2tWQ0tuc2VndU5kVFBNaVJZTlN5RjNiNm5qODB2OTZuXzlUcUJqRUs1YkdwSENsUUhfUFJ4Umc?oc=5</id>
@@ -86,7 +177,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:earnings" />
     
-    <content type="html">&lt;p&gt;Omdia Raises 2027 DRAM Forecast, Sees Revenue Topping $1 Trillion for First Time BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Omdia Raises 2027 DRAM Forecast, Sees Revenue Topping $1 Trillion for First Time BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiekFVX3lxTFBNTjdXdW5CQjg0Z0lvV3lYUUNjQlpiNU5zVWViSGxZb0x2c2QyUnc3YUlTd3AtT1BqdEZnbEljbVBwVkFaT05mZy1kWFRzQlpPVlN3NjMwU2twbXJadFgtSFk0STVIUW1nT3ZUenRyUFFqMHhSRHhsNjh30gGOAUFVX3lxTE1GRk1IQjZfekVyZVpmSlJXOEVuTk1vZkpOUkxJWENGeXRyWDlPZnlueXh4Y055UDlmWFZKM3ZJaXlWUW1TdVYyT2xNS05DV0hFUmFSNDd2dktvTlpzXzdnMFZsRjhmcW8wYmlHN0lLTVRoOF9Qd2RERkdURWdnTjZpZks1d3I0VlBDWmtxV1E?oc=5</id>
@@ -99,7 +190,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Omdia raises DRAM price forecast, sees market topping $1 trillion next year Chosunbiz&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Omdia raises DRAM price forecast, sees market topping $1 trillion next year Chosunbiz&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BbXFBRnh1SzBnMmlEZ2JwMlk4ZEZsX1ZGRkRld1o4LW5PSzlmSUo2OV9OR0RPWmg4NEtsYjlNOFdsaHlucU1hLVVDRzg0YXlGbjVLSWxfWDI?oc=5</id>
@@ -112,7 +203,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;DRAM Market Decouples From Spot Prices... The ‘$1 Trillion Era’ Begins Next Year 파이낸셜뉴스&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;DRAM Market Decouples From Spot Prices... The ‘$1 Trillion Era’ Begins Next Year 파이낸셜뉴스&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMidkFVX3lxTE9fZHpnS3hweW9BNjlsb25IRk90eUY4M2ljN0xqbmNTZ0Jhdk1aWlluUXpXcHNvWm5odWZCeVlQd1o5VzdIeXhLQnBkUkptUW93NWRTbG1uaC1uaXNqclprWVBLbTNDWi10ZEl4bnc4cm9LamFiQlE?oc=5</id>
@@ -125,7 +216,7 @@
     <category term="google-news:Samsung SK Hynix Micron earnings" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Samsung, SK Hynix Post Record Results, Bet on HBM4, Non-Memory, Infrastructure in Three-Pronged Strategy BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Samsung, SK Hynix Post Record Results, Bet on HBM4, Non-Memory, Infrastructure in Three-Pronged Strategy BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWi14MkpfZl9ZeDZaV3RQbEdBM2VIQWdQSkdnZjYxMXhYYVZPekE2WU1VR0UxUEtpSm1DNGpvdWFZMkxSamZQTTZjNEVwaHpDR0NLc0FuNG5IWk9lcXRmVmV1NjdiZ25JZVdmdzJkS0N5RE9XMmtlNE9wZ1V4QXE2QjVYTmJHYmRKVE5IOW1pcEVNMnJubzRXVktYdFllMHc5Qzc4MEhhd3FrbXp0MC1kOHFrOVJaSGdjdV9Da1RMdmtZU1E5SlFpdg?oc=5</id>
@@ -138,7 +229,7 @@
     <category term="google-news:Samsung SK Hynix Micron earnings" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/</id>
@@ -177,7 +268,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;NAND “Over Earned as an Overflow From DRAM.” Sandisk’s Record Profit May Have Been Borrowed TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;NAND “Over Earned as an Overflow From DRAM.” Sandisk’s Record Profit May Have Been Borrowed TIKR.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112</id>
