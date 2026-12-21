@@ -1,7 +1,194 @@
 {
-  "generatedAt": "2026-12-21T05:33:15.574Z",
-  "count": 4066,
+  "generatedAt": "2026-12-21T15:09:07.450Z",
+  "count": 4084,
   "stories": [
+    {
+      "slug": "huawei-s-next-gen-ascend-960-ai-chips-leak-in-vllm-s-7bc345e8",
+      "url": "/stories/huawei-s-next-gen-ascend-960-ai-chips-leak-in-vllm-s-7bc345e8.html",
+      "title": "Huawei’s Next-Gen Ascend 960 AI Chips Leak In vLLM Source Code; Two Variants, Up To 288GB HBM And 9.6TB/s Bandwidth, Beating NVIDIA B300’s Memory Capacity",
+      "tag": "earnings",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "micron-says-it-holds-zero-strategic-agreements-with-e575b1c7",
+      "url": "/stories/micron-says-it-holds-zero-strategic-agreements-with-e575b1c7.html",
+      "title": "Micron says it holds zero strategic agreements with Chinese firms — company says China expected to account for less than 10% of 2027 revenue",
+      "tag": "earnings",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "kioxia-to-buy-toshiba-s-philippine-enterprise-ssd-as-ee78204e",
+      "url": "/stories/kioxia-to-buy-toshiba-s-philippine-enterprise-ssd-as-ee78204e.html",
+      "title": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "agentic-ai-in-silicon-and-systems-engineering-multip-f148b2be",
+      "url": "/stories/agentic-ai-in-silicon-and-systems-engineering-multip-f148b2be.html",
+      "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "EE Times",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "score-32gb-of-ddr5-for-294-in-this-9800x3d-barebones-6e925dbc",
+      "url": "/stories/score-32gb-of-ddr5-for-294-in-this-9800x3d-barebones-6e925dbc.html",
+      "title": "Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "china-s-hbm-restrictions-weren-t-enough-for-the-u-s-7494730f",
+      "url": "/stories/china-s-hbm-restrictions-weren-t-enough-for-the-u-s-7494730f.html",
+      "title": "China’s HBM Restrictions Weren’t Enough For The U.S. As It Now Targets Its Rival’s In-House DRAM Goals With Stricter Controls On TSV & Hybrid Bonding Tools",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "u-s-senate-passes-overnight-chip-export-control-pack-372efe6b",
+      "url": "/stories/u-s-senate-passes-overnight-chip-export-control-pack-372efe6b.html",
+      "title": "U.S. Senate passes overnight chip export control package targeting China",
+      "tag": "macro",
+      "date": "2026-12-21",
+      "score": 6,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "samsung-projected-to-lead-global-hbm-market-by-volum-d16eabc8",
+      "url": "/stories/samsung-projected-to-lead-global-hbm-market-by-volum-d16eabc8.html",
+      "title": "Samsung projected to lead global HBM market by volume in 2027 - Nation Thailand",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "Nation Thailand",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "samsung-plans-massive-expansion-of-monthly-hbm4e-chi-16515dce",
+      "url": "/stories/samsung-plans-massive-expansion-of-monthly-hbm4e-chi-16515dce.html",
+      "title": "Samsung plans massive expansion of monthly HBM4E chip capacity to 160,000 wafers - KED Global",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "KED Global",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "tsmc-reportedly-leveraging-its-soic-3d-packaging-exp-1a6b09f9",
+      "url": "/stories/tsmc-reportedly-leveraging-its-soic-3d-packaging-exp-1a6b09f9.html",
+      "title": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips",
+      "tag": "fab",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "samsung-and-sk-hynix-plan-usd-90-billion-chip-invest-f7f14ff8",
+      "url": "/stories/samsung-and-sk-hynix-plan-usd-90-billion-chip-invest-f7f14ff8.html",
+      "title": "Samsung and SK hynix Plan USD 90 Billion Chip Investment Amid Memory Shortage - Asia Business Outlook",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Asia Business Outlook",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-ceo-lip-bu-tan-says-one-customer-has-committed-d3d55f72",
+      "url": "/stories/intel-ceo-lip-bu-tan-says-one-customer-has-committed-d3d55f72.html",
+      "title": "Intel CEO Lip-Bu Tan Says One Customer Has Committed Nearly $2.2 Billion To Crescent Island GPUs, With A Second Hyperscaler Expected To Follow",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "foundry-technologies-for-ai-driven-mobile-devices-2ec39703",
+      "url": "/stories/foundry-technologies-for-ai-driven-mobile-devices-2ec39703.html",
+      "title": "Foundry Technologies For AI-Driven Mobile Devices",
+      "tag": "fab",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "SemiEngineering",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "analysts-samsung-s-dram-revenue-share-is-set-to-retu-08f46c84",
+      "url": "/stories/analysts-samsung-s-dram-revenue-share-is-set-to-retu-08f46c84.html",
+      "title": "Analysts: Samsung’s DRAM revenue share is set to return to number one in 2026, and it may become the leading HBM shipper next year, overtaking SK Hynix. - 富途牛牛",
+      "tag": "earnings",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "富途牛牛",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "extremely-lucky-buyer-grabs-a-16gb-ddr4-desktop-ram-95ecac8e",
+      "url": "/stories/extremely-lucky-buyer-grabs-a-16gb-ddr4-desktop-ram-95ecac8e.html",
+      "title": "Extremely Lucky Buyer Grabs A 16GB DDR4 Desktop RAM Kit From GameStop For Just $6 As Clearance Sale Reduces Price From $59",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "omdia-raises-dram-price-increase-forecast-for-next-y-47658078",
+      "url": "/stories/omdia-raises-dram-price-increase-forecast-for-next-y-47658078.html",
+      "title": "Omdia Raises DRAM Price Increase Forecast for Next Year to 40.9%, Average Price per Gb Seen at $2.36 - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "institutions-raise-next-year-s-dram-price-forecast-e-d53b33b8",
+      "url": "/stories/institutions-raise-next-year-s-dram-price-forecast-e-d53b33b8.html",
+      "title": "Institutions Raise Next Year's DRAM Price Forecast, Expect Market Size to Exceed $1 Trillion - Moomoo",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Moomoo",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review-54a327a8",
       "url": "/stories/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review-54a327a8.html",
@@ -89,6 +276,17 @@
       "pick": false,
       "source": "뉴스1",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "winbond-s-cube-lite-wins-2026-ee-awards-asia-edge-ai-b944ba2f",
+      "url": "/stories/winbond-s-cube-lite-wins-2026-ee-awards-asia-edge-ai-b944ba2f.html",
+      "title": "Winbond's CUBE-Lite Wins 2026 EE Awards Asia Edge AI Memory Innovation - PR Newswire Asia",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "PR Newswire Asia",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
       "slug": "winbond-s-cube-lite-wins-2026-ee-awards-asia-edge-ai-29bcc385",
