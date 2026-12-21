@@ -1,7 +1,150 @@
 {
-  "generatedAt": "2026-12-20T21:33:25.849Z",
-  "count": 4053,
+  "generatedAt": "2026-12-21T05:33:15.574Z",
+  "count": 4066,
   "stories": [
+    {
+      "slug": "klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review-54a327a8",
+      "url": "/stories/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review-54a327a8.html",
+      "title": "KLEVV CRAS V RGB 32 GB DDR5-6000 CL28 Memory Review: Exceptional Quality",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "micron-stock-falls-despite-record-results-echoing-sa-cb938cc6",
+      "url": "/stories/micron-stock-falls-despite-record-results-echoing-sa-cb938cc6.html",
+      "title": "Micron Stock Falls Despite Record Results, Echoing Samsung and SK Hynix - 조선일보",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "조선일보",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-poised-to-overtake-sk-hynix-in-the-race-for-f145003f",
+      "url": "/stories/samsung-poised-to-overtake-sk-hynix-in-the-race-for-f145003f.html",
+      "title": "Samsung Poised to Overtake SK Hynix in the Race for A.I. Memory Chips - Koreabizwire",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Koreabizwire",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "hbm-shipment-landscape-set-to-flip-counterpoint-says-7a33f3bd",
+      "url": "/stories/hbm-shipment-landscape-set-to-flip-counterpoint-says-7a33f3bd.html",
+      "title": "HBM Shipment Landscape Set to Flip: Counterpoint Says Samsung to Overtake SK Hynix Next Year With 40% Share - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "dram-prices-seen-surging-41-on-hbm-long-term-deals-r-35a20785",
+      "url": "/stories/dram-prices-seen-surging-41-on-hbm-long-term-deals-r-35a20785.html",
+      "title": "DRAM Prices Seen Surging 41% on HBM, Long-Term Deals, Robots - Seoul Economic Daily",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "Seoul Economic Daily",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "omdia-sees-40-9-jump-in-dram-prices-next-year-defyin-a4eb42eb",
+      "url": "/stories/omdia-sees-40-9-jump-in-dram-prices-next-year-defyin-a4eb42eb.html",
+      "title": "Omdia Sees 40.9% Jump in DRAM Prices Next Year, Defying Memory Peak Talk - Seoul Economic Daily",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Seoul Economic Daily",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "general-purpose-dram-powers-samsung-earnings-busines-3a46604d",
+      "url": "/stories/general-purpose-dram-powers-samsung-earnings-busines-3a46604d.html",
+      "title": "General-Purpose DRAM Powers Samsung Earnings - Businesskorea",
+      "tag": "earnings",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "Businesskorea",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "despite-micron-s-6-plunge-samsung-electronics-and-sk-23e764cf",
+      "url": "/stories/despite-micron-s-6-plunge-samsung-electronics-and-sk-23e764cf.html",
+      "title": "Despite Micron's 6% Plunge, Samsung Electronics and SK hynix Trade Near Flat Early - 뉴스1",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "뉴스1",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "winbond-s-cube-lite-wins-2026-ee-awards-asia-edge-ai-29bcc385",
+      "url": "/stories/winbond-s-cube-lite-wins-2026-ee-awards-asia-edge-ai-29bcc385.html",
+      "title": "Winbond's CUBE-Lite Wins 2026 EE Awards Asia Edge AI Memory Innovation - 巴士的報",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "巴士的報",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "micron-sells-out-2027-hbm-supply-sees-dram-shortage-1ced485f",
+      "url": "/stories/micron-sells-out-2027-hbm-supply-sees-dram-shortage-1ced485f.html",
+      "title": "Micron Sells Out 2027 HBM Supply, Sees DRAM Shortage Through 2028 - THE ELEC, Korea Electronics Industry Media",
+      "tag": "demand",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "omdia-sees-dram-average-selling-price-jumping-40-9-n-c210ecc6",
+      "url": "/stories/omdia-sees-dram-average-selling-price-jumping-40-9-n-c210ecc6.html",
+      "title": "Omdia Sees DRAM Average Selling Price Jumping 40.9% Next Year, With Market Revenue Topping $1 Trillion for First Time - BigGo Finance",
+      "tag": "earnings",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "about-70-of-samsung-electronics-operating-profit-com-b2f49328",
+      "url": "/stories/about-70-of-samsung-electronics-operating-profit-com-b2f49328.html",
+      "title": "About 70% of Samsung Electronics' Operating Profit Comes From Commodity DRAM; HBM Share Seen at Just 7% - BigGo Finance",
+      "tag": "earnings",
+      "date": "2026-12-20",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "huawei-ascend-targeting-2-million-ai-chips-in-2027-w-17e530a9",
+      "url": "/stories/huawei-ascend-targeting-2-million-ai-chips-in-2027-w-17e530a9.html",
+      "title": "Huawei Ascend: Targeting 2 million AI chips in 2027, with a memory brake - SecNews.gr",
+      "tag": "supply",
+      "date": "2026-12-20",
+      "score": 8,
+      "pick": false,
+      "source": "SecNews.gr",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "micron-says-hbm-still-trails-regular-dram-on-profita-129e8496",
       "url": "/stories/micron-says-hbm-still-trails-regular-dram-on-profita-129e8496.html",
