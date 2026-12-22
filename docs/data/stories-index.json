@@ -1,7 +1,128 @@
 {
-  "generatedAt": "2026-12-22T13:56:26.008Z",
-  "count": 4122,
+  "generatedAt": "2026-12-22T23:01:43.394Z",
+  "count": 4135,
   "stories": [
+    {
+      "slug": "how-long-will-the-samsung-electronics-and-sk-hynix-b-8e3a0ed5",
+      "url": "/stories/how-long-will-the-samsung-electronics-and-sk-hynix-b-8e3a0ed5.html",
+      "title": "How Long Will the Samsung Electronics and SK hynix Boom Last? DRAM Market Seen Growing Through 2030 - 파이낸셜뉴스",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "파이낸셜뉴스",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-raised-its-2028-dram-demand-view-that-pushes-bd3cfdb7",
+      "url": "/stories/micron-raised-its-2028-dram-demand-view-that-pushes-bd3cfdb7.html",
+      "title": "Micron Raised Its 2028 DRAM Demand View - That Pushes The Cycle Turn Further Out (MU) - Seeking Alpha",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "Seeking Alpha",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ai-memory-trade-ratio-out-of-control-analyst-warns-h-ab7703f8",
+      "url": "/stories/ai-memory-trade-ratio-out-of-control-analyst-warns-h-ab7703f8.html",
+      "title": "AI Memory \"Trade Ratio\" Out of Control? Analyst Warns HBM4E Consumes Nearly 400 Bits of DRAM Capacity for Every 100 Bits Produced, With the 2027 Shortfall Set to Widen Further - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-22",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "ai-boom-creates-a-tale-of-two-bonuses-at-samsung-chi-12169706",
+      "url": "/stories/ai-boom-creates-a-tale-of-two-bonuses-at-samsung-chi-12169706.html",
+      "title": "AI Boom Creates a Tale of Two Bonuses at Samsung: Chip Division Gets 100%, Phone Unit Just 25% - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "32gb-and-64gb-ddr5-kits-have-increased-in-price-sixf-18856fbb",
+      "url": "/stories/32gb-and-64gb-ddr5-kits-have-increased-in-price-sixf-18856fbb.html",
+      "title": "32GB and 64GB DDR5 kits have increased in price sixfold since the summer of 2025. - GameGPU",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "GameGPU",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ddr5-ram-costs-over-6x-pre-crisis-prices-yet-new-dat-c908fc1f",
+      "url": "/stories/ddr5-ram-costs-over-6x-pre-crisis-prices-yet-new-dat-c908fc1f.html",
+      "title": "DDR5 RAM Costs Over 6x Pre-Crisis Prices, Yet New Data Hints the Worst May Be Slowing - Android Headlines",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "Android Headlines",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review-quiet-149ddba8",
+      "url": "/stories/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review-quiet-149ddba8.html",
+      "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "memory-centric-design-helps-ai-data-centers-work-sma-e55671fe",
+      "url": "/stories/memory-centric-design-helps-ai-data-centers-work-sma-e55671fe.html",
+      "title": "Memory-centric design helps AI data centers work smarter, not harder",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "The Register",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "memory-centric-design-helps-ai-datacenters-work-smar-5b3bec90",
+      "url": "/stories/memory-centric-design-helps-ai-datacenters-work-smar-5b3bec90.html",
+      "title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "The Next Platform",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-reportedly-lands-up-to-22-billion-in-crescent-c6744349",
+      "url": "/stories/intel-reportedly-lands-up-to-22-billion-in-crescent-c6744349.html",
+      "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "phison-brings-nsa-grade-post-quantum-cryptography-to-1618baa9",
+      "url": "/stories/phison-brings-nsa-grade-post-quantum-cryptography-to-1618baa9.html",
+      "title": "Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "custom-ai-chips-projected-to-outsell-ai-gpus-for-the-cdc2206d",
       "url": "/stories/custom-ai-chips-projected-to-outsell-ai-gpus-for-the-cdc2206d.html",
@@ -89,6 +210,28 @@
       "pick": false,
       "source": "SemiEngineering",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "etron-technology-s-lu-chao-chun-dram-shortage-to-las-f66e597b",
+      "url": "/stories/etron-technology-s-lu-chao-chun-dram-shortage-to-las-f66e597b.html",
+      "title": "Etron Technology's Lu Chao-chun: DRAM Shortage to Last Until 2029, Prices Unlikely to Plunge Sharply Again - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "mu-nvda-amd-in-spotlight-as-beth-kindig-warns-next-g-ab4bb98e",
+      "url": "/stories/mu-nvda-amd-in-spotlight-as-beth-kindig-warns-next-g-ab4bb98e.html",
+      "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage - TradingView",
+      "tag": "demand",
+      "date": "2026-12-22",
+      "score": 7,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
       "slug": "mu-nvda-amd-in-spotlight-as-beth-kindig-warns-next-g-6f04fe7b",
