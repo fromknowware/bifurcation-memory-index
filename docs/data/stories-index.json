@@ -1,7 +1,194 @@
 {
-  "generatedAt": "2026-12-21T15:09:07.450Z",
-  "count": 4084,
+  "generatedAt": "2026-12-22T00:30:19.099Z",
+  "count": 4103,
   "stories": [
+    {
+      "slug": "u-s-canada-semiconductor-corridor-adds-members-as-cr-46160816",
+      "url": "/stories/u-s-canada-semiconductor-corridor-adds-members-as-cr-46160816.html",
+      "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+      "tag": "macro",
+      "date": "2026-12-21",
+      "score": 6,
+      "pick": false,
+      "source": "EE Times",
+      "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "micron-is-moving-beyond-memory-chips-into-custom-hbm-455ffc47",
+      "url": "/stories/micron-is-moving-beyond-memory-chips-into-custom-hbm-455ffc47.html",
+      "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters. - The Motley Fool",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "The Motley Fool",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-kose-a000660-price-fixing-suit-survives-as-b8cf0426",
+      "url": "/stories/sk-hynix-kose-a000660-price-fixing-suit-survives-as-b8cf0426.html",
+      "title": "SK Hynix (KOSE:A000660) Price Fixing Suit Survives As IPO Claims Advance - Simply Wall St",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Simply Wall St",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpu-b8f3ca2c",
+      "url": "/stories/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpu-b8f3ca2c.html",
+      "title": "Modder Uses $5 Raspberry Pi To Double NVIDIA A30X GPU’s CUDA Core Count To 7,168, Unlocking More Cores Than An A100",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "openai-voyager-debuts-for-ai-assisted-chip-design-an-c93b7a99",
+      "url": "/stories/openai-voyager-debuts-for-ai-assisted-chip-design-an-c93b7a99.html",
+      "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "amd-epyc-9006-sp8-server-cpus-enter-full-production-4e010215",
+      "url": "/stories/amd-epyc-9006-sp8-server-cpus-enter-full-production-4e010215.html",
+      "title": "AMD EPYC 9006 “SP8” Server CPUs Enter Full Production, Bringing 128 “Zen 6” Cores To Mainstream Enterprises With Up To 50% Higher Perf/$ Than The Competition",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "longsys-launches-its-first-lpdimm-bringing-low-power-80207f2f",
+      "url": "/stories/longsys-launches-its-first-lpdimm-bringing-low-power-80207f2f.html",
+      "title": "Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices - TechPowerUp",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "pr-longsys-launches-its-first-lpdimm-bringing-low-po-537d3aab",
+      "url": "/stories/pr-longsys-launches-its-first-lpdimm-bringing-low-po-537d3aab.html",
+      "title": "(PR) Longsys Launches Its First LPDIMM, Bringing Low-Power, High-Bandwidth Memory to Edge AI Devices",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "as-goes-the-hbm-market-so-goes-the-ai-market-fa87b8af",
+      "url": "/stories/as-goes-the-hbm-market-so-goes-the-ai-market-fa87b8af.html",
+      "title": "As Goes The HBM Market, So Goes The AI Market",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "The Next Platform",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "opinion-more-serious-price-declines-could-hit-memory-79d5a707",
+      "url": "/stories/opinion-more-serious-price-declines-could-hit-memory-79d5a707.html",
+      "title": "Opinion: “More Serious Price Declines” Could Hit Memory in Second Half of 2028, per Bloomberg Intelligence. Micron’s Contracts Blunt It - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "pr-phison-launches-multiple-pqc-ssd-controllers-powe-dc1361cd",
+      "url": "/stories/pr-phison-launches-multiple-pqc-ssd-controllers-powe-dc1361cd.html",
+      "title": "(PR) Phison Launches Multiple PQC SSD Controllers Powered by Its Proprietary PQC IP Technology",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "chip-industry-raking-in-cash-for-now-thanks-to-ai-bu-8dd08815",
+      "url": "/stories/chip-industry-raking-in-cash-for-now-thanks-to-ai-bu-8dd08815.html",
+      "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+      "tag": "earnings",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "The Register",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "renegade-modder-unlocks-an-nvidia-a30x-to-double-the-6e39a7ef",
+      "url": "/stories/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-6e39a7ef.html",
+      "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "dram-has-a-much-healthier-supply-demand-balance-than-1f161549",
+      "url": "/stories/dram-has-a-much-healthier-supply-demand-balance-than-1f161549.html",
+      "title": "DRAM Has “a Much Healthier Supply-Demand Balance” Than NAND. That Favors Micron Over Sandisk - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ddr5-memory-prices-in-germany-hit-a-record-614-of-ju-b8522fcf",
+      "url": "/stories/ddr5-memory-prices-in-germany-hit-a-record-614-of-ju-b8522fcf.html",
+      "title": "DDR5 Memory Prices In Germany Hit A Record 614% Of July 2025 Levels, Even As December Brought Only A 1.3% Rise",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "open-source-ai-engine-squeezes-deepseek-s-massive-55-b013dc72",
+      "url": "/stories/open-source-ai-engine-squeezes-deepseek-s-massive-55-b013dc72.html",
+      "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "huawei-s-next-gen-ascend-960-ai-chips-leak-in-vllm-s-f0c6d757",
+      "url": "/stories/huawei-s-next-gen-ascend-960-ai-chips-leak-in-vllm-s-f0c6d757.html",
+      "title": "Huawei’s Next-Gen Ascend 960 AI Chips Leak In vLLM Source Code; Two Variants, Up To 288GB HBM And 9.6TB/s Bandwidth, Beating NVIDIA B300’s Memory Capacity - Wccftech",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "Wccftech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "huawei-s-next-gen-ascend-960-ai-chips-leak-in-vllm-s-7bc345e8",
       "url": "/stories/huawei-s-next-gen-ascend-960-ai-chips-leak-in-vllm-s-7bc345e8.html",
@@ -190,6 +377,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "samsung-forecast-to-overtake-sk-hynix-in-global-hbm-f2cb79f0",
+      "url": "/stories/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-f2cb79f0.html",
+      "title": "Samsung forecast to overtake SK hynix in global HBM market in 2027 - The Korea Herald",
+      "tag": "demand",
+      "date": "2026-12-21",
+      "score": 7,
+      "pick": false,
+      "source": "The Korea Herald",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
       "slug": "klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review-54a327a8",
       "url": "/stories/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review-54a327a8.html",
       "title": "KLEVV CRAS V RGB 32 GB DDR5-6000 CL28 Memory Review: Exceptional Quality",
@@ -243,6 +441,17 @@
       "pick": false,
       "source": "Seoul Economic Daily",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "omdia-sees-40-9-jump-in-dram-prices-next-year-defyin-e6e762ba",
+      "url": "/stories/omdia-sees-40-9-jump-in-dram-prices-next-year-defyin-e6e762ba.html",
+      "title": "Omdia Sees 40.9% Jump in DRAM Prices Next Year, Defying Memory Peak Talk - Seoul Economic Daily",
+      "tag": "supply",
+      "date": "2026-12-21",
+      "score": 8,
+      "pick": false,
+      "source": "Seoul Economic Daily",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "omdia-sees-40-9-jump-in-dram-prices-next-year-defyin-a4eb42eb",
