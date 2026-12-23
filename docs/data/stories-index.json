@@ -1,7 +1,139 @@
 {
-  "generatedAt": "2026-12-23T05:57:02.835Z",
-  "count": 4142,
+  "generatedAt": "2026-12-23T13:43:09.952Z",
+  "count": 4154,
   "stories": [
+    {
+      "slug": "save-456-on-a-new-pc-build-with-32gb-of-memory-with-a5240315",
+      "url": "/stories/save-456-on-a-new-pc-build-with-32gb-of-memory-with-a5240315.html",
+      "title": "Save $456 on a new PC build with 32GB of memory with this bundle — DDR5-6000 RAM, AMD Ryzen 7 9800X3D and MSI MAG B850 Tomahawk for $849",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "trendforce-forecasts-mild-nand-flash-oversupply-and-b4c24986",
+      "url": "/stories/trendforce-forecasts-mild-nand-flash-oversupply-and-b4c24986.html",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans - Tom's Hardware",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "trendforce-forecasts-mild-nand-flash-oversupply-and-17bfdc31",
+      "url": "/stories/trendforce-forecasts-mild-nand-flash-oversupply-and-17bfdc31.html",
+      "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 — stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "two-broken-oneplus-phones-with-16gb-ram-purchased-fo-71d3a872",
+      "url": "/stories/two-broken-oneplus-phones-with-16gb-ram-purchased-fo-71d3a872.html",
+      "title": "Two Broken OnePlus Phones With 16GB RAM Purchased For Just $340 Get Turned Into A Local AI Cluster Capable Of Running A 35B LLM At 25 tok/s",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "amd-panmnesia-team-up-to-shatter-the-ai-memory-wall-dad90529",
+      "url": "/stories/amd-panmnesia-team-up-to-shatter-the-ai-memory-wall-dad90529.html",
+      "title": "AMD & Panmnesia Team Up To Shatter the AI Memory Wall With Multi-Rack CXL 3.2 Pooling That Links EPYC CPUs Across Different Server Racks",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "samsung-and-sk-hynix-extend-maximum-memory-contract-a12d9551",
+      "url": "/stories/samsung-and-sk-hynix-extend-maximum-memory-contract-a12d9551.html",
+      "title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-sk-hynix-extend-memory-long-term-supply-cont-79aa705f",
+      "url": "/stories/samsung-sk-hynix-extend-memory-long-term-supply-cont-79aa705f.html",
+      "title": "Samsung, SK Hynix Extend Memory Long-Term Supply Contracts to 7 Years as Big Tech Locks Up Volume Through 2033 - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ddr5-spot-prices-slide-below-contract-levels-as-ai-d-cee91589",
+      "url": "/stories/ddr5-spot-prices-slide-below-contract-levels-as-ai-d-cee91589.html",
+      "title": "DDR5 Spot Prices Slide Below Contract Levels as AI-Driven Memory Boom Shows First Cracks - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "consumer-pc-ram-gets-pricey-as-makers-shift-producti-20e8faca",
+      "url": "/stories/consumer-pc-ram-gets-pricey-as-makers-shift-producti-20e8faca.html",
+      "title": "Consumer PC RAM Gets Pricey as Makers Shift Production to AI Parts - Geeky Gadgets",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "Geeky Gadgets",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "dram-outlook-divides-as-supply-glut-fears-clash-with-2c0cc480",
+      "url": "/stories/dram-outlook-divides-as-supply-glut-fears-clash-with-2c0cc480.html",
+      "title": "DRAM Outlook Divides as Supply Glut Fears Clash With Chipmakers' Shortage Warnings - 조선일보",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "조선일보",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "mu-dram-forecasts-split-between-shortage-and-surplus-bb1b2b32",
+      "url": "/stories/mu-dram-forecasts-split-between-shortage-and-surplus-bb1b2b32.html",
+      "title": "MU: DRAM Forecasts Split Between Shortage and Surplus - GuruFocus",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "GuruFocus",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "monotonic-machine-learning-for-semiconductor-mask-sy-fc8f3831",
+      "url": "/stories/monotonic-machine-learning-for-semiconductor-mask-sy-fc8f3831.html",
+      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "SemiEngineering",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "samsung-poised-to-overtake-sk-hynix-by-2027-on-risin-86994c95",
       "url": "/stories/samsung-poised-to-overtake-sk-hynix-by-2027-on-risin-86994c95.html",
