@@ -5,11 +5,76 @@
   <subtitle>DRAM prices, semiconductor trade, and macroeconomic signals curated by The Ramification Index.</subtitle>
   <link href="https://ram-index.com/feed.xml" rel="self" />
   <link href="https://ram-index.com" />
-  <updated>2026-12-22T23:01:40.248Z</updated>
+  <updated>2026-12-23T05:56:59.095Z</updated>
   <generator>ram-index-feed/2.0 (github-actions)</generator>
   <author><name>Khayyam Wakil / Knowware Institute</name></author>
   <rights>CC BY 4.0 — Knowware Institute</rights>
 
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXA1YnV3Wm11TDB4amR3dTNNV0psTXZyeXhyVXFybm1LYVVTTVRleGd2dEFJRFhCZzQwNERkT1NKQXNvajBYNW93SnZKa0hRNzJaVEgyNkJFdDZNQkFLYTM4Z2htT3RlR2tpUkd6dzFlcVJhLUFIekk3eW5sd2ZsY3ZWaXNpR3JuZTlkV0tSTmJ6cV96WFdFbGhXbG11VzVTQkdGZEdRMW8xajROQ082TGttREpJWEtX?oc=5</id>
+    <title type="html">Samsung Poised to Overtake SK Hynix by 2027 on Rising Memory Chip Prices, Analysts Say - TradingKey</title>
+    <link href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXA1YnV3Wm11TDB4amR3dTNNV0psTXZyeXhyVXFybm1LYVVTTVRleGd2dEFJRFhCZzQwNERkT1NKQXNvajBYNW93SnZKa0hRNzJaVEgyNkJFdDZNQkFLYTM4Z2htT3RlR2tpUkd6dzFlcVJhLUFIekk3eW5sd2ZsY3ZWaXNpR3JuZTlkV0tSTmJ6cV96WFdFbGhXbG11VzVTQkdGZEdRMW8xajROQ082TGttREpJWEtX?oc=5" />
+    <link rel="related" href="/stories/samsung-poised-to-overtake-sk-hynix-by-2027-on-risin-86994c95.html" />
+    <updated>2026-12-23T04:50:30.000Z</updated>
+    <author><name>TradingKey</name></author>
+    <summary type="html">Samsung Poised to Overtake SK Hynix by 2027 on Rising Memory Chip Prices, Analysts Say TradingKey RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Samsung Poised to Overtake SK Hynix by 2027 on Rising Memory Chip Prices, Analysts Say TradingKey&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/</id>
+    <title type="html">NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For Several Minutes</title>
+    <link href="https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/" />
+    <link rel="related" href="/stories/nvidia-app-bug-seemingly-re-indexes-thousands-of-scr-9d5d8efb.html" />
+    <updated>2026-12-23T04:23:58.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">The Overlay feature in the NVIDIA App is a seamless way to capture images or record on-screen footage, but it can come at the cost of high CPU usage and increased SSD writes thanks to an ongoing bug. One user discovered that a single screenshot can trigger a complete gallery re-index upon startup, so if your system appears sluggish, this might be the reason why. The user’s system had high CPU usag RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;The Overlay feature in the NVIDIA App is a seamless way to capture images or record on-screen footage, but it can come at the cost of high CPU usage and increased SSD writes thanks to an ongoing bug. One user discovered that a single screenshot can trigger a complete gallery re-index upon startup, so if your system appears sluggish, this might be the reason why. The user’s system had high CPU usag&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTh5ZkQ0NnIzcFQySl9NY0NLRFlnMlV4R1dad2pOX0loaEZYOWVFTFZlR3N1emNYSmF1cU53X2JqZjJ1a0psYWZjalAzU1l5WFBxTHpZdnlKeERJcTk4d1RsSmV0OV9CUzRNcjdiMm8zYVYzeDhYdHVNYWlEcXhUYjZyNGZ4RFRXV2d6NU1GU2hnTGRMR0pDaHNZa2V6dVQyZUVJZ3VIbGRXb0hqeThqVWtxTk44S3lCeTZScHV3?oc=5</id>
+    <title type="html">Google and Nvidia in the Race for Global HBM Memory - KarloBag.eu</title>
+    <link href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTh5ZkQ0NnIzcFQySl9NY0NLRFlnMlV4R1dad2pOX0loaEZYOWVFTFZlR3N1emNYSmF1cU53X2JqZjJ1a0psYWZjalAzU1l5WFBxTHpZdnlKeERJcTk4d1RsSmV0OV9CUzRNcjdiMm8zYVYzeDhYdHVNYWlEcXhUYjZyNGZ4RFRXV2d6NU1GU2hnTGRMR0pDaHNZa2V6dVQyZUVJZ3VIbGRXb0hqeThqVWtxTk44S3lCeTZScHV3?oc=5" />
+    <link rel="related" href="/stories/google-and-nvidia-in-the-race-for-global-hbm-memory-a0132265.html" />
+    <updated>2026-12-23T00:54:30.000Z</updated>
+    <author><name>KarloBag.eu</name></author>
+    <summary type="html">Google and Nvidia in the Race for Global HBM Memory KarloBag.eu RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;Google and Nvidia in the Race for Global HBM Memory KarloBag.eu&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XTm0tQ1BtRGgwQk53WXNuM2p2ZXpIYjBOQkx3bTBzemlTOEVPMGE2Z2lzcXB6QWJpR3NxYlU5ZWE3Z2tHR1h5RjBGUUdsZVhoT1hDdVNUN1M?oc=5</id>
+    <title type="html">Beyond HBM Powerhouse Status, Toward a 'Memory Foundry'... Must Co-Design With AI Semiconductor Customers - 파이낸셜뉴스</title>
+    <link href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XTm0tQ1BtRGgwQk53WXNuM2p2ZXpIYjBOQkx3bTBzemlTOEVPMGE2Z2lzcXB6QWJpR3NxYlU5ZWE3Z2tHR1h5RjBGUUdsZVhoT1hDdVNUN1M?oc=5" />
+    <link rel="related" href="/stories/beyond-hbm-powerhouse-status-toward-a-memory-foundry-0a3d25a9.html" />
+    <updated>2026-12-23T00:19:33.000Z</updated>
+    <author><name>파이낸셜뉴스</name></author>
+    <summary type="html">Beyond HBM Powerhouse Status, Toward a 'Memory Foundry'... Must Co-Design With AI Semiconductor Customers 파이낸셜뉴스 RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:fab" />
+    
+    <content type="html">&lt;p&gt;Beyond HBM Powerhouse Status, Toward a 'Memory Foundry'... Must Co-Design With AI Semiconductor Customers 파이낸셜뉴스&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic FAB signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.techpowerup.com/356059/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700</id>
+    <title type="html">New ASRock B760 Boards Keep DDR4 Alive on LGA1700</title>
+    <link href="https://www.techpowerup.com/356059/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700" />
+    <link rel="related" href="/stories/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700-1c935a8c.html" />
+    <updated>2026-12-22T23:58:00.000Z</updated>
+    <author><name>TechPowerUp</name></author>
+    <summary type="html">Intel's Raptor Lake Next platform is all but confirmed , and rumors point to a launch in sync with Nova Lake right at the start of 2027. With that platform in mind, ASRock has just released two new B760 boards with DDR4 support on the LGA1700 socket. ASRock's B760 Pro RS/D4 Gen 5 WiFi went on sale on December 18 in Japan for ¥19,980 (around $124), while the smaller B760M version follows on Decembe RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Intel's Raptor Lake Next platform is all but confirmed , and rumors point to a launch in sync with Nova Lake right at the start of 2027. With that platform in mind, ASRock has just released two new B760 boards with DDR4 support on the LGA1700 socket. ASRock's B760 Pro RS/D4 Gen 5 WiFi went on sale on December 18 in Japan for ¥19,980 (around $124), while the smaller B760M version follows on Decembe&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YTFFwbm04dTRCLTlvS1NXQjVzSUpfa0tFR0dOU3NDNTVoRzd3TndtNjlHWE5TTTEtVmZBVVZpNmdMcnkyWW1lci15WUloc1dITEhOMXlReHk?oc=5</id>
     <title type="html">How Long Will the Samsung Electronics and SK hynix Boom Last? DRAM Market Seen Growing Through 2030 - 파이낸셜뉴스</title>
@@ -21,7 +86,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;How Long Will the Samsung Electronics and SK hynix Boom Last? DRAM Market Seen Growing Through 2030 파이낸셜뉴스&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;How Long Will the Samsung Electronics and SK hynix Boom Last? DRAM Market Seen Growing Through 2030 파이낸셜뉴스&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT0RqYjRnVGxSeG5vSlc1amFYRnR4RE94Ui1NUEdNSVRkVXRtLVpxdkZ5WXpXZXdEOGE5bkoxUnRsMVJReUc1WWI0V0VFS2Jma1RHaXdxQVpjazRleHlULTM2bU9hb2YtalU0M2Y1U2xReWdJTUNmR3NkME5YLU5zMHJrcjQwd2NhcG1oNk5wZ3c4aEJmVTFaQTdGTkN0amJMVXNDMFVsR1pFSGtyMUgycDRUeC1lYWoxSUZ3?oc=5</id>
@@ -34,7 +99,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Micron Raised Its 2028 DRAM Demand View - That Pushes The Cycle Turn Further Out (MU) Seeking Alpha&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Micron Raised Its 2028 DRAM Demand View - That Pushes The Cycle Turn Further Out (MU) Seeking Alpha&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZEJ3b1lGOEIxVEJEQjB0ZFNsMXl0bnZIMHZ4YUpuRXNrSWJsV1ZuUmQ3bThodmdrNTJ1VGU3cFlOV1hWT0kxeVpKRktmSzdRa0dwOWZVdFdKa3J6OFJHRlNuS3FhUms4MEhqbTJEazV1cDEzc2c?oc=5</id>
@@ -47,7 +112,20 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;AI Memory &quot;Trade Ratio&quot; Out of Control? Analyst Warns HBM4E Consumes Nearly 400 Bits of DRAM Capacity for Every 100 Bits Produced, With the 2027 Shortfall Set to Widen Further BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;AI Memory &quot;Trade Ratio&quot; Out of Control? Analyst Warns HBM4E Consumes Nearly 400 Bits of DRAM Capacity for Every 100 Bits Produced, With the 2027 Shortfall Set to Widen Further BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDJtNGE2OHhfa20zc3NqUi05WGlyTjgzbUpQbUlZWF95Q3dMT3RNN2RyRmJkUlFOVUlMRlB3ZVctQzh5cWxoUDJrTFN6bDUxTWZneUZRRXRpTUU2MmljQjlzUFJZSlVwb0MyNUphYzBIdTNnLUU2Zk5vbmFNWHdyMHZ4UmlGM0hzWWNiM1JPTERBYmlha0E3STByS2xjMDBSSHVjdVJ2emp2MFY0c2lRZ0hRd3JKYTg?oc=5</id>
+    <title type="html">The DDR5 market has pushed the price of the older Ryzen 7 5800X3D higher than the Ryzen 7 7800X3D. - GameGPU</title>
+    <link href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDJtNGE2OHhfa20zc3NqUi05WGlyTjgzbUpQbUlZWF95Q3dMT3RNN2RyRmJkUlFOVUlMRlB3ZVctQzh5cWxoUDJrTFN6bDUxTWZneUZRRXRpTUU2MmljQjlzUFJZSlVwb0MyNUphYzBIdTNnLUU2Zk5vbmFNWHdyMHZ4UmlGM0hzWWNiM1JPTERBYmlha0E3STByS2xjMDBSSHVjdVJ2emp2MFY0c2lRZ0hRd3JKYTg?oc=5" />
+    <link rel="related" href="/stories/the-ddr5-market-has-pushed-the-price-of-the-older-ry-4eeaa3ba.html" />
+    <updated>2026-12-22T18:22:14.000Z</updated>
+    <author><name>GameGPU</name></author>
+    <summary type="html">The DDR5 market has pushed the price of the older Ryzen 7 5800X3D higher than the Ryzen 7 7800X3D. GameGPU RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DDR5 market" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;The DDR5 market has pushed the price of the older Ryzen 7 5800X3D higher than the Ryzen 7 7800X3D. GameGPU&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMidkFVX3lxTFByMkEzaGdpdF9rbHpsT1hUNjNkcmc3cmRQODBLb3Z0NXV5RzNzZlRnNy1Qem5pVTA1QmNZbEx5Y1pSQ1JwbUdsX3BzWE02OXNhTEtqdjhSbzREM2FJNVcwX085dEdQQXo2cElPZ1JSeTZGd1dCb1E?oc=5</id>
@@ -60,7 +138,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;AI Boom Creates a Tale of Two Bonuses at Samsung: Chip Division Gets 100%, Phone Unit Just 25% BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;AI Boom Creates a Tale of Two Bonuses at Samsung: Chip Division Gets 100%, Phone Unit Just 25% BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0tBYUQ1UGxDYi16QUxBU25RM0F4dDRleno1Q1pMMms3Yk90V1R6bHllalNjVkpEc2hENmJpdmFzNFV2VzI3blBLTDhQVzdjc2g1aFhjX0RELXI1bFpYTXB0S21MUGlPMHpYTVYzUDBnVmRlM0xmOHVBc1UxZGVPRmhVNVNjbkJSSFVkS3c3dGhuYTFaR2wtOWRxUXdaWXlYMVRvY2NHR0UyS25x?oc=5</id>
@@ -73,7 +151,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;32GB and 64GB DDR5 kits have increased in price sixfold since the summer of 2025. GameGPU&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;32GB and 64GB DDR5 kits have increased in price sixfold since the summer of 2025. GameGPU&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXZmS3JUUldNNjBFYkVsMUxxNzNSYmtPZVNWczdPSVpuMkt0Q3BUczVPcGxlaVUtX3U5ckxiSFlVNW96MHNMV0l6bjF0anYybkdndUNkaTFyWXgzWW9IZWxVQV9xQm9DSll1d205UHhfWkdJaVFFZS0xVU9YWjhEZWg3VzItUDVWVzdfUg?oc=5</id>
@@ -86,7 +164,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;DDR5 RAM Costs Over 6x Pre-Crisis Prices, Yet New Data Hints the Worst May Be Slowing Android Headlines&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;DDR5 RAM Costs Over 6x Pre-Crisis Prices, Yet New Data Hints the Worst May Be Slowing Android Headlines&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/pc-components/ram/g-skill-flare-x5x-ddr5-6000-c36-2x16gb-review</id>
@@ -99,7 +177,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244</id>
@@ -112,7 +190,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;PARTNER CONTENT: A new center of gravity&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;PARTNER CONTENT: A new center of gravity&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257</id>
@@ -125,7 +203,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;PARTNER CONTENT: A new center of gravity&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;PARTNER CONTENT: A new center of gravity&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators</id>
@@ -138,7 +216,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start</id>
@@ -151,7 +229,20 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMizwJBVV95cUxNRlMxaTQ1elgxQzNtWnhOT1J2XzRKb2VfZmhLaVdsNTNaeGIwbExZVlpXMWxJM0FQZ3F2Z3NvRC1oSXFrN1hYWUUzTGF0aDZtbk1lRWpsWnZFYjBMRWdBRTd4NEo1LVlQWl8wX0Y5US12akFoUkI1UTJZNmNLRUkxWUlnTzdCclQ0eXh1c0wzakE5T1o0OGJMcFBvUjd6a3JWT0VZWTVDYXJDVG5ucVNvb2N1dEFVWURFUjhXRVg0OWlNc1NOcTBsNUo0OGptc0xVR3Vwd1pTN3h1dF82NkJyVzl4U3djbE1hTjdmNERsZERKOGFVa2RyM0g1bENPeVdyVlYzY045eHZJMGJQa0tnSmJjRXIxbXJ0MHpwNmt4cUxLYVU3T0YtVEE4dnBaaTh0cEExdVdBcnZEdDd5bnhfS3N3UUFXZG9OaWFlNUdBcw?oc=5</id>
+    <title type="html">Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand - Tom's Hardware</title>
+    <link href="https://news.google.com/rss/articles/CBMizwJBVV95cUxNRlMxaTQ1elgxQzNtWnhOT1J2XzRKb2VfZmhLaVdsNTNaeGIwbExZVlpXMWxJM0FQZ3F2Z3NvRC1oSXFrN1hYWUUzTGF0aDZtbk1lRWpsWnZFYjBMRWdBRTd4NEo1LVlQWl8wX0Y5US12akFoUkI1UTJZNmNLRUkxWUlnTzdCclQ0eXh1c0wzakE5T1o0OGJMcFBvUjd6a3JWT0VZWTVDYXJDVG5ucVNvb2N1dEFVWURFUjhXRVg0OWlNc1NOcTBsNUo0OGptc0xVR3Vwd1pTN3h1dF82NkJyVzl4U3djbE1hTjdmNERsZERKOGFVa2RyM0g1bENPeVdyVlYzY045eHZJMGJQa0tnSmJjRXIxbXJ0MHpwNmt4cUxLYVU3T0YtVEE4dnBaaTh0cEExdVdBcnZEdDd5bnhfS3N3UUFXZG9OaWFlNUdBcw?oc=5" />
+    <link rel="related" href="/stories/custom-ai-chips-projected-to-outsell-ai-gpus-for-the-379c008d.html" />
+    <updated>2026-12-22T13:40:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html">Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand Tom's Hardware RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand Tom's Hardware&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027</id>
@@ -268,7 +359,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Etron Technology's Lu Chao-chun: DRAM Shortage to Last Until 2029, Prices Unlikely to Plunge Sharply Again BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Etron Technology's Lu Chao-chun: DRAM Shortage to Last Until 2029, Prices Unlikely to Plunge Sharply Again BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNGlIM1lCZkh5LU5vb2FudG14VkJJMVpicG10cUZCZnZyaWs4N3hqZGk5bWQ1TzFRYjVrTms2WFIzeGotcXhmam5nejVrWTY1NnI5d1hmTmZmaUYyN3E1ZHc3b0dhZUJNV2pndVZMOU52QTd5ck1ua2Y4azZMTDFmR0xKWW8wQm9McHVPaTA2UV9aYnFlZlN2WkNQNlZJXzVSa096Wk9GMFVPN1RER0ZVNWg2aWY5VnEwa0dHNGQ5OE5tcXJFcjdaSDNrZjhaZnVDMG40ZVFNNFZkYmtneXNWeEdHd1U2M1k?oc=5</id>
@@ -281,7 +372,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage TradingView&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage TradingView&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2NxNnN4ZE1lX2ZZOE05VVlJUV9uazFqU2REaUFJcF91S0Q0WXdpbE5DMFN1QUVEYjZEcVBBcmRPSlo5ZGNHdEIzT0JIb0h3T1Z4S21UdVJYVk9zRG5DVUpQcnl0Z0NnY0FRMExBRGJOc1UwQzVsSXBsaUhpY3hRdjVJTG9nLTZYZVJ0OFZoRnhEUVZI?oc=5</id>

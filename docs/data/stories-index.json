@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-22T23:01:43.394Z",
-  "count": 4135,
+  "generatedAt": "2026-12-23T05:57:02.835Z",
+  "count": 4142,
   "stories": [
+    {
+      "slug": "samsung-poised-to-overtake-sk-hynix-by-2027-on-risin-86994c95",
+      "url": "/stories/samsung-poised-to-overtake-sk-hynix-by-2027-on-risin-86994c95.html",
+      "title": "Samsung Poised to Overtake SK Hynix by 2027 on Rising Memory Chip Prices, Analysts Say - TradingKey",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "TradingKey",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nvidia-app-bug-seemingly-re-indexes-thousands-of-scr-9d5d8efb",
+      "url": "/stories/nvidia-app-bug-seemingly-re-indexes-thousands-of-scr-9d5d8efb.html",
+      "title": "NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, Causing High CPU Usage And Increased SSD Writes For Several Minutes",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "google-and-nvidia-in-the-race-for-global-hbm-memory-a0132265",
+      "url": "/stories/google-and-nvidia-in-the-race-for-global-hbm-memory-a0132265.html",
+      "title": "Google and Nvidia in the Race for Global HBM Memory - KarloBag.eu",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "KarloBag.eu",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "beyond-hbm-powerhouse-status-toward-a-memory-foundry-0a3d25a9",
+      "url": "/stories/beyond-hbm-powerhouse-status-toward-a-memory-foundry-0a3d25a9.html",
+      "title": "Beyond HBM Powerhouse Status, Toward a 'Memory Foundry'... Must Co-Design With AI Semiconductor Customers - 파이낸셜뉴스",
+      "tag": "fab",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "파이낸셜뉴스",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "new-asrock-b760-boards-keep-ddr4-alive-on-lga1700-1c935a8c",
+      "url": "/stories/new-asrock-b760-boards-keep-ddr4-alive-on-lga1700-1c935a8c.html",
+      "title": "New ASRock B760 Boards Keep DDR4 Alive on LGA1700",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "how-long-will-the-samsung-electronics-and-sk-hynix-b-8e3a0ed5",
       "url": "/stories/how-long-will-the-samsung-electronics-and-sk-hynix-b-8e3a0ed5.html",
@@ -34,6 +89,17 @@
       "pick": false,
       "source": "BigGo Finance",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "the-ddr5-market-has-pushed-the-price-of-the-older-ry-4eeaa3ba",
+      "url": "/stories/the-ddr5-market-has-pushed-the-price-of-the-older-ry-4eeaa3ba.html",
+      "title": "The DDR5 market has pushed the price of the older Ryzen 7 5800X3D higher than the Ryzen 7 7800X3D. - GameGPU",
+      "tag": "supply",
+      "date": "2026-12-22",
+      "score": 8,
+      "pick": false,
+      "source": "GameGPU",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "ai-boom-creates-a-tale-of-two-bonuses-at-samsung-chi-12169706",
@@ -122,6 +188,17 @@
       "pick": false,
       "source": "Tom's Hardware",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "custom-ai-chips-projected-to-outsell-ai-gpus-for-the-379c008d",
+      "url": "/stories/custom-ai-chips-projected-to-outsell-ai-gpus-for-the-379c008d.html",
+      "title": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand - Tom's Hardware",
+      "tag": "demand",
+      "date": "2026-12-22",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
       "slug": "custom-ai-chips-projected-to-outsell-ai-gpus-for-the-cdc2206d",
