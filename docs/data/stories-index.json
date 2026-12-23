@@ -1,7 +1,161 @@
 {
-  "generatedAt": "2026-12-23T13:43:09.952Z",
-  "count": 4154,
+  "generatedAt": "2026-12-23T22:53:39.446Z",
+  "count": 4170,
   "stories": [
+    {
+      "slug": "nvidia-app-039-s-screenshot-gallery-may-be-causing-e-e3bf4748",
+      "url": "/stories/nvidia-app-039-s-screenshot-gallery-may-be-causing-e-e3bf4748.html",
+      "title": "NVIDIA App&#039;s Screenshot Gallery May Be Causing Excessive SSD Writes",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "biwin-reveals-m350a-pcie-gen-4-ssd-ahead-of-ces-2027-84e53928",
+      "url": "/stories/biwin-reveals-m350a-pcie-gen-4-ssd-ahead-of-ces-2027-84e53928.html",
+      "title": "Biwin Reveals M350A PCIe Gen 4 SSD Ahead of CES 2027",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "pr-2027-ai-server-shipment-growth-forecast-cut-to-28-aa45c594",
+      "url": "/stories/pr-2027-ai-server-shipment-growth-forecast-cut-to-28-aa45c594.html",
+      "title": "(PR) 2027 AI Server Shipment Growth Forecast Cut to 28-29% Amid Tighter U.S. Export Controls and Component Supply Imbalances",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "chip-crunch-expected-to-worsen-in-2027-as-trump-warn-2b83254e",
+      "url": "/stories/chip-crunch-expected-to-worsen-in-2027-as-trump-warn-2b83254e.html",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "tag": "macro",
+      "date": "2026-12-23",
+      "score": 6,
+      "pick": false,
+      "source": "Ars Technica",
+      "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "report-nand-oversupply-builds-and-dram-prices-ease-i-a7ff874e",
+      "url": "/stories/report-nand-oversupply-builds-and-dram-prices-ease-i-a7ff874e.html",
+      "title": "Report: NAND Oversupply Builds and DRAM Prices Ease in 2027 - TechPowerUp",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "report-nand-oversupply-builds-and-dram-prices-ease-i-45539c2a",
+      "url": "/stories/report-nand-oversupply-builds-and-dram-prices-ease-i-45539c2a.html",
+      "title": "Report: NAND Oversupply Builds and DRAM Prices Ease in 2027",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "chinese-firms-signed-deals-for-over-512-million-of-r-d3489088",
+      "url": "/stories/chinese-firms-signed-deals-for-over-512-million-of-r-d3489088.html",
+      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "power-grid-bottlenecks-are-already-slowing-china-s-m-f7bd4a6c",
+      "url": "/stories/power-grid-bottlenecks-are-already-slowing-china-s-m-f7bd4a6c.html",
+      "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "market-and-industry-split-on-dram-supply-outlook-448a52a2",
+      "url": "/stories/market-and-industry-split-on-dram-supply-outlook-448a52a2.html",
+      "title": "Market and Industry Split on DRAM Supply Outlook - 조선일보",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "조선일보",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "custom-ai-chips-projected-to-outsell-gpus-in-2027-ho-705405bb",
+      "url": "/stories/custom-ai-chips-projected-to-outsell-gpus-in-2027-ho-705405bb.html",
+      "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "opinion-dram-could-see-80-to-100-year-on-year-price-d11b04c6",
+      "url": "/stories/opinion-dram-could-see-80-to-100-year-on-year-price-d11b04c6.html",
+      "title": "Opinion: DRAM Could See “80 to 100% Year-on-Year Price Revisions,” per BofA’s Vivek Arya. Micron’s Flat Margin Guide Looks Cautious - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "checked-memory-shortage-to-2029-one-spot-price-fell-89b20901",
+      "url": "/stories/checked-memory-shortage-to-2029-one-spot-price-fell-89b20901.html",
+      "title": "Checked: Memory Shortage to 2029? One Spot Price Fell 44% - FourWeekMBA",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "FourWeekMBA",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-s-semiconductor-employees-get-a-100-bonus-on-90d10ae1",
+      "url": "/stories/samsung-s-semiconductor-employees-get-a-100-bonus-on-90d10ae1.html",
+      "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-vs-sandisk-which-memory-stock-has-the-edge-tr-1bdb06d5",
+      "url": "/stories/micron-vs-sandisk-which-memory-stock-has-the-edge-tr-1bdb06d5.html",
+      "title": "Micron vs. Sandisk: Which Memory Stock Has the Edge? - TradingView",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "save-456-on-a-new-pc-build-with-32gb-of-memory-with-a5240315",
       "url": "/stories/save-456-on-a-new-pc-build-with-32gb-of-memory-with-a5240315.html",
@@ -69,6 +223,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "samsung-broadcom-validate-12-high-hbm-ai-chip-packag-5734e348",
+      "url": "/stories/samsung-broadcom-validate-12-high-hbm-ai-chip-packag-5734e348.html",
+      "title": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-23",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
       "slug": "samsung-sk-hynix-extend-memory-long-term-supply-cont-79aa705f",
       "url": "/stories/samsung-sk-hynix-extend-memory-long-term-supply-cont-79aa705f.html",
       "title": "Samsung, SK Hynix Extend Memory Long-Term Supply Contracts to 7 Years as Big Tech Locks Up Volume Through 2033 - BigGo Finance",
@@ -132,6 +297,17 @@
       "score": 8,
       "pick": false,
       "source": "SemiEngineering",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ddr5-spot-prices-plunge-16-in-december-nand-shows-si-4baaffcb",
+      "url": "/stories/ddr5-spot-prices-plunge-16-in-december-nand-shows-si-4baaffcb.html",
+      "title": "DDR5 Spot Prices Plunge 16% in December; NAND Shows Signs of Bottoming Out — TrendForce Weekly Survey - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-23",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
