@@ -5,11 +5,115 @@
   <subtitle>DRAM prices, semiconductor trade, and macroeconomic signals curated by The Ramification Index.</subtitle>
   <link href="https://ram-index.com/feed.xml" rel="self" />
   <link href="https://ram-index.com" />
-  <updated>2026-12-24T05:59:15.993Z</updated>
+  <updated>2026-12-24T13:47:43.460Z</updated>
   <generator>ram-index-feed/2.0 (github-actions)</generator>
   <author><name>Khayyam Wakil / Knowware Institute</name></author>
   <rights>CC BY 4.0 — Knowware Institute</rights>
 
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub</id>
+    <title type="html">Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub</title>
+    <link href="https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub" />
+    <link rel="related" href="/stories/export-control-loophole-lets-chinese-firms-rent-ai-g-e7b4e045.html" />
+    <updated>2026-12-24T12:30:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Provides macro context for judging whether the current RI surge is expansionary or contractionary.</summary>
+    <category term="opml" />
+    <category term="tag:macro" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Provides macro context for judging whether the current RI surge is expansionary or contractionary.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 6/10 — Deterministic MACRO signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/microsoft-is-bringing-native-nvme-support-to-windows-11-promising-faster-ssd-performance-lower-cpu-overhead-and-better-slc-caching/</id>
+    <title type="html">Microsoft Is Bringing Native NVMe Support to Windows 11, Promising Faster SSD Performance, Lower CPU Overhead, and Better SLC Caching</title>
+    <link href="https://wccftech.com/microsoft-is-bringing-native-nvme-support-to-windows-11-promising-faster-ssd-performance-lower-cpu-overhead-and-better-slc-caching/" />
+    <link rel="related" href="/stories/microsoft-is-bringing-native-nvme-support-to-windows-2c92728d.html" />
+    <updated>2026-12-24T12:21:02.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">Microsoft is preparing a major overhaul of Windows 11's storage subsystem that could allow PC users to extract more performance from their existing NVMe SSDs without upgrading their hardware. The company is also exploring NAND caching optimizations that could prove particularly beneficial for increasingly prevalent Quad-Level Cell (QLC)-based SSDs. Windows 11 Is Finally Getting Native NVMe Support RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Microsoft is preparing a major overhaul of Windows 11's storage subsystem that could allow PC users to extract more performance from their existing NVMe SSDs without upgrading their hardware. The company is also exploring NAND caching optimizations that could prove particularly beneficial for increasingly prevalent Quad-Level Cell (QLC)-based SSDs. Windows 11 Is Finally Getting Native NVMe Support&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines</id>
+    <title type="html">Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center</title>
+    <link href="https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines" />
+    <link rel="related" href="/stories/utility-sues-14-landowners-to-force-high-voltage-pow-efc9f29f.html" />
+    <updated>2026-12-24T12:00:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/</id>
+    <title type="html">TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm &amp; 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97%</title>
+    <link href="https://wccftech.com/tsmc-2nm-3nm-5nm-nodes-hit-97-percent-utilization-ai-demand/" />
+    <link rel="related" href="/stories/tsmc-has-practically-zero-breathing-room-for-its-2nm-5ffc47ac.html" />
+    <updated>2026-12-24T11:56:14.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">In a bid to outpace the other, AI datacenters’ ambitious expansion is causing a supply choke for Taiwanese manufacturers, including TSMC, as the latest estimates claim that the latter’s overall capacity utilization rate has climbed to 97 percent. While the broader Taiwanese foundry industry has surpassed 90 percent utilization, it’s the largest semiconductor firm that sits right at the eye of the RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.</summary>
+    <category term="opml" />
+    <category term="tag:fab" />
+    
+    <content type="html">&lt;p&gt;In a bid to outpace the other, AI datacenters’ ambitious expansion is causing a supply choke for Taiwanese manufacturers, including TSMC, as the latest estimates claim that the latter’s overall capacity utilization rate has climbed to 97 percent. While the broader Taiwanese foundry industry has surpassed 90 percent utilization, it’s the largest semiconductor firm that sits right at the eye of the&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic FAB signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/refurbished-corsair-vengeance-a7500-ships-half-advertised-ddr5-ram/</id>
+    <title type="html">Refurbished CORSAIR VENGEANCE a7500 Pre-Built Listing With 64GB DDR5 RAM Only Shipped With Half The Advertised Memory, Putting Customer In Despair</title>
+    <link href="https://wccftech.com/refurbished-corsair-vengeance-a7500-ships-half-advertised-ddr5-ram/" />
+    <link rel="related" href="/stories/refurbished-corsair-vengeance-a7500-pre-built-listin-5639ffd3.html" />
+    <updated>2026-12-24T10:32:42.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">Obtaining 64GB of DDR5 RAM in a refurbished pre-built is one of the best outcomes for a PC gamer, but only if the company responsible ships out the advertised specifications. One customer reveals that while he ordered a CORSAIR VENGEANCE a7500 through Best Buy, the 64GB memory configuration only shipped with 32GB of RAM, making it yet another instance where customers are being deceived by companie RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Obtaining 64GB of DDR5 RAM in a refurbished pre-built is one of the best outcomes for a PC gamer, but only if the company responsible ships out the advertised specifications. One customer reveals that while he ordered a CORSAIR VENGEANCE a7500 through Best Buy, the 64GB memory configuration only shipped with 32GB of RAM, making it yet another instance where customers are being deceived by companie&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/</id>
+    <title type="html">Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and China’s Rare Earth Deadline</title>
+    <link href="https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/" />
+    <link rel="related" href="/stories/trump-calls-nvidia-s-blackwell-obsolete-in-15-minute-b8772fb2.html" />
+    <updated>2026-12-24T09:40:47.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">President Trump is seemingly trying to curb the excesses of a veto-proof Congress, as manifested in the overwhelmingly passed Export Controls Modernization Act of 2026, to salvage the ever-turbulent U.S.-China relationship. To that end, Trump just downplayed the shelf life of NVIDIA’s flagship silicon, declaring that Blackwell GPUs go &quot;obsolete in 15 minutes,&quot; all in a bid to convince China hawks RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;President Trump is seemingly trying to curb the excesses of a veto-proof Congress, as manifested in the overwhelmingly passed Export Controls Modernization Act of 2026, to salvage the ever-turbulent U.S.-China relationship. To that end, Trump just downplayed the shelf life of NVIDIA’s flagship silicon, declaring that Blackwell GPUs go &quot;obsolete in 15 minutes,&quot; all in a bid to convince China hawks&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMidkFVX3lxTE9yU3Z5OF9JYldJa1NpYVo3d3FiNEFQckxOM2NONHRVaUJnRHNFdWgtRXdWdUtIYnZtQmRxTlZjeVMtdGQxdkRqLV83S055SXZMZk1nTmVFM29tOVZ5dWZfTDRPamY2ZHBBV2xRMjFqUGU0QS1aRHc?oc=5</id>
+    <title type="html">TrendForce: Samsung's Volume and Price Both Rising; HBM Revenue Market Share Poised to Return to No. 1 in 2027 - BigGo Finance</title>
+    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9yU3Z5OF9JYldJa1NpYVo3d3FiNEFQckxOM2NONHRVaUJnRHNFdWgtRXdWdUtIYnZtQmRxTlZjeVMtdGQxdkRqLV83S055SXZMZk1nTmVFM29tOVZ5dWZfTDRPamY2ZHBBV2xRMjFqUGU0QS1aRHc?oc=5" />
+    <link rel="related" href="/stories/trendforce-samsung-s-volume-and-price-both-rising-hb-49aaa987.html" />
+    <updated>2026-12-24T07:05:00.000Z</updated>
+    <author><name>BigGo Finance</name></author>
+    <summary type="html">TrendForce: Samsung's Volume and Price Both Rising; HBM Revenue Market Share Poised to Return to No. 1 in 2027 BigGo Finance RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.</summary>
+    <category term="google-news:Samsung SK Hynix Micron earnings" />
+    <category term="tag:earnings" />
+    
+    <content type="html">&lt;p&gt;TrendForce: Samsung's Volume and Price Both Rising; HBM Revenue Market Share Poised to Return to No. 1 in 2027 BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/</id>
+    <title type="html">First AMD Medusa Point “Ryzen AI 500” Laptop Listed Online, ASUS Zenbook S16 2027 For $3500 Features 10-Core Chip, 32 GB RAM, &amp; An OLED Display</title>
+    <link href="https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/" />
+    <link rel="related" href="/stories/first-amd-medusa-point-ryzen-ai-500-laptop-listed-on-f9c98614.html" />
+    <updated>2026-12-24T06:30:17.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">The first AMD Ryzen AI 500 &quot;Medusa Point&quot; laptops have started to show up at online retailers, showcasing new designs from ASUS. ASUS's Zenbook S16 Laptop Gets 2027 Update With AMD's Medusa Point &quot;Ryzen AI 500&quot; Chips Laptop manufacturers are readying their latest lineups featuring next-gen SoCs from various chip makers. We know that HP, ASUS, and Gigabyte have already teased their next-generation RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="opml" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;The first AMD Ryzen AI 500 &quot;Medusa Point&quot; laptops have started to show up at online retailers, showcasing new designs from ASUS. ASUS's Zenbook S16 Laptop Gets 2027 Update With AMD's Medusa Point &quot;Ryzen AI 500&quot; Chips Laptop manufacturers are readying their latest lineups featuring next-gen SoCs from various chip makers. We know that HP, ASUS, and Gigabyte have already teased their next-generation&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb3pmWnR4ZEJ1OGw1RmM4VF9MQXUzLUhscXQ3dklMRzU1MXYyelRWTjV2eThQTmVEVXlzWE0wRldocFVlR0Q4UnFZLWh4aDhEbjFwdTRYdmRZazVlcHBsdzFUYThwU0lXX0FHWEtjTHd4Y3JCWlo2RnV5M1RtUDg0aVVQYUxsaFhmeTZr?oc=5</id>
     <title type="html">TrendForce: NAND Flash Prices Expected to Fall and DRAM Market to Ease in 2027 - igor´sLAB</title>
@@ -21,7 +125,7 @@
     <category term="google-news:NAND flash supply" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;TrendForce: NAND Flash Prices Expected to Fall and DRAM Market to Ease in 2027 igor´sLAB&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;TrendForce: NAND Flash Prices Expected to Fall and DRAM Market to Ease in 2027 igor´sLAB&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMif0FVX3lxTE5xa2FIQzl1eHFILTNrMmFkYW1MdGtRbmxOR0FlWE9pMU1OZjktdnduSXZabmZzVmpXOW1qQWFyWjM5aHFHMDRhRFNpLXNib2Vod2x0aGU2bWN4Z2liMFY0a1ltdFc2U1NuNlY0Q0tzZ0hUMkpBQ2NFUlBQejg5eU0?oc=5</id>
@@ -34,7 +138,20 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;DDR4 vs DDR5 Gaming: Prices Up 340% vs 614% shattered.io&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;DDR4 vs DDR5 Gaming: Prices Up 340% vs 614% shattered.io&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMidkFVX3lxTE1zR3NiZWF4RjNkRDdQNUwxQnJETVQ0Z01DblFLY1ZCNWNTMDhraHhMUGxNS3BQVlVQVTNNNjY1QUoxOHNzbDQ4Ui1VZ3lxcXNqdHk5RTN1V0lZMEpMSGJkZmNkSFdPYmVlbDhBemt0TU5NN19sY1E?oc=5</id>
+    <title type="html">Even as Memory Prices Cool, Component Costs Soar: Samsung, LG Face Next Year's Launch Price Dilemma - BigGo Finance</title>
+    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1zR3NiZWF4RjNkRDdQNUwxQnJETVQ0Z01DblFLY1ZCNWNTMDhraHhMUGxNS3BQVlVQVTNNNjY1QUoxOHNzbDQ4Ui1VZ3lxcXNqdHk5RTN1V0lZMEpMSGJkZmNkSFdPYmVlbDhBemt0TU5NN19sY1E?oc=5" />
+    <link rel="related" href="/stories/even-as-memory-prices-cool-component-costs-soar-sams-3dc525b4.html" />
+    <updated>2026-12-24T02:38:57.000Z</updated>
+    <author><name>BigGo Finance</name></author>
+    <summary type="html">Even as Memory Prices Cool, Component Costs Soar: Samsung, LG Face Next Year's Launch Price Dilemma BigGo Finance RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;Even as Memory Prices Cool, Component Costs Soar: Samsung, LG Face Next Year's Launch Price Dilemma BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.techpowerup.com/356087/nvidia-apps-screenshot-gallery-may-be-causing-excessive-ssd-writes</id>

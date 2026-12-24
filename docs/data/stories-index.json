@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2026-12-24T05:59:30.902Z",
-  "count": 4172,
+  "generatedAt": "2026-12-24T13:47:47.502Z",
+  "count": 4181,
   "stories": [
+    {
+      "slug": "export-control-loophole-lets-chinese-firms-rent-ai-g-e7b4e045",
+      "url": "/stories/export-control-loophole-lets-chinese-firms-rent-ai-g-e7b4e045.html",
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub",
+      "tag": "macro",
+      "date": "2026-12-24",
+      "score": 6,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Provides macro context for judging whether the current RI surge is expansionary or contractionary."
+    },
+    {
+      "slug": "microsoft-is-bringing-native-nvme-support-to-windows-2c92728d",
+      "url": "/stories/microsoft-is-bringing-native-nvme-support-to-windows-2c92728d.html",
+      "title": "Microsoft Is Bringing Native NVMe Support to Windows 11, Promising Faster SSD Performance, Lower CPU Overhead, and Better SLC Caching",
+      "tag": "supply",
+      "date": "2026-12-24",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "utility-sues-14-landowners-to-force-high-voltage-pow-efc9f29f",
+      "url": "/stories/utility-sues-14-landowners-to-force-high-voltage-pow-efc9f29f.html",
+      "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
+      "tag": "demand",
+      "date": "2026-12-24",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "tsmc-has-practically-zero-breathing-room-for-its-2nm-5ffc47ac",
+      "url": "/stories/tsmc-has-practically-zero-breathing-room-for-its-2nm-5ffc47ac.html",
+      "title": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97%",
+      "tag": "fab",
+      "date": "2026-12-24",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "refurbished-corsair-vengeance-a7500-pre-built-listin-5639ffd3",
+      "url": "/stories/refurbished-corsair-vengeance-a7500-pre-built-listin-5639ffd3.html",
+      "title": "Refurbished CORSAIR VENGEANCE a7500 Pre-Built Listing With 64GB DDR5 RAM Only Shipped With Half The Advertised Memory, Putting Customer In Despair",
+      "tag": "supply",
+      "date": "2026-12-24",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "trump-calls-nvidia-s-blackwell-obsolete-in-15-minute-b8772fb2",
+      "url": "/stories/trump-calls-nvidia-s-blackwell-obsolete-in-15-minute-b8772fb2.html",
+      "title": "Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and China’s Rare Earth Deadline",
+      "tag": "demand",
+      "date": "2026-12-24",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "trendforce-samsung-s-volume-and-price-both-rising-hb-49aaa987",
+      "url": "/stories/trendforce-samsung-s-volume-and-price-both-rising-hb-49aaa987.html",
+      "title": "TrendForce: Samsung's Volume and Price Both Rising; HBM Revenue Market Share Poised to Return to No. 1 in 2027 - BigGo Finance",
+      "tag": "earnings",
+      "date": "2026-12-24",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "first-amd-medusa-point-ryzen-ai-500-laptop-listed-on-f9c98614",
+      "url": "/stories/first-amd-medusa-point-ryzen-ai-500-laptop-listed-on-f9c98614.html",
+      "title": "First AMD Medusa Point “Ryzen AI 500” Laptop Listed Online, ASUS Zenbook S16 2027 For $3500 Features 10-Core Chip, 32 GB RAM, & An OLED Display",
+      "tag": "supply",
+      "date": "2026-12-24",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "trendforce-nand-flash-prices-expected-to-fall-and-dr-0661f2d6",
       "url": "/stories/trendforce-nand-flash-prices-expected-to-fall-and-dr-0661f2d6.html",
@@ -22,6 +110,17 @@
       "score": 8,
       "pick": false,
       "source": "shattered.io",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "even-as-memory-prices-cool-component-costs-soar-sams-3dc525b4",
+      "url": "/stories/even-as-memory-prices-cool-component-costs-soar-sams-3dc525b4.html",
+      "title": "Even as Memory Prices Cool, Component Costs Soar: Samsung, LG Face Next Year's Launch Price Dilemma - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-24",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
