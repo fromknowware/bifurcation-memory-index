@@ -1,7 +1,106 @@
 {
-  "generatedAt": "2026-12-25T13:41:46.999Z",
-  "count": 4202,
+  "generatedAt": "2026-12-25T22:50:46.216Z",
+  "count": 4211,
   "stories": [
+    {
+      "slug": "rising-memory-prices-boost-value-of-surplus-pcs-in-k-6fa1ac2a",
+      "url": "/stories/rising-memory-prices-boost-value-of-surplus-pcs-in-k-6fa1ac2a.html",
+      "title": "Rising memory prices boost value of surplus PCs in Korea - Chosunbiz",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "Chosunbiz",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-980-pro-s-ssd-health-dropped-to-0-after-just-c078c4b4",
+      "url": "/stories/samsung-980-pro-s-ssd-health-dropped-to-0-after-just-c078c4b4.html",
+      "title": "Samsung 980 PRO’s SSD Health Dropped To 0% After Just 129TB Writes, Despite 1TB Capacity Rated For 4x The Endurance; All Signs Point To Older, Buggy Firmware",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "exclusive-interview-military-intervention-the-iran-w-f52c5fbf",
+      "url": "/stories/exclusive-interview-military-intervention-the-iran-w-f52c5fbf.html",
+      "title": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships - Business Upturn",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "Business Upturn",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "china-s-first-8-inch-silicon-photonics-fab-trails-ts-0208fc60",
+      "url": "/stories/china-s-first-8-inch-silicon-photonics-fab-trails-ts-0208fc60.html",
+      "title": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
+      "tag": "fab",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "micron-don-t-believe-the-pricing-projections-nasdaq-548cf979",
+      "url": "/stories/micron-don-t-believe-the-pricing-projections-nasdaq-548cf979.html",
+      "title": "Micron: Don't Believe The Pricing Projections (NASDAQ:MU) - Seeking Alpha",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "Seeking Alpha",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "the-ai-memory-bottleneck-could-create-a-bigger-oppor-68631103",
+      "url": "/stories/the-ai-memory-bottleneck-could-create-a-bigger-oppor-68631103.html",
+      "title": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus - 24/7 Wall St.",
+      "tag": "demand",
+      "date": "2026-12-25",
+      "score": 7,
+      "pick": false,
+      "source": "24/7 Wall St.",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "applied-materials-shares-close-lower-amid-ongoing-se-f7585088",
+      "url": "/stories/applied-materials-shares-close-lower-amid-ongoing-se-f7585088.html",
+      "title": "Applied Materials Shares Close Lower amid Ongoing Semiconductor Policy Concerns - 재경일보",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "재경일보",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-rev-dd18d002",
+      "url": "/stories/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-rev-dd18d002.html",
+      "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "japanese-residents-sue-over-170-foot-tall-data-cente-1425021b",
+      "url": "/stories/japanese-residents-sue-over-170-foot-tall-data-cente-1425021b.html",
+      "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
+      "tag": "demand",
+      "date": "2026-12-25",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "trump-to-sign-sweeping-ai-chip-and-tool-export-bill-6a3bdc76",
       "url": "/stories/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-6a3bdc76.html",
