@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:39:30Z",
+  "updated": "2026-12-25T19:07:56Z",
   "source": "yfinance via GitHub Actions",
   "tickers": [
     {
@@ -251,11 +251,11 @@
       "tier_label": "DRAM Manufacturer",
       "exchange": "STAR Market",
       "currency": "CNY",
-      "price": 37.41,
-      "prev_close": 37.03,
-      "change": 0.38,
-      "change_pct": 1.03,
-      "mkt_cap_b": 2539.5,
+      "price": 36.98,
+      "prev_close": 37.28,
+      "change": -0.3,
+      "change_pct": -0.8,
+      "mkt_cap_b": 2510.4,
       "sparkline": [
         39.77,
         40.3,
