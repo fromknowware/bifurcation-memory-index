@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-25T05:56:15.248Z",
-  "count": 4198,
+  "generatedAt": "2026-12-25T13:41:46.999Z",
+  "count": 4202,
   "stories": [
+    {
+      "slug": "trump-to-sign-sweeping-ai-chip-and-tool-export-bill-6a3bdc76",
+      "url": "/stories/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-6a3bdc76.html",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’",
+      "tag": "demand",
+      "date": "2026-12-25",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "how-google-is-emerging-as-nvidia-s-closest-challenge-4e56fdb7",
+      "url": "/stories/how-google-is-emerging-as-nvidia-s-closest-challenge-4e56fdb7.html",
+      "title": "How Google is emerging as Nvidia’s closest challenger in 2027 AI chip memory and why ‘world’s biggest GPU - The Times of India",
+      "tag": "demand",
+      "date": "2026-12-25",
+      "score": 7,
+      "pick": false,
+      "source": "The Times of India",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "world-s-largest-ai-chip-is-wearing-out-far-faster-th-4a941f18",
+      "url": "/stories/world-s-largest-ai-chip-is-wearing-out-far-faster-th-4a941f18.html",
+      "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+      "tag": "demand",
+      "date": "2026-12-25",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "china-s-huaqiangbei-memory-prices-swing-at-highs-bui-0fdf9575",
       "url": "/stories/china-s-huaqiangbei-memory-prices-swing-at-highs-bui-0fdf9575.html",
@@ -11,6 +44,17 @@
       "score": 8,
       "pick": false,
       "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "deep-dive-demand-and-policy-risks-mount-mapping-the-224d374c",
+      "url": "/stories/deep-dive-demand-and-policy-risks-mount-mapping-the-224d374c.html",
+      "title": "[Deep Dive] Demand and Policy Risks Mount: Mapping the China Footprints of Samsung, SK hynix, and Micron - TrendForce",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "TrendForce",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
