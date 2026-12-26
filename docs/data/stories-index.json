@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-25T22:50:46.216Z",
-  "count": 4211,
+  "generatedAt": "2026-12-26T05:48:58.685Z",
+  "count": 4217,
   "stories": [
+    {
+      "slug": "micron-s-operating-profit-is-half-samsung-s-but-thei-b5aad099",
+      "url": "/stories/micron-s-operating-profit-is-half-samsung-s-but-thei-b5aad099.html",
+      "title": "Micron's Operating Profit Is Half Samsung's, but Their Market Caps Nearly Match - 매일경제",
+      "tag": "earnings",
+      "date": "2026-12-26",
+      "score": 7,
+      "pick": false,
+      "source": "매일경제",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "oscoo-announces-the-md800-portable-ssd-series-e45fb4ed",
+      "url": "/stories/oscoo-announces-the-md800-portable-ssd-series-e45fb4ed.html",
+      "title": "OSCOO Announces the MD800 Portable SSD Series",
+      "tag": "supply",
+      "date": "2026-12-26",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "not-dram-from-samsung-or-sk-hynix-this-is-the-memory-73b2ba19",
+      "url": "/stories/not-dram-from-samsung-or-sk-hynix-this-is-the-memory-73b2ba19.html",
+      "title": "Not DRAM from Samsung or SK hynix... This Is the Memory Used in Today's AI Chips [Tech Talk] - 아시아경제",
+      "tag": "demand",
+      "date": "2026-12-25",
+      "score": 7,
+      "pick": false,
+      "source": "아시아경제",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "rising-memory-prices-boost-value-of-surplus-pcs-in-k-6fa1ac2a",
       "url": "/stories/rising-memory-prices-boost-value-of-surplus-pcs-in-k-6fa1ac2a.html",
@@ -22,6 +55,17 @@
       "score": 8,
       "pick": false,
       "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "exclusive-interview-military-intervention-the-iran-w-f21d88c1",
+      "url": "/stories/exclusive-interview-military-intervention-the-iran-w-f21d88c1.html",
+      "title": "EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships - Business Upturn",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "Business Upturn",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
@@ -133,6 +177,28 @@
       "pick": false,
       "source": "Tom's Hardware",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "ram-and-ssd-prices-in-egypt-and-saudi-arabia-buy-now-3030d16a",
+      "url": "/stories/ram-and-ssd-prices-in-egypt-and-saudi-arabia-buy-now-3030d16a.html",
+      "title": "RAM and SSD prices in Egypt and Saudi Arabia: buy now or wait? - عرب هاردوير",
+      "tag": "supply",
+      "date": "2026-12-25",
+      "score": 8,
+      "pick": false,
+      "source": "عرب هاردوير",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "trendforce-three-dram-makers-expand-hbm-capacity-sam-0352264c",
+      "url": "/stories/trendforce-three-dram-makers-expand-hbm-capacity-sam-0352264c.html",
+      "title": "TrendForce: Three DRAM Makers Expand HBM Capacity; Samsung Could Lead Revenue in 2027 - TradingView",
+      "tag": "earnings",
+      "date": "2026-12-25",
+      "score": 7,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
     },
     {
       "slug": "china-s-huaqiangbei-memory-prices-swing-at-highs-bui-0fdf9575",
