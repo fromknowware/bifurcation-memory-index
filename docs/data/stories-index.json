@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-26T05:48:58.685Z",
-  "count": 4217,
+  "generatedAt": "2026-12-26T12:57:39.717Z",
+  "count": 4219,
   "stories": [
+    {
+      "slug": "nvidia-engineer-rejects-free-geforce-gpu-sharing-dri-40798616",
+      "url": "/stories/nvidia-engineer-rejects-free-geforce-gpu-sharing-dri-40798616.html",
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+      "tag": "demand",
+      "date": "2026-12-26",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "old-asrock-bitcoin-mining-motherboard-gets-a-second-95b76fb8",
+      "url": "/stories/old-asrock-bitcoin-mining-motherboard-gets-a-second-95b76fb8.html",
+      "title": "Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600",
+      "tag": "demand",
+      "date": "2026-12-26",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "micron-s-operating-profit-is-half-samsung-s-but-thei-b5aad099",
       "url": "/stories/micron-s-operating-profit-is-half-samsung-s-but-thei-b5aad099.html",

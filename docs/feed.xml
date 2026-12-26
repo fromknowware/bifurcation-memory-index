@@ -5,11 +5,37 @@
   <subtitle>DRAM prices, semiconductor trade, and macroeconomic signals curated by The Ramification Index.</subtitle>
   <link href="https://ram-index.com/feed.xml" rel="self" />
   <link href="https://ram-index.com" />
-  <updated>2026-12-26T05:48:54.603Z</updated>
+  <updated>2026-12-26T12:57:36.534Z</updated>
   <generator>ram-index-feed/2.0 (github-actions)</generator>
   <author><name>Khayyam Wakil / Knowware Institute</name></author>
   <rights>CC BY 4.0 — Knowware Institute</rights>
 
+  <entry>
+    <id>https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project</id>
+    <title type="html">Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’</title>
+    <link href="https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project" />
+    <link rel="related" href="/stories/nvidia-engineer-rejects-free-geforce-gpu-sharing-dri-40798616.html" />
+    <updated>2026-12-26T12:15:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/</id>
+    <title type="html">Old ASRock Bitcoin Mining Motherboard Gets A Second Life, Becomes A 72GB VRAM Local AI Inference Server To Process 600K Emails, All For Just $1,600</title>
+    <link href="https://wccftech.com/asrock-bitcoin-mining-motherboard-72gb-vram-local-ai-server-1600/" />
+    <link rel="related" href="/stories/old-asrock-bitcoin-mining-motherboard-gets-a-second-95b76fb8.html" />
+    <updated>2026-12-26T09:40:36.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">It’s currently pointless to purchase brand new hardware just to deploy an AI inference rig, considering that the necessary components such as the GPU and RAM are ludicrously expensive. However, a developer who’s also a bargain hunter took a more budget-friendly approach by screwing an old Bitcoin mining motherboard onto a plank of wood and populating it with six Intel Arc B580 graphics cards with RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="opml" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;It’s currently pointless to purchase brand new hardware just to deploy an AI inference rig, considering that the necessary components such as the GPU and RAM are ludicrously expensive. However, a developer who’s also a bargain hunter took a more budget-friendly approach by screwing an old Bitcoin mining motherboard onto a plank of wood and populating it with six Intel Arc B580 graphics cards with&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzYklqVVVXUHhBeGdtcnA4TzBsTWZYSDcwYS1RSjJLelNmd25kMzVILXVKbF9sRHBiZ0tER3ZVNDRuaG9PMkp2MC1laDBzRFU?oc=5</id>
     <title type="html">Micron's Operating Profit Is Half Samsung's, but Their Market Caps Nearly Match - 매일경제</title>
@@ -21,7 +47,7 @@
     <category term="google-news:Samsung SK Hynix Micron earnings" />
     <category term="tag:earnings" />
     
-    <content type="html">&lt;p&gt;Micron's Operating Profit Is Half Samsung's, but Their Market Caps Nearly Match 매일경제&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Micron's Operating Profit Is Half Samsung's, but Their Market Caps Nearly Match 매일경제&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.techpowerup.com/356125/oscoo-announces-the-md800-portable-ssd-series</id>
@@ -34,7 +60,7 @@
     <category term="opml" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;Chinese storage brand OSCOO has announced the MD800, a compact portable SSD series. Founded in 2006, the company has designed the drive for high-speed external storage, including ProRes video recording on compatible iPhone Pro and Pro Max models. The MD800 uses a USB 3.2 Gen 2x2 interface with transfer rates of up to 20 Gbps. Its controller will be either a Silicon Motion SM2320 or SM2322, dependi&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Chinese storage brand OSCOO has announced the MD800, a compact portable SSD series. Founded in 2006, the company has designed the drive for high-speed external storage, including ProRes video recording on compatible iPhone Pro and Pro Max models. The MD800 uses a USB 3.2 Gen 2x2 interface with transfer rates of up to 20 Gbps. Its controller will be either a Silicon Motion SM2320 or SM2322, dependi&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiZEFVX3lxTE96U1UzNXRkMHJaTnVaRFBLc25feHlJVi1YR0RtNm9YWUZIV1JVSlU5T0g4QVJOMXVUdDB0TlZKYm0xMjRXQTQ0b09sMjNlUy0wREp5SmZWeWo0QmsyMjRzSGYtTUU?oc=5</id>
@@ -47,7 +73,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;Not DRAM from Samsung or SK hynix... This Is the Memory Used in Today's AI Chips [Tech Talk] 아시아경제&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Not DRAM from Samsung or SK hynix... This Is the Memory Used in Today's AI Chips [Tech Talk] 아시아경제&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMigAFBVV95cUxON0tDbTV6SXA0QThFN2ZUeS1wMGxDbDI5THpQWmF5dXNnOFg2Vl9SQ28wb0tQdnJQdThua2ZmZm40S2duamVOWmk0OE5MTUM5cU45bDRhb1h5cVNySUM0eFU1X3d3NEZXam9vYm8zemx0T3dyVm9XaUZzMnhxSEtBRNIBlAFBVV95cUxNWjV5a3JkalJsNDFFemFfcmtoVkpzNHJNbUFudDJjVnMxNFdadkJVRXVINHFXSkd6YngyMkJDTjBzTG9yX01pSjQzczNyVVI3NGxVVmxGTThGcVpSWDk3NjhGVFN4Z3dWV3lFTHNDVTFtYzAxM3RTY3NnTkJQa2gwY1dzOFFNMHhxdmhXRWJsR21JWllj?oc=5</id>
@@ -86,7 +112,7 @@
     <category term="google-news:semiconductor trade policy" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships Business Upturn&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;EXCLUSIVE INTERVIEW: Military Intervention, the Iran War, Semiconductor Rivalry and India's Expanding Trade Partnerships Business Upturn&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMihwJBVV95cUxQTFNDN1dJcFp6c2pTSjI1Z0dlWDk4SWFCSUJnT0hIdldpTnlVZUlMMTRBUTdoZmtfcnNhZHVBSDlEYmRPSjJnR3BubjgxNXlfT2VWMXJXa04xMk5nLUtXSktwN2tWdlhCYkNtMzhzRVFpakEtNFE2TVRGQ2l1bDQzZl9IbGhOYnRYNy0xUGQ4SU80WUtFR0YxdFpURUJOZjFZX0ZkdzJCRjRmSmJBdkhOMmtoWkh2ZWdDUWV4NThYcXBtVzVacmhBTmpJaWdDeWpKa083X1o2eDhFMmpEZDBnZS1PNzNoVDkwdk5MMkZnRGRRalVGTFA0dzhTdmJDeUF6c1E1T2xGcw?oc=5</id>
@@ -229,7 +255,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;RAM and SSD prices in Egypt and Saudi Arabia: buy now or wait? عرب هاردوير&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;RAM and SSD prices in Egypt and Saudi Arabia: buy now or wait? عرب هاردوير&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjNEdGgzek5EUWs2aEJSWEc5THA3TnVaZVdwaDhFcGRid2gtallYdzFGTW1NSVlEWGZ1Vm1kb0hvYnhWcWtfUHd2ZmlYdXlhMGRuMUswa3dTUkhSX183ZmxlYnhsQ2pSa2loeXdlQ2NxSGp2aG1XbUg3Q18xWkdEdDhhM052Q0h5ZHYtZldpUk80WVYwRVZQT0dqdHJfY01tZWdFYzh1c2t6bnJGMHdQSHB6bzJlWlR5MHNnSEN2Sk5sa25wNWhZLV9jTExaVnpSM3pVSHlfamFVX3FIOFpZ?oc=5</id>
@@ -242,7 +268,7 @@
     <category term="google-news:DRAM prices" />
     <category term="tag:earnings" />
     
-    <content type="html">&lt;p&gt;TrendForce: Three DRAM Makers Expand HBM Capacity; Samsung Could Lead Revenue in 2027 TradingView&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic EARNINGS signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;TrendForce: Three DRAM Makers Expand HBM Capacity; Samsung Could Lead Revenue in 2027 TradingView&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMidkFVX3lxTE04TFZvalhyZExlTDhDSm8yN2hYWUhwV2VycTRZaWdybF9YYmluNU52dW1GZGZpN25CTlRseHdvdWtvckVMMkpnV1dsbjdHWl96Y1FTck9scTNfbng2SlcwSV9ZUHBKMDdZZHJYWGlpQWVtam9mSlE?oc=5</id>
