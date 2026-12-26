@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-26T12:57:39.717Z",
-  "count": 4219,
+  "generatedAt": "2026-12-26T21:46:44.824Z",
+  "count": 4224,
   "stories": [
+    {
+      "slug": "save-400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-c-cb95a8a1",
+      "url": "/stories/save-400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-c-cb95a8a1.html",
+      "title": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+      "tag": "supply",
+      "date": "2026-12-26",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "amd-s-new-ai-gpu-could-finally-challenge-nvidia-s-ma-ba912e52",
+      "url": "/stories/amd-s-new-ai-gpu-could-finally-challenge-nvidia-s-ma-ba912e52.html",
+      "title": "AMD's New AI GPU Could Finally Challenge Nvidia's Market Dominance - NoobFeed",
+      "tag": "demand",
+      "date": "2026-12-26",
+      "score": 7,
+      "pick": false,
+      "source": "NoobFeed",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "should-you-forget-micron-and-buy-this-other-ai-memor-97f4d70f",
+      "url": "/stories/should-you-forget-micron-and-buy-this-other-ai-memor-97f4d70f.html",
+      "title": "Should You Forget Micron and Buy This Other AI Memory Stock Instead? - AOL.com",
+      "tag": "demand",
+      "date": "2026-12-26",
+      "score": 7,
+      "pick": false,
+      "source": "AOL.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "start-your-amd-gaming-build-off-right-by-saving-184-83d139c6",
+      "url": "/stories/start-your-amd-gaming-build-off-right-by-saving-184-83d139c6.html",
+      "title": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+      "tag": "supply",
+      "date": "2026-12-26",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "nvidia-engineer-rejects-free-geforce-gpu-sharing-dri-40798616",
       "url": "/stories/nvidia-engineer-rejects-free-geforce-gpu-sharing-dri-40798616.html",
@@ -23,6 +67,17 @@
       "pick": false,
       "source": "WCCFTech",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "memory-long-term-contracts-stretch-to-7-years-samsun-0170708b",
+      "url": "/stories/memory-long-term-contracts-stretch-to-7-years-samsun-0170708b.html",
+      "title": "Memory Long-Term Contracts Stretch to 7 Years: Samsung, SK Hynix Lock Up 2033 Capacity Early; Micron's Remaining Performance Obligations Hit $172 Billion - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-26",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "micron-s-operating-profit-is-half-samsung-s-but-thei-b5aad099",
