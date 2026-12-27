@@ -5,11 +5,115 @@
   <subtitle>DRAM prices, semiconductor trade, and macroeconomic signals curated by The Ramification Index.</subtitle>
   <link href="https://ram-index.com/feed.xml" rel="self" />
   <link href="https://ram-index.com" />
-  <updated>2026-12-27T05:40:01.117Z</updated>
+  <updated>2026-12-27T13:10:23.342Z</updated>
   <generator>ram-index-feed/2.0 (github-actions)</generator>
   <author><name>Khayyam Wakil / Knowware Institute</name></author>
   <rights>CC BY 4.0 — Knowware Institute</rights>
 
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMikgFBVV95cUxOaG42cTVWMkIxbFhWTFNxZHdTNm5VMFZsWm5IS0cyYlJfbXFVU200dmZybWZvaGVNdmVuVlo5T2haQWVTZUYycUVodm5wdUZPa0FLbmtnTUJBbFR1dU92U2ZOTnNWdzI1UzR3RkR1d3VFa1hxZEZCdUoyQ2JDbVIwc2t4alVpQ3VLRWpTQUJYQXlxdw?oc=5</id>
+    <title type="html">South Korean firm starts making 32GB memory chips for next-gen AI - Interesting Engineering</title>
+    <link href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOaG42cTVWMkIxbFhWTFNxZHdTNm5VMFZsWm5IS0cyYlJfbXFVU200dmZybWZvaGVNdmVuVlo5T2haQWVTZUYycUVodm5wdUZPa0FLbmtnTUJBbFR1dU92U2ZOTnNWdzI1UzR3RkR1d3VFa1hxZEZCdUoyQ2JDbVIwc2t4alVpQ3VLRWpTQUJYQXlxdw?oc=5" />
+    <link rel="related" href="/stories/south-korean-firm-starts-making-32gb-memory-chips-fo-a1d063c7.html" />
+    <updated>2026-12-27T13:01:00.000Z</updated>
+    <author><name>Interesting Engineering</name></author>
+    <summary type="html">South Korean firm starts making 32GB memory chips for next-gen AI Interesting Engineering RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:AI memory bandwidth" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;South Korean firm starts making 32GB memory chips for next-gen AI Interesting Engineering&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas</id>
+    <title type="html">Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs</title>
+    <link href="https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas" />
+    <link rel="related" href="/stories/chinese-minimax-ai-model-designed-a-55nm-ai-accelera-9b8f915c.html" />
+    <updated>2026-12-27T12:40:00.000Z</updated>
+    <author><name>Tom's Hardware</name></author>
+    <summary type="html"> RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.</summary>
+    <category term="opml" />
+    <category term="tag:fab" />
+    
+    <content type="html">&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic FAB signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMitgFBVV95cUxQOE92SUZrVFdra3d1MkxsTzl0NDFsU29uLW8wNUlOajRHNXBjb0lBdEdfc2kyREZjdTBrRmY4MWE4aVE1X1pENndadGV0WTRKNVJHZVlmMmRPOVJmYWF5WG90T0pwa0JRbUlXU3g0ZktVVTFrRjV5Wm1SaWV5WjFoZW5ERU1mazE1ZGtVWXRDeG5SZ1pxMnJwaklXMGtQaFZjZzhXWnktWUo5SndGQkU4RE1hWDJoZw?oc=5</id>
+    <title type="html">SK Hynix (SKHY) Starts HBM4E Chip Production as AI Memory Rivalry with Samsung Heats Up - TipRanks</title>
+    <link href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQOE92SUZrVFdra3d1MkxsTzl0NDFsU29uLW8wNUlOajRHNXBjb0lBdEdfc2kyREZjdTBrRmY4MWE4aVE1X1pENndadGV0WTRKNVJHZVlmMmRPOVJmYWF5WG90T0pwa0JRbUlXU3g0ZktVVTFrRjV5Wm1SaWV5WjFoZW5ERU1mazE1ZGtVWXRDeG5SZ1pxMnJwaklXMGtQaFZjZzhXWnktWUo5SndGQkU4RE1hWDJoZw?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-skhy-starts-hbm4e-chip-production-as-ai-mem-e1d7f358.html" />
+    <updated>2026-12-27T10:09:46.000Z</updated>
+    <author><name>TipRanks</name></author>
+    <summary type="html">SK Hynix (SKHY) Starts HBM4E Chip Production as AI Memory Rivalry with Samsung Heats Up TipRanks RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;SK Hynix (SKHY) Starts HBM4E Chip Production as AI Memory Rivalry with Samsung Heats Up TipRanks&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/</id>
+    <title type="html">SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds &amp; 20% Better Power Efficiency</title>
+    <link href="https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/" />
+    <link rel="related" href="/stories/sk-hynix-s-hbm4e-memory-enters-mass-production-early-239b7705.html" />
+    <updated>2026-12-27T10:00:12.000Z</updated>
+    <author><name>WCCFTech</name></author>
+    <summary type="html">SK hynix has commenced mass production of its HBM4E memory with the first 8-Hi stacks offering 32 GB capacities. SK Hynix's Next-Gen HBM4E Standards Now Being Mass Produced With 8-Hi 32 GB Design First, 12-Hi 48 GB Variant Also Planned Today's surprise announcement comes from SK hynix who have initiated the mass production of their first HBM4E DRAM based on the 6th Gen 10nm &quot;1c&quot; process, a 12nm ba RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.</summary>
+    <category term="opml" />
+    <category term="tag:fab" />
+    
+    <content type="html">&lt;p&gt;SK hynix has commenced mass production of its HBM4E memory with the first 8-Hi stacks offering 32 GB capacities. SK Hynix's Next-Gen HBM4E Standards Now Being Mass Produced With 8-Hi 32 GB Design First, 12-Hi 48 GB Variant Also Planned Today's surprise announcement comes from SK hynix who have initiated the mass production of their first HBM4E DRAM based on the 6th Gen 10nm &quot;1c&quot; process, a 12nm ba&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic FAB signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMihgFBVV95cUxQTmViSm1XQnJRZ1hHR1VfbUNycG1aYTBYdGVCTFNqRGpHREJLaHBZZHRsQ2xiTWtZazJkd3JjUDFwYmtNRWM3Ry11eTU3RGxVQVFUcndKUFc0ZTdGUXlTYWN6cEEwS3h0blRua2I5MXgtbHA5MlRJVjVHbVRJelQzaXQ4bmd3Zw?oc=5</id>
+    <title type="html">SK Hynix is ​​mass-producing the next-generation HBM4E memory chips. - Vietnam.vn</title>
+    <link href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQTmViSm1XQnJRZ1hHR1VfbUNycG1aYTBYdGVCTFNqRGpHREJLaHBZZHRsQ2xiTWtZazJkd3JjUDFwYmtNRWM3Ry11eTU3RGxVQVFUcndKUFc0ZTdGUXlTYWN6cEEwS3h0blRua2I5MXgtbHA5MlRJVjVHbVRJelQzaXQ4bmd3Zw?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-is-mass-producing-the-next-generation-hbm4e-f6ff1a7c.html" />
+    <updated>2026-12-27T08:10:05.000Z</updated>
+    <author><name>Vietnam.vn</name></author>
+    <summary type="html">SK Hynix is ​​mass-producing the next-generation HBM4E memory chips. Vietnam.vn RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;SK Hynix is ​​mass-producing the next-generation HBM4E memory chips. Vietnam.vn&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnFadWhwZFdENkEyUHMzc2tMQkdxOG5xQ1I0ajVtNFRhUlBRbGZTdEoxMmNkMXVPOXNka2xxQ1RKVW80TEY5ZExTYWdxNjlReFZEblZIX3lNNnQycjBhd19WcHZYd1VGOHhtLUI1cTI3cEY4N29HVE1PbXdnNklMTGVORU8xQmprZm5DTA?oc=5</id>
+    <title type="html">SK hynix Begins Mass Production of HBM4E AI Memory - The Defiant</title>
+    <link href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnFadWhwZFdENkEyUHMzc2tMQkdxOG5xQ1I0ajVtNFRhUlBRbGZTdEoxMmNkMXVPOXNka2xxQ1RKVW80TEY5ZExTYWdxNjlReFZEblZIX3lNNnQycjBhd19WcHZYd1VGOHhtLUI1cTI3cEY4N29HVE1PbXdnNklMTGVORU8xQmprZm5DTA?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-begins-mass-production-of-hbm4e-ai-memory-t-8334158d.html" />
+    <updated>2026-12-27T07:11:08.000Z</updated>
+    <author><name>The Defiant</name></author>
+    <summary type="html">SK hynix Begins Mass Production of HBM4E AI Memory The Defiant RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.</summary>
+    <category term="google-news:AI memory bandwidth" />
+    <category term="tag:demand" />
+    
+    <content type="html">&lt;p&gt;SK hynix Begins Mass Production of HBM4E AI Memory The Defiant&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2xGcGZwdW1qMDgwQW9hYzlJSDMyYzM0amZaWUluX3Q3Y1ZkSFVSakdHZVlNb2NnUEl3YkNkS0x4OXEtZTlfYW9LNDlpeFFpaWdPbGhzTHViNThZRzVTMXNKcGgwdkVSMjYzS1RYVWxJVU8wQld6b0ZySzE2djBJV0tNQjZmVGRhVlpsTlJOZmJVbEFaT1RZenJR?oc=5</id>
+    <title type="html">SK hynix begins HBM4E mass production - Korea JoongAng Daily</title>
+    <link href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2xGcGZwdW1qMDgwQW9hYzlJSDMyYzM0amZaWUluX3Q3Y1ZkSFVSakdHZVlNb2NnUEl3YkNkS0x4OXEtZTlfYW9LNDlpeFFpaWdPbGhzTHViNThZRzVTMXNKcGgwdkVSMjYzS1RYVWxJVU8wQld6b0ZySzE2djBJV0tNQjZmVGRhVlpsTlJOZmJVbEFaT1RZenJR?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-begins-hbm4e-mass-production-korea-joongang-de69cad7.html" />
+    <updated>2026-12-27T06:56:41.000Z</updated>
+    <author><name>Korea JoongAng Daily</name></author>
+    <summary type="html">SK hynix begins HBM4E mass production Korea JoongAng Daily RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:HBM memory chip" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;SK hynix begins HBM4E mass production Korea JoongAng Daily&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMidkFVX3lxTE5vQmhBaTRTeFViNXRWYkd3Nmo4bkFONHhHWjh4MVdlNjkxazRmbVpFbVFla3Zndy13VjlJY3FzTFZiM3B1bl9PY1NFSV9xSmtCUTV6SUlya29qTzdkUHhQUlVNYm9oME1JLXgzWnI2ZXdFazNPMlE?oc=5</id>
+    <title type="html">SK Hynix Starts Mass Production of HBM4E Ahead of Schedule; Memory Price Rally May Extend to 2028 - BigGo Finance</title>
+    <link href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5vQmhBaTRTeFViNXRWYkd3Nmo4bkFONHhHWjh4MVdlNjkxazRmbVpFbVFla3Zndy13VjlJY3FzTFZiM3B1bl9PY1NFSV9xSmtCUTV6SUlya29qTzdkUHhQUlVNYm9oME1JLXgzWnI2ZXdFazNPMlE?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-starts-mass-production-of-hbm4e-ahead-of-sc-58bdfac8.html" />
+    <updated>2026-12-27T06:05:00.000Z</updated>
+    <author><name>BigGo Finance</name></author>
+    <summary type="html">SK Hynix Starts Mass Production of HBM4E Ahead of Schedule; Memory Price Rally May Extend to 2028 BigGo Finance RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;SK Hynix Starts Mass Production of HBM4E Ahead of Schedule; Memory Price Rally May Extend to 2028 BigGo Finance&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nNTBjNVNTa296NkdCUU1uYWxITDltMVhkeG02NkZ4SHJkVlpzeG5hZFR5X1EwVzhFRjBIM3Jpa2RBM0RFc0FxMHhhQkdvVm1QV2NjaEhlRQ?oc=5</id>
     <title type="html">SK hynix starts HBM4E mass production early in race with Samsung - The Korea Herald</title>
@@ -21,7 +125,20 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;SK hynix starts HBM4E mass production early in race with Samsung The Korea Herald&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK hynix starts HBM4E mass production early in race with Samsung The Korea Herald&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0RGMjdhLTVnYzZETzdZZE1aeVFERU1HWGFTeWY1RkV1bFE0cldTaXE2ZjJqUWJMRmdzRmpzck4xdUFqOEtrVUc2MjFXNXNYMEJMNGdPOHhiYzVWR2tMa3BlY1ktRWRZOXk1S29fR3pWUzZoZENYdkRfMUN0bXl5YlB3NTVweVEy?oc=5</id>
+    <title type="html">SK Hynix Starts Mass Production of 7th-Gen HBM4E - 조선일보</title>
+    <link href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0RGMjdhLTVnYzZETzdZZE1aeVFERU1HWGFTeWY1RkV1bFE0cldTaXE2ZjJqUWJMRmdzRmpzck4xdUFqOEtrVUc2MjFXNXNYMEJMNGdPOHhiYzVWR2tMa3BlY1ktRWRZOXk1S29fR3pWUzZoZENYdkRfMUN0bXl5YlB3NTVweVEy?oc=5" />
+    <link rel="related" href="/stories/sk-hynix-starts-mass-production-of-7th-gen-hbm4e-b001e51a.html" />
+    <updated>2026-12-27T05:14:20.000Z</updated>
+    <author><name>조선일보</name></author>
+    <summary type="html">SK Hynix Starts Mass Production of 7th-Gen HBM4E 조선일보 RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.</summary>
+    <category term="google-news:DRAM prices" />
+    <category term="tag:supply" />
+    
+    <content type="html">&lt;p&gt;SK Hynix Starts Mass Production of 7th-Gen HBM4E 조선일보&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkRScl9TMHJWWHA2S2FLR2IwT0VvOVMwemptRkdvSkltbEt1emg5bUZuM0NTbUhnbTZrOEhuUXduTVB5RFZpbE52X0VpVmlCNjRYUnQzQjl5Vzh6X1NDbk1ZY0xIaVljaDczeGhxQjNMbEVPZEotQ0xfU0xESTFyMTRvZjIxejRlSTVFLVRHRGZ1M1lfWVc1RWhzcnBKbEtRcUhaUkFYdGN3OVJFV2VJRjZpZ2k3a0NRaXd6UA?oc=5</id>
@@ -34,7 +151,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;SK hynix starts producing next-generation AI memory ahead of Samsung’s stated schedule Superpower Daily&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK hynix starts producing next-generation AI memory ahead of Samsung’s stated schedule Superpower Daily&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMisAJBVV95cUxOQVZSMTRTMFo2cmZXci03Wjh1eURfSkJzTG95alYzbFhHeWFpdUN0NGI5VlZYYW5zNjVEMHFLbmgwc3FYZzRPTklBZ0Q2S1lTNFoxLXpucVJMRHhLa0IzcFloSldKTHl4aFN4cFZLQXVVbHJlUjRSSWhLQkl1NldEdHItckczOXpVU25XYXJfMDFTZDl6SmU4eEVQSnlsWEpUaWY4YnZnLWV1T2w4TFFpbU5tdWJVTmN4V2plVnhsaEp6c3hNQi12QUdDb2pYeFk3RGVQREpKbC1PYzljcG9kQ0lhSHNnNVUxX1lFbkJQTTF5RUlkV2hGc1BPNVZrOUxMUTB6ekd0WnhFMkNsSG8xMlpDdURkRkpWejFPSWRKZXlKYmZGUzdabTJQelE0a0h1?oc=5</id>
@@ -47,7 +164,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:demand" />
     
-    <content type="html">&lt;p&gt;SK Hynix Ramps Up Next-Generation AI Memory Chip Production BusinessToday Malaysia&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Deterministic DEMAND signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK Hynix Ramps Up Next-Generation AI Memory Chip Production BusinessToday Malaysia&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 7/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5</id>
@@ -60,7 +177,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Nikkei Asia&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Nikkei Asia&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BaFJaWVNQQ0M3ZzR2aUFrNWpseVZlZmdQQnBKQ2J3SExtQmo3aE5fd3JOSGtneWEtaGZWNmMyUUNldm4wSFFISERVM0FLTHRKNTVra21fRzNGUFk?oc=5</id>
@@ -73,7 +190,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;SK hynix starts HBM4E production as lead narrows Aju Press&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK hynix starts HBM4E production as lead narrows Aju Press&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMUdmNnFyZDFSSEZZN0NBZ0x5Z2ZuemFNcGg1TzJsZ2hQcmpzZGpjaHZ0czRpa3NvSHJtNW51aEg1QzBvRHNBS200YmJRcUFYbE9lWnowWENYWE5FUFlDdFc3azBnX0kxYXJiT0x5WUw2X2U0ajVkNVRB?oc=5</id>
@@ -86,7 +203,7 @@
     <category term="google-news:HBM memory chip" />
     <category term="tag:supply" />
     
-    <content type="html">&lt;p&gt;SK Hynix starts HBM4E chip production as Samsung rivalry intensifies AOL.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Deterministic SUPPLY signal from curated sources&lt;/em&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;SK Hynix starts HBM4E chip production as Samsung rivalry intensifies AOL.com&lt;/p&gt;&lt;p&gt;&lt;em&gt;RI implication: Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Signal score: 8/10 — Existing feed item&lt;/em&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k</id>

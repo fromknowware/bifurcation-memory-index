@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2026-12-27T05:40:04.141Z",
-  "count": 4230,
+  "generatedAt": "2026-12-27T13:10:27.178Z",
+  "count": 4239,
   "stories": [
+    {
+      "slug": "south-korean-firm-starts-making-32gb-memory-chips-fo-a1d063c7",
+      "url": "/stories/south-korean-firm-starts-making-32gb-memory-chips-fo-a1d063c7.html",
+      "title": "South Korean firm starts making 32GB memory chips for next-gen AI - Interesting Engineering",
+      "tag": "demand",
+      "date": "2026-12-27",
+      "score": 7,
+      "pick": false,
+      "source": "Interesting Engineering",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "chinese-minimax-ai-model-designed-a-55nm-ai-accelera-9b8f915c",
+      "url": "/stories/chinese-minimax-ai-model-designed-a-55nm-ai-accelera-9b8f915c.html",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+      "tag": "fab",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "sk-hynix-skhy-starts-hbm4e-chip-production-as-ai-mem-e1d7f358",
+      "url": "/stories/sk-hynix-skhy-starts-hbm4e-chip-production-as-ai-mem-e1d7f358.html",
+      "title": "SK Hynix (SKHY) Starts HBM4E Chip Production as AI Memory Rivalry with Samsung Heats Up - TipRanks",
+      "tag": "demand",
+      "date": "2026-12-27",
+      "score": 7,
+      "pick": false,
+      "source": "TipRanks",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-s-hbm4e-memory-enters-mass-production-early-239b7705",
+      "url": "/stories/sk-hynix-s-hbm4e-memory-enters-mass-production-early-239b7705.html",
+      "title": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency",
+      "tag": "fab",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "sk-hynix-is-mass-producing-the-next-generation-hbm4e-f6ff1a7c",
+      "url": "/stories/sk-hynix-is-mass-producing-the-next-generation-hbm4e-f6ff1a7c.html",
+      "title": "SK Hynix is ​​mass-producing the next-generation HBM4E memory chips. - Vietnam.vn",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "Vietnam.vn",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-begins-mass-production-of-hbm4e-ai-memory-t-8334158d",
+      "url": "/stories/sk-hynix-begins-mass-production-of-hbm4e-ai-memory-t-8334158d.html",
+      "title": "SK hynix Begins Mass Production of HBM4E AI Memory - The Defiant",
+      "tag": "demand",
+      "date": "2026-12-27",
+      "score": 7,
+      "pick": false,
+      "source": "The Defiant",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-begins-hbm4e-mass-production-korea-joongang-de69cad7",
+      "url": "/stories/sk-hynix-begins-hbm4e-mass-production-korea-joongang-de69cad7.html",
+      "title": "SK hynix begins HBM4E mass production - Korea JoongAng Daily",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "Korea JoongAng Daily",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-starts-mass-production-of-hbm4e-ahead-of-sc-58bdfac8",
+      "url": "/stories/sk-hynix-starts-mass-production-of-hbm4e-ahead-of-sc-58bdfac8.html",
+      "title": "SK Hynix Starts Mass Production of HBM4E Ahead of Schedule; Memory Price Rally May Extend to 2028 - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "sk-hynix-starts-hbm4e-mass-production-early-in-race-82353b7c",
       "url": "/stories/sk-hynix-starts-hbm4e-mass-production-early-in-race-82353b7c.html",
@@ -11,6 +99,17 @@
       "score": 8,
       "pick": false,
       "source": "The Korea Herald",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-starts-mass-production-of-7th-gen-hbm4e-b001e51a",
+      "url": "/stories/sk-hynix-starts-mass-production-of-7th-gen-hbm4e-b001e51a.html",
+      "title": "SK Hynix Starts Mass Production of 7th-Gen HBM4E - 조선일보",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "조선일보",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
