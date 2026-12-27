@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-26T21:46:44.824Z",
-  "count": 4224,
+  "generatedAt": "2026-12-27T05:40:04.141Z",
+  "count": 4230,
   "stories": [
+    {
+      "slug": "sk-hynix-starts-hbm4e-mass-production-early-in-race-82353b7c",
+      "url": "/stories/sk-hynix-starts-hbm4e-mass-production-early-in-race-82353b7c.html",
+      "title": "SK hynix starts HBM4E mass production early in race with Samsung - The Korea Herald",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "The Korea Herald",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-starts-producing-next-generation-ai-memory-70444b3f",
+      "url": "/stories/sk-hynix-starts-producing-next-generation-ai-memory-70444b3f.html",
+      "title": "SK hynix starts producing next-generation AI memory ahead of Samsung’s stated schedule - Superpower Daily",
+      "tag": "demand",
+      "date": "2026-12-27",
+      "score": 7,
+      "pick": false,
+      "source": "Superpower Daily",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-ramps-up-next-generation-ai-memory-chip-pro-4c9802d6",
+      "url": "/stories/sk-hynix-ramps-up-next-generation-ai-memory-chip-pro-4c9802d6.html",
+      "title": "SK Hynix Ramps Up Next-Generation AI Memory Chip Production - BusinessToday Malaysia",
+      "tag": "demand",
+      "date": "2026-12-27",
+      "score": 7,
+      "pick": false,
+      "source": "BusinessToday Malaysia",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-starts-hbm4e-chip-production-as-samsung-riv-8339afff",
+      "url": "/stories/sk-hynix-starts-hbm4e-chip-production-as-samsung-riv-8339afff.html",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "Nikkei Asia",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-starts-hbm4e-production-as-lead-narrows-aju-fc7eae30",
+      "url": "/stories/sk-hynix-starts-hbm4e-production-as-lead-narrows-aju-fc7eae30.html",
+      "title": "SK hynix starts HBM4E production as lead narrows - Aju Press",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "Aju Press",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-starts-hbm4e-chip-production-as-samsung-riv-a299b145",
+      "url": "/stories/sk-hynix-starts-hbm4e-chip-production-as-samsung-riv-a299b145.html",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - AOL.com",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "AOL.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "save-400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-c-cb95a8a1",
       "url": "/stories/save-400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-c-cb95a8a1.html",
