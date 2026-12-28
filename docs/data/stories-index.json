@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-27T22:14:03.315Z",
-  "count": 4249,
+  "generatedAt": "2026-12-28T06:20:34.878Z",
+  "count": 4257,
   "stories": [
+    {
+      "slug": "samsung-electronics-co-ltd-44-profit-margin-even-if-144aff8e",
+      "url": "/stories/samsung-electronics-co-ltd-44-profit-margin-even-if-144aff8e.html",
+      "title": "“Samsung Electronics Co., Ltd.: 44% Profit Margin Even if DRAM Prices Plunge 70%” ... Robots Are Key to Hyundai Motor Company's Ability to Overcome Q4 Shock [Stocktopia] - 파이낸셜뉴스",
+      "tag": "supply",
+      "date": "2026-12-28",
+      "score": 8,
+      "pick": false,
+      "source": "파이낸셜뉴스",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-s-next-gen-eight-layer-hbm4e-memory-chip-en-a3a40381",
+      "url": "/stories/sk-hynix-s-next-gen-eight-layer-hbm4e-memory-chip-en-a3a40381.html",
+      "title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production - SiliconANGLE",
+      "tag": "supply",
+      "date": "2026-12-28",
+      "score": 8,
+      "pick": false,
+      "source": "SiliconANGLE",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "skhy-stock-in-focus-south-korean-giant-starts-mass-p-c06cf49a",
+      "url": "/stories/skhy-stock-in-focus-south-korean-giant-starts-mass-p-c06cf49a.html",
+      "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule - TradingView",
+      "tag": "supply",
+      "date": "2026-12-28",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-starts-mass-production-of-next-generation-h-67ec26c4",
+      "url": "/stories/sk-hynix-starts-mass-production-of-next-generation-h-67ec26c4.html",
+      "title": "SK Hynix Starts Mass Production of Next-Generation High-Bandwidth Memory Ahead of Schedule - TradingKey",
+      "tag": "demand",
+      "date": "2026-12-28",
+      "score": 7,
+      "pick": false,
+      "source": "TradingKey",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "samsung-reportedly-targets-us-435-billion-operating-badf0704",
+      "url": "/stories/samsung-reportedly-targets-us-435-billion-operating-badf0704.html",
+      "title": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices - digitimes",
+      "tag": "earnings",
+      "date": "2026-12-28",
+      "score": 7,
+      "pick": false,
+      "source": "digitimes",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "sk-hynix-starts-smaller-hbm-production-that-could-ai-52a305d6",
+      "url": "/stories/sk-hynix-starts-smaller-hbm-production-that-could-ai-52a305d6.html",
+      "title": "SK hynix Starts Smaller HBM Production That Could Aid Nvidia in 2027 - TradingView",
+      "tag": "demand",
+      "date": "2026-12-27",
+      "score": 7,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "hana-securities-sees-stable-sk-hynix-prices-despite-44632051",
+      "url": "/stories/hana-securities-sees-stable-sk-hynix-prices-despite-44632051.html",
+      "title": "Hana Securities sees stable SK hynix prices despite weaker shipments - Chosunbiz",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "Chosunbiz",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "huawei-s-patent-reveals-a-backup-plan-to-circumvent-1e66d074",
       "url": "/stories/huawei-s-patent-reveals-a-backup-plan-to-circumvent-1e66d074.html",
@@ -55,6 +132,17 @@
       "score": 8,
       "pick": false,
       "source": "Latin Times",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-starts-hbm4e-chip-production-as-samsung-riv-a7a3b438",
+      "url": "/stories/sk-hynix-starts-hbm4e-chip-production-as-samsung-riv-a7a3b438.html",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - The Economic Times",
+      "tag": "supply",
+      "date": "2026-12-27",
+      "score": 8,
+      "pick": false,
+      "source": "The Economic Times",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
