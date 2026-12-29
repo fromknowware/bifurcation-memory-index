@@ -1,7 +1,183 @@
 {
-  "generatedAt": "2026-12-28T22:24:00.763Z",
-  "count": 4291,
+  "generatedAt": "2026-12-29T07:00:32.429Z",
+  "count": 4309,
   "stories": [
+    {
+      "slug": "automotive-grade-memory-prices-continue-to-rise-how-a131b841",
+      "url": "/stories/automotive-grade-memory-prices-continue-to-rise-how-a131b841.html",
+      "title": "Automotive-Grade Memory Prices Continue to Rise: How Will Automakers Respond? - Gasgoo",
+      "tag": "supply",
+      "date": "2026-12-29",
+      "score": 8,
+      "pick": false,
+      "source": "Gasgoo",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "moore-threads-launches-china-s-fastest-gaming-gpu-mt-42a57b54",
+      "url": "/stories/moore-threads-launches-china-s-fastest-gaming-gpu-mt-42a57b54.html",
+      "title": "Moore Threads Launches China’s Fastest Gaming GPU, MTT S180: 96 GB Memory, 7x Faster Than RTX 5090 In Local AI, & Rocks MTAGR Upscaling With Frame-Gen That Surpasses DLSS In Quality",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "ai-chip-memory-demand-to-surge-35-fold-shifting-hbm-fe6f1c98",
+      "url": "/stories/ai-chip-memory-demand-to-surge-35-fold-shifting-hbm-fe6f1c98.html",
+      "title": "AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - Seoul Economic Daily",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "Seoul Economic Daily",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "this-memory-underdog-has-crushed-mu-wdc-dram-in-2026-ae4050ee",
+      "url": "/stories/this-memory-underdog-has-crushed-mu-wdc-dram-in-2026-ae4050ee.html",
+      "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside - TradingView",
+      "tag": "supply",
+      "date": "2026-12-29",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "google-could-match-nvidia-in-ai-chip-shipments-by-20-4aff27ba",
+      "url": "/stories/google-could-match-nvidia-in-ai-chip-shipments-by-20-4aff27ba.html",
+      "title": "Google Could Match Nvidia in AI Chip Shipments by 2027, Fueling a High-Bandwidth Memory Crunch - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "samsung-and-sk-hynix-hbm-race-set-to-expand-from-spe-c517fe0e",
+      "url": "/stories/samsung-and-sk-hynix-hbm-race-set-to-expand-from-spe-c517fe0e.html",
+      "title": "Samsung and SK hynix HBM race set to expand from speed to capacity - Chosunbiz",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "Chosunbiz",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-starts-mass-production-of-8-high-hbm4e-a931b662",
+      "url": "/stories/sk-hynix-starts-mass-production-of-8-high-hbm4e-a931b662.html",
+      "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+      "tag": "supply",
+      "date": "2026-12-29",
+      "score": 8,
+      "pick": false,
+      "source": "ServeTheHome",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-reportedly-plans-to-launch-next-generation-45e49cac",
+      "url": "/stories/sk-hynix-reportedly-plans-to-launch-next-generation-45e49cac.html",
+      "title": "SK Hynix Reportedly Plans to Launch Next-Generation AI Memory Samples in 2027 - TradingKey",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "TradingKey",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "sk-hynix-plans-to-unveil-next-generation-ai-memory-s-5817159d",
+      "url": "/stories/sk-hynix-plans-to-unveil-next-generation-ai-memory-s-5817159d.html",
+      "title": "SK Hynix Plans to Unveil Next-Generation AI Memory Samples in 2027 - TradingKey",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "TradingKey",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "hyperaccel-bertha-500-ai-inference-chip-claims-2x-nv-5791ce12",
+      "url": "/stories/hyperaccel-bertha-500-ai-inference-chip-claims-2x-nv-5791ce12.html",
+      "title": "HyperAccel Bertha 500 AI Inference Chip Claims 2x Nvidia H100 Speed on One-Sixth Memory Bandwidth - Tech Times",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "Tech Times",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "pressure-for-micron-and-sk-hynix-but-a-boon-for-appl-c0b4f87f",
+      "url": "/stories/pressure-for-micron-and-sk-hynix-but-a-boon-for-appl-c0b4f87f.html",
+      "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist - TradingView",
+      "tag": "supply",
+      "date": "2026-12-29",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-mass-produces-hbm4e-ai-memory-putting-small-d06a4cfd",
+      "url": "/stories/sk-hynix-mass-produces-hbm4e-ai-memory-putting-small-d06a4cfd.html",
+      "title": "SK hynix Mass-Produces HBM4E AI Memory, Putting Smaller 32GB Stack First - Tech Times",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "Tech Times",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "china-s-answer-to-hbm-shortage-chip-that-stacks-its-e96d538b",
+      "url": "/stories/china-s-answer-to-hbm-shortage-chip-that-stacks-its-e96d538b.html",
+      "title": "China's answer to HBM shortage—chip that stacks its own memory - digitimes",
+      "tag": "demand",
+      "date": "2026-12-29",
+      "score": 7,
+      "pick": false,
+      "source": "digitimes",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "samsung-electronics-co-ltd-to-shift-60-70-of-dram-to-67e4087c",
+      "url": "/stories/samsung-electronics-co-ltd-to-shift-60-70-of-dram-to-67e4087c.html",
+      "title": "“Samsung Electronics Co., Ltd. to Shift 60–70% of DRAM to Long-Term Contracts in Second Half of Next Year” — iM Securities - 파이낸셜뉴스",
+      "tag": "supply",
+      "date": "2026-12-28",
+      "score": 8,
+      "pick": false,
+      "source": "파이낸셜뉴스",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "philadelphia-semiconductor-index-valuation-halved-ti-e2a118af",
+      "url": "/stories/philadelphia-semiconductor-index-valuation-halved-ti-e2a118af.html",
+      "title": "Philadelphia Semiconductor Index Valuation Halved—Time to Turn Bullish? WTS Flags Major DRAM Shortage in 2027, Chip Stocks Await Re-rating - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-28",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "intel-xe4-druid-graphics-may-not-reach-consumer-chip-99dd68b4",
+      "url": "/stories/intel-xe4-druid-graphics-may-not-reach-consumer-chip-99dd68b4.html",
+      "title": "Intel Xe4 \"Druid\" Graphics May Not Reach Consumer Chips This Decade, Says Leaker",
+      "tag": "supply",
+      "date": "2026-12-28",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "variable-granularity-hbm-for-more-efficient-llm-deco-d6172c5c",
       "url": "/stories/variable-granularity-hbm-for-more-efficient-llm-deco-d6172c5c.html",
@@ -44,6 +220,17 @@
       "score": 7,
       "pick": false,
       "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "opinion-sk-hynix-drops-to-37-hbm-share-in-2027-samsu-cb1bf3a3",
+      "url": "/stories/opinion-sk-hynix-drops-to-37-hbm-share-in-2027-samsu-cb1bf3a3.html",
+      "title": "Opinion: SK Hynix Drops to 37% HBM Share in 2027, Samsung to 40%, per Counterpoint. Its Head Start Isn’t Enough - TIKR.com",
+      "tag": "demand",
+      "date": "2026-12-28",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
@@ -100,6 +287,17 @@
       "pick": false,
       "source": "Tom's Hardware",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "counterpoint-s-2027-hbm-forecast-moves-9-points-from-1448f357",
+      "url": "/stories/counterpoint-s-2027-hbm-forecast-moves-9-points-from-1448f357.html",
+      "title": "Counterpoint’s 2027 HBM Forecast Moves 9 Points From SK Hynix to Samsung. Micron’s Slice Comes Through Untouched - TIKR.com",
+      "tag": "demand",
+      "date": "2026-12-28",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
       "slug": "sk-hynix-falls-4-despite-starting-mass-production-of-19da98dc",
