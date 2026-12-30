@@ -1,7 +1,205 @@
 {
-  "generatedAt": "2026-12-30T14:24:22.714Z",
-  "count": 4383,
+  "generatedAt": "2026-12-30T23:36:38.087Z",
+  "count": 4404,
   "stories": [
+    {
+      "slug": "ssd-memory-prices-to-drop-in-early-2027-as-dram-grow-1bef36cd",
+      "url": "/stories/ssd-memory-prices-to-drop-in-early-2027-as-dram-grow-1bef36cd.html",
+      "title": "SSD memory prices to drop in early 2027 as DRAM growth slows - UkrMedia News",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "UkrMedia News",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "trendforce-sees-dram-prices-rising-up-to-8-what-it-m-d4ed6c8f",
+      "url": "/stories/trendforce-sees-dram-prices-rising-up-to-8-what-it-m-d4ed6c8f.html",
+      "title": "TrendForce Sees DRAM Prices Rising Up to 8%. What It Means for Micron Stock - TradingView",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nand-prices-to-swing-to-3-8-decline-in-q1-next-year-2c0ad578",
+      "url": "/stories/nand-prices-to-swing-to-3-8-decline-in-q1-next-year-2c0ad578.html",
+      "title": "NAND Prices to Swing to 3-8% Decline in Q1 Next Year; DRAM to Rise 3-8% — Diverging Fortunes - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "samsung-sk-hynix-stocks-sink-34-and-37-in-fourth-qua-18d72dcf",
+      "url": "/stories/samsung-sk-hynix-stocks-sink-34-and-37-in-fourth-qua-18d72dcf.html",
+      "title": "Samsung, SK Hynix Stocks Sink 34% and 37% in Fourth Quarter as Analysts Forecast Memory Price Peak - Tech Times",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "Tech Times",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "i-snapped-up-samsung-electronics-and-sk-hynix-what-s-ad909cbe",
+      "url": "/stories/i-snapped-up-samsung-electronics-and-sk-hynix-what-s-ad909cbe.html",
+      "title": "“I Snapped Up Samsung Electronics and SK Hynix—What Should I Do?”; NAND Prices Forecast to Fall in Q1 Next Year - 매일경제",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "매일경제",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-said-to-accept-30-mobile-dram-price-hike-from-f3df74ac",
+      "url": "/stories/apple-said-to-accept-30-mobile-dram-price-hike-from-f3df74ac.html",
+      "title": "Apple Said to Accept 30% Mobile DRAM Price Hike From Samsung as AI Demand Tightens Supply - BigGo Finance",
+      "tag": "demand",
+      "date": "2026-12-30",
+      "score": 7,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "goldman-sachs-asset-management-cuts-memory-exposure-849a4253",
+      "url": "/stories/goldman-sachs-asset-management-cuts-memory-exposure-849a4253.html",
+      "title": "Goldman Sachs Asset Management Cuts Memory Exposure for 2027 While Research Desk Upgrades Micron to Buy - BigGo Finance",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "goldman-is-cutting-memory-stocks-with-one-hand-and-c-21b0e368",
+      "url": "/stories/goldman-is-cutting-memory-stocks-with-one-hand-and-c-21b0e368.html",
+      "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other - The Globe and Mail",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "The Globe and Mail",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "chinese-chip-smuggler-builds-legitimate-data-center-313a1c9b",
+      "url": "/stories/chinese-chip-smuggler-builds-legitimate-data-center-313a1c9b.html",
+      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "tag": "demand",
+      "date": "2026-12-30",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "ram-prices-might-finally-stop-climbing-as-pc-makers-936d96c5",
+      "url": "/stories/ram-prices-might-finally-stop-climbing-as-pc-makers-936d96c5.html",
+      "title": "RAM prices might finally stop climbing as PC makers pivot from AI to value - Yahoo Tech",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "Yahoo Tech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "cxmt-decision-could-eventually-impact-ddr5-ram-price-27b1633d",
+      "url": "/stories/cxmt-decision-could-eventually-impact-ddr5-ram-price-27b1633d.html",
+      "title": "CXMT Decision Could Eventually Impact DDR5 RAM Prices - NoobFeed",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "NoobFeed",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-vs-sandisk-which-memory-stock-is-the-better-bf842b51",
+      "url": "/stories/sk-hynix-vs-sandisk-which-memory-stock-is-the-better-bf842b51.html",
+      "title": "SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now? - TradingView",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review-7c91c888",
+      "url": "/stories/wavlink-wl-utd62m-15-port-thunderbolt-5-dock-review-7c91c888.html",
+      "title": "Wavlink WL-UTD62M 15-port Thunderbolt 5 dock review: Delivering an internal M.2 SSD slot and support for up to four 4K monitors",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "playstation-6-chip-reportedly-hits-b0-revision-in-am-f074ac4a",
+      "url": "/stories/playstation-6-chip-reportedly-hits-b0-revision-in-am-f074ac4a.html",
+      "title": "PlayStation 6 Chip Reportedly Hits B0 Revision in AMD’s RDNA 5 Drivers, the Major Step That Usually Follows the First Physical Version",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "handheld-enthusiast-taps-the-npu-for-frame-generatio-955520d0",
+      "url": "/stories/handheld-enthusiast-taps-the-npu-for-frame-generatio-955520d0.html",
+      "title": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sandisk-rising-dram-costs-are-less-of-a-threat-than-56c1439c",
+      "url": "/stories/sandisk-rising-dram-costs-are-less-of-a-threat-than-56c1439c.html",
+      "title": "Sandisk: Rising DRAM Costs Are Less Of A Threat Than Falling NAND Prices (SNDK) - Seeking Alpha",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "Seeking Alpha",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-7-3f6a88a5",
+      "url": "/stories/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-7-3f6a88a5.html",
+      "title": "NVIDIA GPU Unlocking Craze Continues: GTX 1650 Gets 71% More CUDA Cores, RTX 4050 Laptop GPU Doubles AI Compute Throughput",
+      "tag": "demand",
+      "date": "2026-12-30",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "jim-cramer-many-think-dram-prices-are-peaking-micron-4e5e9dd5",
+      "url": "/stories/jim-cramer-many-think-dram-prices-are-peaking-micron-4e5e9dd5.html",
+      "title": "Jim Cramer: “Many Think” DRAM Prices “Are Peaking.” Micron’s Long-Term Contracts Have to Stop Another 2023 - TIKR.com",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "when-will-the-memory-shortage-end-what-the-major-for-d51cfd66",
       "url": "/stories/when-will-the-memory-shortage-end-what-the-major-for-d51cfd66.html",
@@ -80,6 +278,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "micron-stock-forecast-mu-loses-774-99-as-dram-price-3bf711bd",
+      "url": "/stories/micron-stock-forecast-mu-loses-774-99-as-dram-price-3bf711bd.html",
+      "title": "Micron Stock Forecast: MU Loses $774.99 as DRAM Price Gains Slow - TradingKey",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "TradingKey",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "trendforce-dram-price-hikes-slow-in-q1-2027-as-ssd-p-418a91bb",
       "url": "/stories/trendforce-dram-price-hikes-slow-in-q1-2027-as-ssd-p-418a91bb.html",
       "title": "TrendForce: DRAM price hikes slow in Q1 2027 as SSD prices fall - ShiftDelete.Net",
@@ -113,6 +322,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "jim-cramer-many-think-dram-prices-are-peaking-micron-9337813d",
+      "url": "/stories/jim-cramer-many-think-dram-prices-are-peaking-micron-9337813d.html",
+      "title": "Jim Cramer: “Many Think” DRAM Prices “Are Peaking.” Micron’s Long-Term Contracts Have to Stop Another 2023 - Yahoo Finance",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "Yahoo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "tsmc-displays-what-foundry-domination-looks-like-res-7446a96a",
       "url": "/stories/tsmc-displays-what-foundry-domination-looks-like-res-7446a96a.html",
       "title": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026",
@@ -122,6 +342,17 @@
       "pick": false,
       "source": "WCCFTech",
       "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "apple-set-to-pay-samsung-30-more-for-dram-here-s-why-0bfd70d9",
+      "url": "/stories/apple-set-to-pay-samsung-30-more-for-dram-here-s-why-0bfd70d9.html",
+      "title": "Apple set to pay Samsung 30% more for DRAM: here's why - Invezz",
+      "tag": "supply",
+      "date": "2026-12-30",
+      "score": 8,
+      "pick": false,
+      "source": "Invezz",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
       "slug": "nvidia-patents-ai-controlled-swiveling-coolant-nozzl-758d15cc",
