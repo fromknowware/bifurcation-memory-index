@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-30T23:36:38.087Z",
-  "count": 4404,
+  "generatedAt": "2026-12-31T06:14:12.465Z",
+  "count": 4412,
   "stories": [
+    {
+      "slug": "trendforce-sees-slower-dram-price-gains-and-cheaper-42147203",
+      "url": "/stories/trendforce-sees-slower-dram-price-gains-and-cheaper-42147203.html",
+      "title": "TrendForce sees slower DRAM price gains and cheaper NAND flash in Q1 - Inven Global",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "Inven Global",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-accepts-samsung-electronics-30-mobile-dram-pri-8a45d3a3",
+      "url": "/stories/apple-accepts-samsung-electronics-30-mobile-dram-pri-8a45d3a3.html",
+      "title": "Apple Accepts Samsung Electronics' 30% Mobile DRAM Price Hike Next Yr; SK Hynix Also Plans Price Increase: Wire - AASTOCKS.com",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "AASTOCKS.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-accepts-samsung-electronics-30-mobile-dram-pri-092e3ca2",
+      "url": "/stories/apple-accepts-samsung-electronics-30-mobile-dram-pri-092e3ca2.html",
+      "title": "Apple Accepts Samsung Electronics' 30% Mobile DRAM Price Hike Next Yr; SK Hynix Also Plans Price Increase: Wire - AASTOCKS.com",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "AASTOCKS.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "chamath-palihapitiya-crowns-micron-samsung-and-sk-hy-677db733",
+      "url": "/stories/chamath-palihapitiya-crowns-micron-samsung-and-sk-hy-677db733.html",
+      "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B - Yahoo Finance",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "Yahoo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "demand-surges-but-hurdles-persist-how-far-can-china-4004385d",
+      "url": "/stories/demand-surges-but-hurdles-persist-how-far-can-china-4004385d.html",
+      "title": "Demand surges, but hurdles persist. How far can China’s chip drive go in 2027? - South China Morning Post",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "South China Morning Post",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-is-reportedly-accepting-a-30-price-increase-fo-c7957264",
+      "url": "/stories/apple-is-reportedly-accepting-a-30-price-increase-fo-c7957264.html",
+      "title": "Apple is reportedly accepting a 30% price increase for mobile memory chips and aggressively stockpiling inventory. Will the 2018 peak-in-memory-prices scenario repeat itself? - 富途牛牛",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "富途牛牛",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "key-facts-samsung-apple-accepts-about-30-dram-hike-b-14fd0c4d",
+      "url": "/stories/key-facts-samsung-apple-accepts-about-30-dram-hike-b-14fd0c4d.html",
+      "title": "Key facts: Samsung Apple accepts about 30% DRAM hike; brokers cut targets; DDR5 average drops - TradingView",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "ssd-memory-prices-to-drop-in-early-2027-as-dram-grow-1bef36cd",
       "url": "/stories/ssd-memory-prices-to-drop-in-early-2027-as-dram-grow-1bef36cd.html",
@@ -99,6 +176,17 @@
       "score": 7,
       "pick": false,
       "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "trendforce-sees-nand-prices-falling-3-to-8-and-a-202-2d4902f4",
+      "url": "/stories/trendforce-sees-nand-prices-falling-3-to-8-and-a-202-2d4902f4.html",
+      "title": "TrendForce Sees NAND Prices Falling 3% to 8% and a 2027 Oversupply. Sandisk Feels It Before Micron’s AI Memory Does - TIKR.com",
+      "tag": "demand",
+      "date": "2026-12-30",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
       "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
