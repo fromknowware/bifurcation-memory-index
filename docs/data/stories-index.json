@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2026-12-31T06:14:12.465Z",
-  "count": 4412,
+  "generatedAt": "2026-12-31T14:31:22.017Z",
+  "count": 4421,
   "stories": [
+    {
+      "slug": "ddr5-contract-price-drops-by-9-8-the-first-ever-drop-50e2b128",
+      "url": "/stories/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-50e2b128.html",
+      "title": "DDR5 Contract Price Drops By 9.8%, The First-Ever Drop In Months While NAND Drops 20.8% In Two Months After 21 Months Of Consecutive Hikes",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "smuggling-operation-sets-fire-to-data-center-as-part-b648ac5a",
+      "url": "/stories/smuggling-operation-sets-fire-to-data-center-as-part-b648ac5a.html",
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+      "tag": "demand",
+      "date": "2026-12-31",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "silver-smuggling-seizures-surge-7x-in-hong-kong-semi-ea712744",
+      "url": "/stories/silver-smuggling-seizures-surge-7x-in-hong-kong-semi-ea712744.html",
+      "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sndk-vs-mu-sandisk-won-the-memory-sprint-in-2026-mic-618d0702",
+      "url": "/stories/sndk-vs-mu-sandisk-won-the-memory-sprint-in-2026-mic-618d0702.html",
+      "title": "SNDK Vs MU — SanDisk Won The Memory Sprint In 2026, Micron Has Almost Caught Up - TradingView",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-p-298228fd",
+      "url": "/stories/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-p-298228fd.html",
+      "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regulators to get warranty honored",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "nvidia-taps-jensen-huang-s-supply-chain-playbook-aga-8af2ab7c",
+      "url": "/stories/nvidia-taps-jensen-huang-s-supply-chain-playbook-aga-8af2ab7c.html",
+      "title": "NVIDIA Taps Jensen Huang’s Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
+      "tag": "demand",
+      "date": "2026-12-31",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "used-ddr4-memory-prices-plummet-in-china-some-module-c63e7803",
+      "url": "/stories/used-ddr4-memory-prices-plummet-in-china-some-module-c63e7803.html",
+      "title": "Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70%",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "TechPowerUp",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sk-hynix-places-another-6-9-billion-order-as-asml-po-db6bebae",
+      "url": "/stories/sk-hynix-places-another-6-9-billion-order-as-asml-po-db6bebae.html",
+      "title": "SK Hynix Places Another $6.9 Billion Order as ASML Poised to Benefit From AI Memory Expansion - TradingKey",
+      "tag": "demand",
+      "date": "2026-12-31",
+      "score": 7,
+      "pick": false,
+      "source": "TradingKey",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
     {
       "slug": "trendforce-sees-slower-dram-price-gains-and-cheaper-42147203",
       "url": "/stories/trendforce-sees-slower-dram-price-gains-and-cheaper-42147203.html",
@@ -34,6 +122,17 @@
       "pick": false,
       "source": "AASTOCKS.com",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "beyond-nvidia-ai-chip-competition-is-rewriting-memor-1c74db31",
+      "url": "/stories/beyond-nvidia-ai-chip-competition-is-rewriting-memor-1c74db31.html",
+      "title": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "tag": "demand",
+      "date": "2026-12-31",
+      "score": 7,
+      "pick": false,
+      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
     },
     {
       "slug": "chamath-palihapitiya-crowns-micron-samsung-and-sk-hy-677db733",
