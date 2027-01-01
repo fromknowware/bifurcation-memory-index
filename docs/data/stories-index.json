@@ -1,7 +1,117 @@
 {
-  "generatedAt": "2027-01-01T06:48:25.916Z",
-  "count": 4463,
+  "generatedAt": "2027-01-01T19:48:50.306Z",
+  "count": 4474,
   "stories": [
+    {
+      "slug": "four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-a-34b70850",
+      "url": "/stories/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-a-34b70850.html",
+      "title": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+      "tag": "demand",
+      "date": "2027-01-01",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "massive-95b-482b-ai-models-can-now-run-on-a-single-r-c270a4c3",
+      "url": "/stories/massive-95b-482b-ai-models-can-now-run-on-a-single-r-c270a4c3.html",
+      "title": "Massive 95B & 482B AI Models Can Now Run On A Single RTX 5090, But There’s A Big Difference In How They Use Your PC’s Memory",
+      "tag": "demand",
+      "date": "2027-01-01",
+      "score": 7,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "ddr5-chip-prices-fall-9-8-as-ddr4-prices-stop-rising-ada1b181",
+      "url": "/stories/ddr5-chip-prices-fall-9-8-as-ddr4-prices-stop-rising-ada1b181.html",
+      "title": "DDR5 chip prices fall 9.8% as DDR4 prices stop rising - CEO Magazyn",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "CEO Magazyn",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-surged-139-in-2026-as-ai-demand-delivered-rec-ecbb48de",
+      "url": "/stories/micron-surged-139-in-2026-as-ai-demand-delivered-rec-ecbb48de.html",
+      "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 - 24/7 Wall St.",
+      "tag": "earnings",
+      "date": "2027-01-01",
+      "score": 7,
+      "pick": false,
+      "source": "24/7 Wall St.",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
+    },
+    {
+      "slug": "micron-vs-sandisk-which-memory-stock-holds-up-better-3b8de397",
+      "url": "/stories/micron-vs-sandisk-which-memory-stock-holds-up-better-3b8de397.html",
+      "title": "Micron vs. Sandisk: Which Memory Stock Holds Up Better If Prices Break? - BigGo Finance",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "BigGo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-reportedly-agreed-to-samsung-s-30-phone-dram-h-d3665b5c",
+      "url": "/stories/apple-reportedly-agreed-to-samsung-s-30-phone-dram-h-d3665b5c.html",
+      "title": "Apple Reportedly Agreed to Samsung’s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron’s Phone Memory Pricing Holds - TIKR.com",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "consumer-ssds-set-to-get-cheaper-in-early-2027-as-na-339958a9",
+      "url": "/stories/consumer-ssds-set-to-get-cheaper-in-early-2027-as-na-339958a9.html",
+      "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "four-successive-generations-of-dram-leadership-says-77790ec3",
+      "url": "/stories/four-successive-generations-of-dram-leadership-says-77790ec3.html",
+      "title": "“Four Successive Generations” of DRAM Leadership, Says Micron’s CEO. So Why Does SK Hynix Still Lead HBM? - TIKR.com",
+      "tag": "demand",
+      "date": "2027-01-01",
+      "score": 7,
+      "pick": false,
+      "source": "TIKR.com",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "chipflation-rising-memory-prices-push-smartphone-and-9043f9ca",
+      "url": "/stories/chipflation-rising-memory-prices-push-smartphone-and-9043f9ca.html",
+      "title": "Chipflation — Rising Memory Prices Push Smartphone and PC Costs Up - The Korea Daily",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "The Korea Daily",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-reportedly-accepts-samsung-memory-price-increa-f5c122df",
+      "url": "/stories/apple-reportedly-accepts-samsung-memory-price-increa-f5c122df.html",
+      "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says - digitimes",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "digitimes",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "pc-dram-prices-stop-rising-after-eight-months-296a3c9e",
       "url": "/stories/pc-dram-prices-stop-rising-after-eight-months-296a3c9e.html",
@@ -33,6 +143,17 @@
       "score": 8,
       "pick": false,
       "source": "富途牛牛",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "trendforce-predicts-ssd-prices-will-decline-by-8-in-1f904d18",
+      "url": "/stories/trendforce-predicts-ssd-prices-will-decline-by-8-in-1f904d18.html",
+      "title": "TrendForce predicts SSD prices will decline by 8% in early 2027. - GameGPU",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "GameGPU",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
