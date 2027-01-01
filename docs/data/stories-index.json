@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-31T23:33:04.579Z",
-  "count": 4454,
+  "generatedAt": "2027-01-01T06:48:25.916Z",
+  "count": 4463,
   "stories": [
+    {
+      "slug": "pc-dram-prices-stop-rising-after-eight-months-296a3c9e",
+      "url": "/stories/pc-dram-prices-stop-rising-after-eight-months-296a3c9e.html",
+      "title": "PC DRAM Prices Stop Rising After Eight Months - 조선일보",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "조선일보",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "hbm-new-game-36kr-cd7e8c02",
+      "url": "/stories/hbm-new-game-36kr-cd7e8c02.html",
+      "title": "HBM, New Game - 36Kr",
+      "tag": "demand",
+      "date": "2027-01-01",
+      "score": 7,
+      "pick": false,
+      "source": "36Kr",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "memory-market-stumbles-at-year-end-ddr5-contract-pri-3ba588f2",
+      "url": "/stories/memory-market-stumbles-at-year-end-ddr5-contract-pri-3ba588f2.html",
+      "title": "Memory Market Stumbles at Year-End: DDR5 Contract Prices Drop Nearly 10%, NAND Falls Over 20% in Two Months - 富途牛牛",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "富途牛牛",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "dram-prices-ddr5-chips-down-9-8-nand-13-9-shattered-923f0a58",
+      "url": "/stories/dram-prices-ddr5-chips-down-9-8-nand-13-9-shattered-923f0a58.html",
+      "title": "DRAM Prices: DDR5 Chips Down 9.8%, NAND 13.9% - shattered.io",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "maybe-i-should-put-off-my-smartphone-upgrade-plans-m-16ee264a",
+      "url": "/stories/maybe-i-should-put-off-my-smartphone-upgrade-plans-m-16ee264a.html",
+      "title": "“Maybe I Should Put Off My Smartphone Upgrade Plans”; Mobile DRAM Prices Set to Rise by Up to 21% - 매일경제",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "매일경제",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "even-ddr5-prices-fall-10-nand-drops-21-in-two-months-081fde17",
+      "url": "/stories/even-ddr5-prices-fall-10-nand-drops-21-in-two-months-081fde17.html",
+      "title": "Even DDR5 Prices Fall 10%; NAND Drops 21% in Two Months - Seoul Economic Daily",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "Seoul Economic Daily",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "server-dram-spot-price-slide-eases-after-halving-fro-e5a88728",
       "url": "/stories/server-dram-spot-price-slide-eases-after-halving-fro-e5a88728.html",
@@ -124,6 +190,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "apple-will-reportedly-pay-samsung-about-30-more-for-b224143c",
+      "url": "/stories/apple-will-reportedly-pay-samsung-about-30-more-for-b224143c.html",
+      "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple - Yahoo Finance",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "Yahoo Finance",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "high-na-euv-unlocks-curved-chip-interconnects-that-i-c704efc4",
       "url": "/stories/high-na-euv-unlocks-curved-chip-interconnects-that-i-c704efc4.html",
       "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
@@ -201,6 +278,17 @@
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
+      "slug": "pc-dram-contracts-flat-ddr5-chip-off-9-8-arabhardwar-46b36397",
+      "url": "/stories/pc-dram-contracts-flat-ddr5-chip-off-9-8-arabhardwar-46b36397.html",
+      "title": "PC DRAM contracts flat; DDR5 chip off 9.8% | ArabHardware - عرب هاردوير",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "عرب هاردوير",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
       "slug": "micron-sk-hynix-in-focus-as-report-says-dram-contrac-942da2fe",
       "url": "/stories/micron-sk-hynix-in-focus-as-report-says-dram-contrac-942da2fe.html",
       "title": "Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December (MU) - Seeking Alpha",
@@ -264,6 +352,17 @@
       "score": 8,
       "pick": false,
       "source": "Tom's Hardware",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "sndk-vs-mu-sandisk-won-the-memory-sprint-in-2026-mic-11b3e4e7",
+      "url": "/stories/sndk-vs-mu-sandisk-won-the-memory-sprint-in-2026-mic-11b3e4e7.html",
+      "title": "SNDK Vs MU — SanDisk Won The Memory Sprint In 2026, Micron Has Almost Caught Up - TradingView",
+      "tag": "supply",
+      "date": "2026-12-31",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
