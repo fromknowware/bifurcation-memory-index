@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2027-01-01T19:48:50.306Z",
-  "count": 4474,
+  "generatedAt": "2027-01-02T06:03:42.065Z",
+  "count": 4478,
   "stories": [
+    {
+      "slug": "ram-vs-storage-dram-3-8-nand-3-8-in-q1-shattered-io-05dd0614",
+      "url": "/stories/ram-vs-storage-dram-3-8-nand-3-8-in-q1-shattered-io-05dd0614.html",
+      "title": "RAM vs Storage: DRAM +3-8%, NAND -3-8% in Q1 - shattered.io",
+      "tag": "supply",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ai-chip-shortage-through-2027-hbm-could-reach-200b-s-b9e14ffa",
+      "url": "/stories/ai-chip-shortage-through-2027-hbm-could-reach-200b-s-b9e14ffa.html",
+      "title": "AI Chip Shortage Through 2027: HBM Could Reach $200B - shattered.io",
+      "tag": "demand",
+      "date": "2027-01-02",
+      "score": 7,
+      "pick": false,
+      "source": "shattered.io",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "samsung-is-phasing-out-its-p-die-ddr5-memory-in-favo-0c6aff53",
+      "url": "/stories/samsung-is-phasing-out-its-p-die-ddr5-memory-in-favo-0c6aff53.html",
+      "title": "Samsung Is Phasing Out Its P-Die DDR5 Memory In Favor Of Newer Q-Die Modules, With Final Shipments Set For March 2027, Per Apacer Memo",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-a-34b70850",
       "url": "/stories/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-a-34b70850.html",
@@ -110,6 +143,17 @@
       "score": 8,
       "pick": false,
       "source": "digitimes",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "pc-memory-prices-end-eight-month-rise-tradingview-d078b7da",
+      "url": "/stories/pc-memory-prices-end-eight-month-rise-tradingview-d078b7da.html",
+      "title": "PC Memory Prices End Eight-Month Rise - TradingView",
+      "tag": "supply",
+      "date": "2027-01-01",
+      "score": 8,
+      "pick": false,
+      "source": "TradingView",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
     },
     {
