@@ -1,7 +1,95 @@
 {
-  "generatedAt": "2027-01-02T06:03:42.065Z",
-  "count": 4478,
+  "generatedAt": "2027-01-02T13:38:23.377Z",
+  "count": 4487,
   "stories": [
+    {
+      "slug": "apple-reportedly-swallowed-a-30-memory-price-hike-fr-082b0a30",
+      "url": "/stories/apple-reportedly-swallowed-a-30-memory-price-hike-fr-082b0a30.html",
+      "title": "Apple Reportedly Swallowed a 30% Memory Price Hike From Samsung - AOL.com",
+      "tag": "supply",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "AOL.com",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "apple-reportedly-agrees-to-30-higher-samsung-ram-pri-f33308de",
+      "url": "/stories/apple-reportedly-agrees-to-30-higher-samsung-ram-pri-f33308de.html",
+      "title": "Apple Reportedly Agrees to 30% Higher Samsung RAM Prices; Could Future iPhones Become More Expensive? - News18",
+      "tag": "supply",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "News18",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "ai-data-center-firms-dangle-10-000-per-household-pay-534a8b30",
+      "url": "/stories/ai-data-center-firms-dangle-10-000-per-household-pay-534a8b30.html",
+      "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach",
+      "tag": "demand",
+      "date": "2027-01-02",
+      "score": 7,
+      "pick": false,
+      "source": "Tom's Hardware",
+      "verdict": "Adds to AI/HBM demand evidence diverting capacity from commodity DRAM, widening the bifurcation."
+    },
+    {
+      "slug": "as-ai-cranks-up-datacenter-voltage-solid-state-trans-dbb014ac",
+      "url": "/stories/as-ai-cranks-up-datacenter-voltage-solid-state-trans-dbb014ac.html",
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "tag": "supply",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "The Register",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "pc-makers-dram-inventory-stockpile-surges-to-15-week-b8d04363",
+      "url": "/stories/pc-makers-dram-inventory-stockpile-surges-to-15-week-b8d04363.html",
+      "title": "PC Makers’ DRAM Inventory Stockpile Surges To 15 Weeks As Slowing Laptop Sales Introduce Order Cuts For 2027, Marking A Grim Start To The Year - Wccftech",
+      "tag": "supply",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "Wccftech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "pc-makers-dram-inventory-stockpile-surges-to-15-week-a1029bf4",
+      "url": "/stories/pc-makers-dram-inventory-stockpile-surges-to-15-week-a1029bf4.html",
+      "title": "PC Makers’ DRAM Inventory Stockpile Surges To 15 Weeks As Slowing Laptop Sales Introduce Order Cuts For 2027, Marking A Grim Start To The Year",
+      "tag": "supply",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "loongson-s-claim-that-its-3b6600-teens-nm-chip-match-0305afe8",
+      "url": "/stories/loongson-s-claim-that-its-3b6600-teens-nm-chip-match-0305afe8.html",
+      "title": "Loongson’s Claim That Its 3B6600 ‘Teens-nm’ Chip Matches Intel And AMD 7nm & 3nm Chips Comes Without A Single Named Benchmark Or Rival Product",
+      "tag": "fab",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "WCCFTech",
+      "verdict": "Capacity reallocation toward HBM supports the supply-side bifurcation thesis behind the index."
+    },
+    {
+      "slug": "weekly-it-report-memory-supercycle-s-turning-point-d-25fd5b75",
+      "url": "/stories/weekly-it-report-memory-supercycle-s-turning-point-d-25fd5b75.html",
+      "title": "[Weekly IT Report] Memory Supercycle's Turning Point: DRAM Price Growth Slows While NAND Prices Reverse - Businesskorea",
+      "tag": "supply",
+      "date": "2027-01-02",
+      "score": 8,
+      "pick": false,
+      "source": "Businesskorea",
+      "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
     {
       "slug": "ram-vs-storage-dram-3-8-nand-3-8-in-q1-shattered-io-05dd0614",
       "url": "/stories/ram-vs-storage-dram-3-8-nand-3-8-in-q1-shattered-io-05dd0614.html",
@@ -67,6 +155,17 @@
       "pick": false,
       "source": "CEO Magazyn",
       "verdict": "Signals tightening commodity DRAM supply, supportive of R_C and the composite Ramification Index."
+    },
+    {
+      "slug": "micron-surged-139-in-2026-as-ai-demand-delivered-rec-697bd038",
+      "url": "/stories/micron-surged-139-in-2026-as-ai-demand-delivered-rec-697bd038.html",
+      "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 - Yahoo Finance",
+      "tag": "earnings",
+      "date": "2027-01-01",
+      "score": 7,
+      "pick": false,
+      "source": "Yahoo Finance",
+      "verdict": "Earnings guidance from memory producers supplies the ASP inputs the Ramification Index is built on."
     },
     {
       "slug": "micron-surged-139-in-2026-as-ai-demand-delivered-rec-ecbb48de",
