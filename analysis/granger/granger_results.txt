@@ -1,0 +1,95 @@
+Bonferroni alpha = 0.0167
+== A. Audit replication (v3 audit §4: n=46, 1981-2026 incl. incomplete 2026 row) ==
+ expected from audit: lag 2, F=4.09, p=0.0243; reverse p=0.499; dropping forecast row p=0.0330
+                   window  n  best_lag    F      p  passes_bonf  rev_F  rev_p  F_ratio  lag1_p  lag2_p  lag3_p
+  1981-2026 (audit panel) 46         2 4.09 0.0243        False   0.71  0.499     5.78   0.869   0.024   0.045
+1981-2025 (realised only) 45         2 3.74 0.0330        False   0.78  0.467     4.80   0.768   0.033   0.058
+== B. By paper: data vintage each paper had ==
+                                               window  n  best_lag    F      p  passes_bonf  rev_F  rev_p  F_ratio  lag1_p  lag2_p  lag3_p
+                                v1 vintage  1981-2023 43         2 3.76 0.0328        False   0.73  0.490     5.17   0.709   0.033   0.059
+v2 window   1985-2024 (annual proxy of 1985Q1-2024Q4) 40         2 4.60 0.0173        False   0.88  0.464     5.24   0.176   0.017   0.035
+                       v3 / v4     1981-2025 realised 45         2 3.74 0.0330        False   0.78  0.467     4.80   0.768   0.033   0.058
+          v3 / v4     1981-2026 incl. 2026 projection 46         2 4.09 0.0243        False   0.71  0.499     5.78   0.869   0.024   0.045
+== C. Is the result carried by recent years? (v3 audit: withhold 2020-2026) ==
+                            window  n  best_lag    F      p  passes_bonf  rev_F  rev_p  F_ratio  lag1_p  lag2_p  lag3_p
+        1981-2019 (withhold 2020+) 39         2 1.26 0.2984        False   0.77  0.471     1.63   0.695   0.298   0.421
+          1981-2025 (all realised) 45         2 3.74 0.0330        False   0.78  0.467     4.80   0.768   0.033   0.058
+                         1981-2022 42         2 3.76 0.0332        False   0.67  0.520     5.64   0.718   0.033   0.055
+                         1981-2023 43         2 3.76 0.0328        False   0.73  0.490     5.17   0.709   0.033   0.059
+                         1981-2024 44         2 3.85 0.0303        False   0.81  0.453     4.76   0.707   0.030   0.055
+1981-2019 + 2026 only (no 2020-25) 40         2 1.56 0.2247        False   0.65  0.527     2.39   0.783   0.225   0.329
+== D. Rolling 20-year windows, ending in year (forward p, best lag) ==
+ window_end  best_lag     F      p
+       2000         2  2.36 0.1339
+       2001         1  5.01 0.0398
+       2002         1  1.40 0.2533
+       2003         2  0.57 0.5785
+       2004         3  0.99 0.4359
+       2005         3  1.19 0.3619
+       2006         3  1.36 0.3098
+       2007         3  1.39 0.3021
+       2008         3  2.15 0.1568
+       2009         3  0.77 0.5392
+       2010         3  0.92 0.4660
+       2011         2  0.79 0.4732
+       2012         2  1.04 0.3825
+       2013         2  1.00 0.3944
+       2014         3  1.80 0.2116
+       2015         2  1.76 0.2103
+       2016         2  1.48 0.2644
+       2017         2  2.31 0.1387
+       2018         1  3.49 0.0800
+       2019         1  4.37 0.0529
+       2020         2  8.97 0.0036
+       2021         1 14.90 0.0014
+       2022         1 15.60 0.0011
+       2023         1 14.36 0.0016
+       2024         1 11.97 0.0032
+       2025         1 12.18 0.0030
+== E. Leave-one-year-out of 2020-2025 on the full realised panel (lag-2 forward p) ==
+ baseline lag2 p = 0.0330
+ dropped_year  F_lag2  p_lag2
+         2020    0.60  0.5534
+         2021    2.93  0.0660
+         2022    3.57  0.0383
+         2023    3.87  0.0298
+         2024    3.92  0.0286
+         2025    3.85  0.0303
+== F. Last six realised years (2020-2025): what the RI said vs what GDP did ==
+        R_t  R_t-1  R_t-2  GDP_t  dGDP_t  NBER_t  sign(R_t-1)==sign(dGDP_t)  sign(R_t-2)==sign(dGDP_t)
+year                                                                                                  
+2020  0.000 -0.851  0.436   -2.2    -4.8       1                       True                      False
+2021  0.028  0.000 -0.851    6.1     8.3       0                      False                      False
+2022 -0.182  0.028  0.000    2.1    -4.0       0                      False                      False
+2023 -0.511 -0.182  0.028    2.9     0.8       0                      False                       True
+2024  0.477 -0.511 -0.182    2.8    -0.1       0                       True                       True
+2025  0.346  0.477 -0.511    2.2    -0.6       0                      False                       True
+ 2020-2025: corr(R_t-1, dGDP_t)=-0.05  directional hit rate=20% (n=5)
+ 2020-2025: corr(R_t-2, dGDP_t)=-0.19  directional hit rate=75% (n=4)
+ 1981-2019: corr(R_t-1, dGDP_t)=-0.11  directional hit rate=53% (n=38)
+ 1981-2019: corr(R_t-2, dGDP_t)=-0.20  directional hit rate=38% (n=37)
+== G. Recession-signal accuracy (NBER-flagged years) ==
+ NBER-flagged years in panel: [1981, 1982, 1990, 1991, 2001, 2007, 2008, 2009, 2020]
+ R_t<0 (same year)                          hits 8/9 recession yrs; false alarms 26/36 non-recession yrs; precision 24%
+ R_t-1<0 (prior year)                       hits 7/9 recession yrs; false alarms 27/36 non-recession yrs; precision 21%
+ R_t<0 or R_t-1<0                           hits 9/9 recession yrs; false alarms 31/36 non-recession yrs; precision 22%
+ R_t-1 <= -0.25 (prior-year big drop)       hits 6/9 recession yrs; false alarms 18/36 non-recession yrs; precision 25%
+      ram_index_R  R_t-1  GDP_t
+year                           
+1981       -0.368    NaN    2.5
+1982       -0.794 -0.368   -1.8
+1990       -0.441 -0.383    1.9
+1991       -0.113 -0.441   -0.1
+2001       -1.518 -0.073    1.0
+2007       -0.374  0.207    2.0
+2008       -1.037 -0.374    0.1
+2009       -0.485 -1.037   -2.6
+2020        0.000 -0.851   -2.2
+-- panel 1981-2025
+  no dummy     n~42  lag1: F=0.09 p=0.768 | lag2: F=3.74 p=0.033 | lag3: F=2.74 p=0.058
+  D2020        n~42  lag1: F=0.02 p=0.878 | lag2: F=2.16 p=0.130 | lag3: F=1.50 p=0.231
+  D2020+D2021  n~42  lag1: F=0.32 p=0.578 | lag2: F=1.68 p=0.200 | lag3: F=1.18 p=0.333
+-- panel 1981-2026
+  no dummy     n~43  lag1: F=0.03 p=0.869 | lag2: F=4.09 p=0.024 | lag3: F=2.96 p=0.045
+  D2020        n~43  lag1: F=0.09 p=0.765 | lag2: F=2.54 p=0.092 | lag3: F=1.74 p=0.178
+  D2020+D2021  n~43  lag1: F=0.48 p=0.492 | lag2: F=2.01 p=0.148 | lag3: F=1.36 p=0.272
